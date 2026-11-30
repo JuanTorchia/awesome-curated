@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-11-28 · Tool entries: 3
+Generated: 2026-11-29 · Tool entries: 3
 
 ### <a id="bencher-bencher"></a>[Bencher](https://bencher.dev)
 
@@ -16,8 +16,8 @@ Generated: 2026-11-28 · Tool entries: 3
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 91 · observed 2026-11-23
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-11-23
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 94 · observed 2026-11-30
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-11-30
 
 ---
 
@@ -33,8 +33,8 @@ Generated: 2026-11-28 · Tool entries: 3
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 91 · observed 2026-11-23
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 86 · observed 2026-11-23
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 94 · observed 2026-11-30
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
 
 ---
 
@@ -50,7 +50,7 @@ Generated: 2026-11-28 · Tool entries: 3
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 90 · observed 2026-11-16
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 86 · observed 2026-11-23
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
 
 ---
