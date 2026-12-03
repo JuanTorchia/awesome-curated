@@ -2,8 +2,8 @@
 
 ## Latest Sync
 
-- Date: 2026-12-01
-- Previous public commit: 9abd0dc2bc4f
+- Date: 2026-12-02
+- Previous public commit: dfc613211af6
 - Evidence: [data/latest.json](data/latest.json)
 
 ## Current Snapshot
