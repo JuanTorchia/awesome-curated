@@ -1,7 +1,7 @@
 {
   "changes": [
     {
-      "changedAt": "2026-12-02",
+      "changedAt": "2026-12-03",
       "name": "Public recommendation set",
       "reason": "No material public change detected.",
       "toolId": "snapshot",
@@ -9,8 +9,8 @@
       "url": "data/latest.json"
     }
   ],
-  "commitSha": "dfc613211af6",
-  "generatedAt": "2026-12-02T10:00:15.771Z",
+  "commitSha": "278f90217d65",
+  "generatedAt": "2026-12-03T10:00:15.433Z",
   "recommendations": [
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -9755,7 +9755,7 @@
     "sources": 20
   },
   "validation": {
-    "checkedAt": "2026-12-02T10:00:15.771Z",
+    "checkedAt": "2026-12-03T10:00:15.433Z",
     "status": "pass",
     "warnings": []
   }

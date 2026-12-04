@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-02 · Tool entries: 3
+Generated: 2026-12-03 · Tool entries: 3
 
 ### <a id="bencher-bencher"></a>[Bencher](https://bencher.dev)
 
