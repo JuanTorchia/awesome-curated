@@ -245,20 +245,6 @@ SIMD-accelerated vector distances and similarity functions for x86 AVX2 & AVX-51
 
 ---
 
-### [askbudi/roundtable](https://github.com/askbudi/roundtable)
-
-![](https://img.shields.io/github/stars/askbudi/roundtable?style=flat-square&label=⭐) · Found in 2 active sources: vuejs/awesome-vue, punkpeye/awesome-mcp-servers
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-📇 ☁️ 🏠 🍎 🪟 🐧 Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent auto-discovery and standardized MCP interface, providing zero-configuration access...
-
-**Why it is here:** 📇 ☁️ 🏠 🍎 🪟 🐧 Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent...
-
-**Evidence record:** [Full evidence](../catalog/ai-ml.md#askbudi-roundtable-askbudi-roundtable) · [data/latest.json](../data/latest.json)
-
----
-
 ### [Bread WandB Viewer](https://github.com/bread-technologies/bread_wandb_viewer_extension)
 
 ![](https://img.shields.io/github/stars/bread-technologies/bread_wandb_viewer_extension?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
@@ -340,6 +326,20 @@ A library for doing continuous integration with ML projects. Use GitHub Actions 
 **Why it is here:** A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like...
 
 **Evidence record:** [Full evidence](../catalog/ai-ml.md#cml-iterative-cml) · [data/latest.json](../data/latest.json)
+
+---
+
+### [dagger/container-use](https://github.com/dagger/container-use)
+
+![](https://img.shields.io/github/stars/dagger/container-use?style=flat-square&label=⭐) · Found in 2 active sources: hesreallyhim/awesome-claude-code, punkpeye/awesome-mcp-servers
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+🏎️ 🏠 🐧 🍎 🪟 Containerized environments for coding agents. Multiple agents can work independently, isolated in fresh containers and git branches. No conflicts, many experiments. Full execution history, terminal...
+
+**Why it is here:** Aislamiento real sin conflictos between agents
+
+**Evidence record:** [Full evidence](../catalog/ai-ml.md#dagger-container-use-dagger-container-use) · [data/latest.json](../data/latest.json)
 
 ---
 

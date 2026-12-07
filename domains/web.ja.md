@@ -2,85 +2,9 @@
 
 <p><sub>← [メインに戻る](../README.ja.md)</sub></p>
 
-**5 人間レビュー済み · 0 広く使われる標準ツール · 7 AI 候補 · 0 Needs Review 状態**
+**0 人間レビュー済み · 0 広く使われる標準ツール · 7 AI 候補 · 0 Needs Review 状態**
 
 確認できるカタログ: [TOOLS.md](../TOOLS.md) · 根拠のスナップショット: [data/latest.json](../data/latest.json)
-
----
-
-## 人間レビュー済みの選定
-
-人間による判定と制約が明示されたツールです。
-
-### 👤 [swiper](https://github.com/nolimits4web/swiper)
-
-![](https://img.shields.io/github/stars/nolimits4web/swiper?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: sorrycc/awesome-javascript, vuejs/awesome-vue
-
-**レビュー:** Human Pick · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior.
-
-**掲載理由:** docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior.
-
-**根拠の記録:** [根拠の詳細](../catalog/web.md#swiper-nolimits4web-swiper) · [data/latest.json](../data/latest.json)
-
----
-
-### 👤 [Bit](https://github.com/teambit/bit)
-
-![](https://img.shields.io/github/stars/teambit/bit?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: sorrycc/awesome-javascript, vuejs/awesome-vue
-
-**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-Manage and reuse vue components between projects. Easily isolate and share components from any project without changing its , organize curated collections and install in different projects.
-
-**掲載理由:** Manage and reuse vue components between projects. Easily isolate and share components from any project without changing its , organize curated...
-
-**根拠の記録:** [根拠の詳細](../catalog/web.md#bit-teambit-bit) · [data/latest.json](../data/latest.json)
-
----
-
-### 👤 [schedule-x](https://github.com/schedule-x/schedule-x)
-
-![](https://img.shields.io/github/stars/schedule-x/schedule-x?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: sorrycc/awesome-javascript, vuejs/awesome-vue
-
-**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-Material design event calendar and date picker components. Demo site: https://schedule-x.dev/
-
-**掲載理由:** UI de calidad material design que ahorra semanas de trabajo visual en scheduling apps
-
-**根拠の記録:** [根拠の詳細](../catalog/web.md#schedule-x-schedule-x-schedule-x) · [data/latest.json](../data/latest.json)
-
----
-
-### 👤 [tsParticles](https://github.com/matteobruni/tsparticles)
-
-![](https://img.shields.io/github/stars/matteobruni/tsparticles?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: sorrycc/awesome-javascript, vuejs/awesome-vue
-
-**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-A lightweight Javascript library to easily create highly configurable and interactive particle animations
-
-**掲載理由:** A lightweight Javascript library to easily create highly configurable and interactive particle animations
-
-**根拠の記録:** [根拠の詳細](../catalog/web.md#tsparticles-matteobruni-tsparticles) · [data/latest.json](../data/latest.json)
-
----
-
-### 👤 [Vest](https://github.com/ealush/vest)
-
-![](https://img.shields.io/github/stars/ealush/vest?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: sorrycc/awesome-javascript, vuejs/awesome-vue
-
-**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-Validations framework inspired by unit testing frameworks.
-
-**掲載理由:** Sintaxis intuitiva para validaciones complejas
-
-[再現できるサンプル](../GUIDE.md#vest)
-
-**根拠の記録:** [根拠の詳細](../catalog/web.md#vest-ealush-vest) · [data/latest.json](../data/latest.json)
 
 ---
 

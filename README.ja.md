@@ -6,9 +6,9 @@
 
 ### アクティブな `awesome-*` リポに掲載された開発ツールの**週次レーダー**。出典と人間によるレビュー済みの選定を提供します。
 
-[![Human Picks](https://img.shields.io/badge/Human_Picks-6-gold?style=for-the-badge)](#human-reviewed-picks)
+[![Human Picks](https://img.shields.io/badge/Human_Picks-5-gold?style=for-the-badge)](#human-reviewed-picks)
 [![Sources](https://img.shields.io/badge/Sources-20-purple?style=for-the-badge)](SOURCES.md)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-05-green?style=for-the-badge)](UPDATE-SUMMARY.md)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-07-green?style=for-the-badge)](UPDATE-SUMMARY.md)
 [![Evidence](https://img.shields.io/badge/Evidence-public_snapshot-blue?style=for-the-badge)](data/latest.json)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -20,7 +20,6 @@
 
 | 目的 | ツール | 試す |
 |---|---|---|
-| フォームの検証 | [Vest](https://github.com/ealush/vest) · Worth Trying | [試す](GUIDE.md#vest) |
 | モデルの構造を確認 | [Netron](https://github.com/lutzroeder/netron) · Human Pick | [試す](GUIDE.md#netron) |
 
 [再現できるサンプル](GUIDE.md) · 英語 / スペイン語：固定バージョン、テストデータ、結果と制約。自動テストはレビューの判定を変更しません。
@@ -33,9 +32,9 @@
 
 ### 信頼スナップショット
 
-- **最新生成日**: 2026-12-05
+- **最新生成日**: 2026-12-07
 - **アクティブソース**: 20
-- **Human Picks**: 6
+- **Human Picks**: 5
 - **方法論**: [METHODOLOGY.md](METHODOLOGY.md)
 - **追跡ソース**: [SOURCES.md](SOURCES.md)
 - **更新サマリー**: [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md)
@@ -43,14 +42,14 @@
 - **確認できるカタログ**: [TOOLS.md](TOOLS.md)
 - **広く使われる標準ツール**: 1
 - **Needs Review 状態（出典の再確認）**: 0
-- **人間の承認を待つ AI Candidates**: 190
+- **人間の承認を待つ AI Candidates**: 188
 - 候補は Juan の推薦ではありません。カタログとドメイン別ページを確認してください。
 
 ---
 
 ## 🗺️ あなたのスタックを見つける
 
-[🌐 **Web** · 12](domains/web.ja.md) · [🤖 **AI・機械学習** · 76](domains/ai-ml.ja.md) · [🛠️ **DevOps** · 11](domains/devops.ja.md) · [📱 **モバイル** · 1](domains/mobile.ja.md) · [💾 **データ・DB** · 41](domains/data.ja.md) · [🔐 **セキュリティ・暗号** · 10](domains/security.ja.md) · [⚡ **パフォーマンス** · 3](domains/performance.ja.md) · [🧰 **開発ツール** · 43](domains/tooling.ja.md) · [🎨 **その他** · 8](domains/other.ja.md)
+[🌐 **Web** · 7](domains/web.ja.md) · [🤖 **AI・機械学習** · 76](domains/ai-ml.ja.md) · [🛠️ **DevOps** · 10](domains/devops.ja.md) · [📱 **モバイル** · 1](domains/mobile.ja.md) · [💾 **データ・DB** · 41](domains/data.ja.md) · [🔐 **セキュリティ・暗号** · 10](domains/security.ja.md) · [⚡ **パフォーマンス** · 3](domains/performance.ja.md) · [🧰 **開発ツール** · 42](domains/tooling.ja.md) · [🎨 **その他** · 8](domains/other.ja.md)
 
 ---
 
@@ -154,15 +153,15 @@
 
 ---
 
-## 人間のレビューを待つ候補
+## カタログの変更
 
-- [Deepchecks](https://github.com/deepchecks/deepchecks) — AI & ML · Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
-- [Feature Engine](https://github.com/feature-engine/feature_engine) — AI & ML · Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-- [askbudi/roundtable](https://github.com/askbudi/roundtable) — AI & ML · Found in 2 active sources: vuejs/awesome-vue, punkpeye/awesome-mcp-servers
-- [Cython](https://github.com/cython/cython) — Performance · Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python
-- [DEAP](https://github.com/deap/deap) — AI & ML · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+- [dagger/container-use](https://github.com/dagger/container-use) — newly reviewed · AI Candidate: Aislamiento real sin conflictos between agents
+- [swiper](https://github.com/nolimits4web/swiper) — removed: No longer present in the current public recommendation set.
+- [Bit](https://github.com/teambit/bit) — removed: No longer present in the current public recommendation set.
+- [schedule-x](https://github.com/schedule-x/schedule-x) — removed: No longer present in the current public recommendation set.
+- [tsParticles](https://github.com/matteobruni/tsparticles) — removed: No longer present in the current public recommendation set.
 
-候補は個人的な推薦ではありません。GitHub issues でレビューを依頼するか、TOOLS.md で全候補を確認できます。 [GitHub issues](https://github.com/JuanTorchia/awesome-curated/issues/new/choose) · [TOOLS.md](TOOLS.md)
+See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 ---
 
@@ -172,11 +171,11 @@
 
 | ツール | 何をする | シグナル |
 |---|---|---|
-| 👤 [**swiper**](https://github.com/nolimits4web/swiper) | docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior. | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Human Pick |
-| 👤 [**Bit**](https://github.com/teambit/bit) | Manage and reuse vue components between projects. Easily isolate and share components from any project without... | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Worth Trying |
-| 👤 [**schedule-x**](https://github.com/schedule-x/schedule-x) | Material design event calendar and date picker components. Demo site: https://schedule-x.dev/ | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Worth Trying |
+| [**D3js**](https://d3js.org) | is a powerful data visualization javascript library. | Found in 2 active sources: jivoi/awesome-osint, academic/awesome-datascience · AI Candidate |
+| [**grpc**](https://github.com/grpc/grpc) | Remote Procedure Calls (RPCs) provide a useful abstraction for building distributed applications and services. The... | Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python · AI Candidate |
+| [**juspay/neurolink**](https://github.com/juspay/neurolink) | 📇 ☁️ 🏠 🍎 🪟 🐧 Making enterprise AI infrastructure universally accessible. Edge-first platform unifying 12... | Found in 2 active sources: josephmisiti/awesome-machine-learning, punkpeye/awesome-mcp-servers · AI Candidate |
 
-📖 他 9 件は[詳細ページ →](domains/web.ja.md)
+📖 他 4 件は[詳細ページ →](domains/web.ja.md)
 
 ### 🤖 AI・機械学習
 
@@ -196,7 +195,7 @@
 | [**docker-volume-backup**](https://github.com/offen/docker-volume-backup) | Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. | Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go · AI Candidate |
 | [**Dragonfly**](https://github.com/dragonflyoss/dragonfly2) | Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best... | Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go · AI Candidate |
 
-📖 他 8 件は[詳細ページ →](domains/devops.ja.md)
+📖 他 7 件は[詳細ページ →](domains/devops.ja.md)
 
 ### 📱 モバイル
 
@@ -244,7 +243,7 @@
 | [**Pytorch**](https://github.com/pytorch/pytorch) | PyTorch is an open source machine learning library based on the Torch library, used for applications such as... | Found in 5 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more · Popular Standard |
 | [**Bokeh**](https://github.com/bokeh/bokeh) | Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation... | Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python · AI Candidate |
 
-📖 他 40 件は[詳細ページ →](domains/tooling.ja.md)
+📖 他 39 件は[詳細ページ →](domains/tooling.ja.md)
 
 ### 🎨 その他
 

@@ -1,16 +1,89 @@
 {
   "changes": [
     {
-      "changedAt": "2026-12-05",
-      "name": "Public recommendation set",
-      "reason": "No material public change detected.",
-      "toolId": "snapshot",
-      "type": "unchanged",
-      "url": "data/latest.json"
+      "changedAt": "2026-12-07",
+      "currentLabel": "AI Candidate",
+      "name": "dagger/container-use",
+      "reason": "Aislamiento real sin conflictos between agents",
+      "toolId": "cmnwkma6300sd1p4tczk8cj2c",
+      "type": "newly reviewed",
+      "url": "https://github.com/dagger/container-use"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "swiper",
+      "previousLabel": "Human Pick",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwm25610313vn4dbca3wvvp",
+      "type": "removed",
+      "url": "https://github.com/nolimits4web/swiper"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "Bit",
+      "previousLabel": "Worth Trying",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwm2lwh038nvn4dexrj3he3",
+      "type": "removed",
+      "url": "https://github.com/teambit/bit"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "schedule-x",
+      "previousLabel": "Worth Trying",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwm26jb031ovn4dqwkn6frh",
+      "type": "removed",
+      "url": "https://github.com/schedule-x/schedule-x"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "tsParticles",
+      "previousLabel": "Worth Trying",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwm2931032vvn4d9n5knlw6",
+      "type": "removed",
+      "url": "https://github.com/matteobruni/tsparticles"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "Vest",
+      "previousLabel": "Worth Trying",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwknh9h01bn1p4tq05njnh3",
+      "type": "removed",
+      "url": "https://github.com/ealush/vest"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "askbudi/roundtable",
+      "previousLabel": "AI Candidate",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwklnoj00i81p4twwyc2vrw",
+      "type": "removed",
+      "url": "https://github.com/askbudi/roundtable"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "Dash",
+      "previousLabel": "AI Candidate",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwkpszl02da1p4th7qoredg",
+      "type": "removed",
+      "url": "https://kapeli.com/dash"
+    },
+    {
+      "changedAt": "2026-12-07",
+      "name": "MyIP",
+      "previousLabel": "AI Candidate",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "cmnwm1i1d02rbvn4dz1jybuup",
+      "type": "removed",
+      "url": "https://github.com/jason5ng32/myip"
     }
   ],
-  "commitSha": "89afd5d5a655",
-  "generatedAt": "2026-12-05T10:00:14.353Z",
+  "commitSha": "d54739275150",
+  "generatedAt": "2026-12-07T10:00:15.444Z",
   "recommendations": [
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -34,10 +107,10 @@
       "sourceSignal": "Found in 5 active sources: sorrycc/awesome-javascript, rust-unofficial/awesome-rust, fffaraz/awesome-cpp +2 more",
       "sourceTraces": [
         {
-          "itemCategory": "Machine Learning",
+          "itemCategory": "Machine Learning and AI",
           "itemName": "m2cgen",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 86,
           "sourceRepo": "sorrycc/awesome-javascript",
           "sourceStatus": "BENCH",
           "sourceTitle": "awesome-javascript",
@@ -46,7 +119,7 @@
         {
           "itemCategory": "Development tools",
           "itemName": "BayesWitnesses/m2cgen",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -56,8 +129,8 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "m2cgen",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -66,8 +139,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "m2cgen",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -76,7 +149,7 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "m2cgen",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -111,7 +184,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Netron",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -121,18 +194,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "Netron",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "JavaScript",
           "itemName": "Netron",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -166,7 +239,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "cossacklabs/themis",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -176,8 +249,8 @@
         {
           "itemCategory": "Cryptography",
           "itemName": "Themis",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -186,7 +259,7 @@
         {
           "itemCategory": "Security",
           "itemName": "themis",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -221,8 +294,8 @@
         {
           "itemCategory": "Debug",
           "itemName": "Bencher",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -231,7 +304,7 @@
         {
           "itemCategory": "Continuous Integration",
           "itemName": "Bencher",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -266,7 +339,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "Sniffnet",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -276,7 +349,7 @@
         {
           "itemCategory": "Developer Tools",
           "itemName": "Sniffnet",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -286,51 +359,6 @@
       ],
       "summary": "Cross-platform application to monitor your network traffic with ease",
       "url": "https://github.com/gyulyvgc/sniffnet"
-    },
-    {
-      "caveat": "Cross-source coverage is limited.",
-      "domain": "web",
-      "id": "cmnwm25610313vn4dbca3wvvp",
-      "label": "Human Pick",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "swiper",
-      "rationale": "docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior.",
-      "review": {
-        "caveat": "Cross-source coverage is limited.",
-        "notes": "docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior.",
-        "reviewedAt": "2026-07-11",
-        "reviewedBy": "Juan",
-        "status": "Human Pick"
-      },
-      "slug": "nolimits4web-swiper",
-      "sourceSignal": "Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue",
-      "sourceTraces": [
-        {
-          "itemCategory": "Sliders",
-          "itemName": "Swiper",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-javascript",
-          "sourceUrl": "https://github.com/sorrycc/awesome-javascript"
-        },
-        {
-          "itemCategory": "Components & Libraries",
-          "itemName": "swiper",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        }
-      ],
-      "summary": "docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior.",
-      "url": "https://github.com/nolimits4web/swiper"
     },
     {
       "caveat": "Cross-source coverage is limited.",
@@ -356,7 +384,7 @@
         {
           "itemCategory": "Model, Data and Experiment Management",
           "itemName": "Aim",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -366,8 +394,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Aim",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -376,51 +404,6 @@
       ],
       "summary": "A super-easy way to record, search and compare AI experiments.",
       "url": "https://github.com/aimhubio/aim"
-    },
-    {
-      "caveat": "Cross-source coverage is limited.",
-      "domain": "web",
-      "id": "cmnwm2lwh038nvn4dexrj3he3",
-      "label": "Worth Trying",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "Bit",
-      "rationale": "Manage and reuse vue components between projects. Easily isolate and share components from any project without changing its , organize curated...",
-      "review": {
-        "caveat": "Cross-source coverage is limited.",
-        "notes": "Manage and reuse vue components between projects. Easily isolate and share components from any project without changing its , organize curated...",
-        "reviewedAt": "2026-06-23",
-        "reviewedBy": "Juan",
-        "status": "Worth Trying"
-      },
-      "slug": "teambit-bit",
-      "sourceSignal": "Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue",
-      "sourceTraces": [
-        {
-          "itemCategory": "Component Management",
-          "itemName": "Bit",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-javascript",
-          "sourceUrl": "https://github.com/sorrycc/awesome-javascript"
-        },
-        {
-          "itemCategory": "Components & Libraries",
-          "itemName": "Bit",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        }
-      ],
-      "summary": "Manage and reuse vue components between projects. Easily isolate and share components from any project without changing its , organize curated collections and install in different projects.",
-      "url": "https://github.com/teambit/bit"
     },
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -446,7 +429,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "huggingface/candle",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -456,8 +439,8 @@
         {
           "itemCategory": "Rust",
           "itemName": "candle",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -491,7 +474,7 @@
         {
           "itemCategory": "Data Storage Optimisation",
           "itemName": "Chroma",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -501,10 +484,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "chromadb",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -536,7 +519,7 @@
         {
           "itemCategory": "Industry Strength Information Retrieval",
           "itemName": "Mem0",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -546,151 +529,16 @@
         {
           "itemCategory": "Projects",
           "itemName": "mem0",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
       ],
       "summary": "Mem0 enhances AI assistants and agents with an intelligent memory layer, enabling personalized AI interactions.",
       "url": "https://github.com/mem0ai/mem0"
-    },
-    {
-      "caveat": "Cross-source coverage is limited.",
-      "domain": "web",
-      "id": "cmnwm26jb031ovn4dqwkn6frh",
-      "label": "Worth Trying",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "schedule-x",
-      "rationale": "UI de calidad material design que ahorra semanas de trabajo visual en scheduling apps",
-      "review": {
-        "caveat": "Cross-source coverage is limited.",
-        "notes": "UI de calidad material design que ahorra semanas de trabajo visual en scheduling apps",
-        "reviewedAt": "2026-06-23",
-        "reviewedBy": "Juan",
-        "status": "Worth Trying"
-      },
-      "slug": "schedule-x-schedule-x",
-      "sourceSignal": "Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue",
-      "sourceTraces": [
-        {
-          "itemCategory": "Form Widgets",
-          "itemName": "Schedule-X",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-javascript",
-          "sourceUrl": "https://github.com/sorrycc/awesome-javascript"
-        },
-        {
-          "itemCategory": "Components & Libraries",
-          "itemName": "schedule-x",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        }
-      ],
-      "summary": "Material design event calendar and date picker components. Demo site: https://schedule-x.dev/",
-      "url": "https://github.com/schedule-x/schedule-x"
-    },
-    {
-      "caveat": "Cross-source coverage is limited.",
-      "domain": "web",
-      "id": "cmnwm2931032vvn4d9n5knlw6",
-      "label": "Worth Trying",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "tsParticles",
-      "rationale": "A lightweight Javascript library to easily create highly configurable and interactive particle animations",
-      "review": {
-        "caveat": "Cross-source coverage is limited.",
-        "notes": "A lightweight Javascript library to easily create highly configurable and interactive particle animations",
-        "reviewedAt": "2026-06-23",
-        "reviewedBy": "Juan",
-        "status": "Worth Trying"
-      },
-      "slug": "matteobruni-tsparticles",
-      "sourceSignal": "Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue",
-      "sourceTraces": [
-        {
-          "itemCategory": "Animations",
-          "itemName": "tsParticles",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-javascript",
-          "sourceUrl": "https://github.com/sorrycc/awesome-javascript"
-        },
-        {
-          "itemCategory": "Components & Libraries",
-          "itemName": "tsParticles",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        }
-      ],
-      "summary": "A lightweight Javascript library to easily create highly configurable and interactive particle animations",
-      "url": "https://github.com/matteobruni/tsparticles"
-    },
-    {
-      "caveat": "Cross-source coverage is limited.",
-      "domain": "web",
-      "id": "cmnwknh9h01bn1p4tq05njnh3",
-      "label": "Worth Trying",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "Vest",
-      "rationale": "Sintaxis intuitiva para validaciones complejas",
-      "review": {
-        "caveat": "Cross-source coverage is limited.",
-        "notes": "Sintaxis intuitiva para validaciones complejas",
-        "reviewedAt": "2026-06-23",
-        "reviewedBy": "Juan",
-        "status": "Worth Trying"
-      },
-      "slug": "ealush-vest",
-      "sourceSignal": "Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue",
-      "sourceTraces": [
-        {
-          "itemCategory": "Validation",
-          "itemName": "vest",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
-          "sourceRepo": "sorrycc/awesome-javascript",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-javascript",
-          "sourceUrl": "https://github.com/sorrycc/awesome-javascript"
-        },
-        {
-          "itemCategory": "Components & Libraries",
-          "itemName": "vest",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        }
-      ],
-      "summary": "Validations framework inspired by unit testing frameworks.",
-      "url": "https://github.com/ealush/vest"
     },
     {
       "caveat": "Useful standard, but not a discovery or emerging pick.",
@@ -716,7 +564,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "PyTorch",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -726,18 +574,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "PyTorch",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Artificial Intelligence",
           "itemName": "PyTorch",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -746,8 +594,8 @@
         {
           "itemCategory": "Python",
           "itemName": "PyTorch",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -756,10 +604,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "pytorch",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -790,7 +638,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "XGBoost",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -800,18 +648,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "XGBoost",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Machine Learning",
           "itemName": "xgboost",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -820,8 +668,8 @@
         {
           "itemCategory": "C++",
           "itemName": "XGBoost",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -830,10 +678,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "xgboost",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -864,18 +712,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "CatBoost",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Machine Learning",
           "itemName": "catboost",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -884,8 +732,8 @@
         {
           "itemCategory": "C++",
           "itemName": "CatBoost",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -894,10 +742,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "catboost",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -928,7 +776,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Bokeh",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -938,8 +786,8 @@
         {
           "itemCategory": "Python",
           "itemName": "bokeh",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -948,10 +796,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "bokeh",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -982,7 +830,7 @@
         {
           "itemCategory": "Evaluation and Monitoring",
           "itemName": "Deepchecks",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -992,18 +840,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "Deepchecks",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "Deepchecks",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1036,7 +884,7 @@
         {
           "itemCategory": "AutoML",
           "itemName": "Feature Engine",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1046,8 +894,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Feature-engine",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1056,10 +904,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "feature-engine",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1090,7 +938,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "gradio",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1100,8 +948,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Gradio",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1110,10 +958,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "gradio",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1144,7 +992,7 @@
         {
           "itemCategory": "Model Training and Orchestration",
           "itemName": "H2O-3",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1154,8 +1002,8 @@
         {
           "itemCategory": "Java",
           "itemName": "H2O",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1164,10 +1012,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "h2o",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1198,7 +1046,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "LightGBM",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1208,18 +1056,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "LightGBM",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "C++",
           "itemName": "LightGBM",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1252,18 +1100,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "scikit-image",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "Scikit-Image",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1272,10 +1120,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "scikit-image",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1306,7 +1154,7 @@
         {
           "itemCategory": "Industry Strength Natural Language Processing",
           "itemName": "SpaCy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1316,8 +1164,8 @@
         {
           "itemCategory": "Python",
           "itemName": "spaCy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1326,10 +1174,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "spacy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1351,7 +1199,7 @@
       "review": {
         "caveat": "Candidate still needs human review before endorsement.",
         "notes": "APIs consistentes y bien testeadas",
-        "reviewedAt": "2026-10-07",
+        "reviewedAt": "2026-12-06",
         "status": "AI Candidate"
       },
       "slug": "dlr-rm-stable-baselines3",
@@ -1360,7 +1208,7 @@
         {
           "itemCategory": "Industry Strength Reinforcement Learning",
           "itemName": "Stable Baselines",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1370,8 +1218,8 @@
         {
           "itemCategory": "Go",
           "itemName": "stable-baselines3",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1380,10 +1228,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "stable-baselines3",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1414,7 +1262,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Streamlit",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1424,8 +1272,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Streamlit",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1434,10 +1282,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "streamlit",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1468,7 +1316,7 @@
         {
           "itemCategory": "Industry Strength Natural Language Processing",
           "itemName": "Transformers",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1478,8 +1326,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Transformers",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1488,10 +1336,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "transformers",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1522,7 +1370,7 @@
         {
           "itemCategory": "Privacy and Safety",
           "itemName": "AI Job Displacement Tracker",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1532,10 +1380,10 @@
         {
           "itemCategory": "Fun",
           "itemName": "AI Displacement Tracker",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         }
@@ -1566,7 +1414,7 @@
         {
           "itemCategory": "Database",
           "itemName": "GoSQLX",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -1576,7 +1424,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "ajitpratap0/GoSQLX",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -1610,7 +1458,7 @@
         {
           "itemCategory": "Data Pipeline",
           "itemName": "Apache Airflow",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1620,10 +1468,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "apache-airflow",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1654,7 +1502,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Apache ECharts",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1664,8 +1512,8 @@
         {
           "itemCategory": "Data Visualization",
           "itemName": "echarts",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 86,
           "sourceRepo": "sorrycc/awesome-javascript",
           "sourceStatus": "BENCH",
           "sourceTitle": "awesome-javascript",
@@ -1698,7 +1546,7 @@
         {
           "itemCategory": "Data Stream Processing",
           "itemName": "Apache Spark",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -1708,8 +1556,8 @@
         {
           "itemCategory": "Java",
           "itemName": "Spark",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -1742,7 +1590,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "ashvardanian/NumKong",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -1752,8 +1600,8 @@
         {
           "itemCategory": "Math",
           "itemName": "NumKong",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -1786,7 +1634,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "ashvardanian/stringzilla",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -1796,8 +1644,8 @@
         {
           "itemCategory": "Miscellaneous",
           "itemName": "StringZilla",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -1806,50 +1654,6 @@
       ],
       "summary": "SIMD-accelerated string search, sort, edit distances, alignments, and generators for x86 AVX2 & AVX-512, and Arm NEON",
       "url": "https://github.com/ashvardanian/stringzilla"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "ai-ml",
-      "id": "cmnwklnoj00i81p4twwyc2vrw",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "askbudi/roundtable",
-      "rationale": "📇 ☁️ 🏠 🍎 🪟 🐧 Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent...",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "📇 ☁️ 🏠 🍎 🪟 🐧 Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent...",
-        "reviewedAt": "2026-04-13",
-        "status": "AI Candidate"
-      },
-      "slug": "askbudi-roundtable",
-      "sourceSignal": "Found in 2 active sources: vuejs/awesome-vue, punkpeye/awesome-mcp-servers",
-      "sourceTraces": [
-        {
-          "itemCategory": "Components & Libraries",
-          "itemName": "Roundtable",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        },
-        {
-          "itemCategory": "Server Implementations",
-          "itemName": "askbudi/roundtable",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
-          "sourceRepo": "punkpeye/awesome-mcp-servers",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-mcp-servers",
-          "sourceUrl": "https://github.com/punkpeye/awesome-mcp-servers"
-        }
-      ],
-      "summary": "📇 ☁️ 🏠 🍎 🪟 🐧 Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent auto-discovery and standardized MCP interface, providing zero-configuration access...",
-      "url": "https://github.com/askbudi/roundtable"
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
@@ -1874,7 +1678,7 @@
         {
           "itemCategory": "Development tools",
           "itemName": "astral-sh/ruff",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -1884,10 +1688,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "ruff",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -1919,16 +1723,16 @@
           "itemCategory": "↑ Privacy and Encryption Tools",
           "itemName": "Bitwarden",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Utilities",
           "itemName": "Bitwarden",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -1963,16 +1767,16 @@
           "itemCategory": "↑ Browsers",
           "itemName": "Brave",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Browsers",
           "itemName": "Brave",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -2006,7 +1810,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Bread Dataset Viewer",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2016,8 +1820,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "Bread Dataset Viewer",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2050,7 +1854,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Bread WandB Viewer",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2060,8 +1864,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "Bread WandB Viewer",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2094,7 +1898,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "burn",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -2104,8 +1908,8 @@
         {
           "itemCategory": "Rust",
           "itemName": "burn",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2138,18 +1942,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "C3",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "JavaScript",
           "itemName": "C3.js",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2182,18 +1986,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "Catalyst",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "Catalyst",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2226,8 +2030,8 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "CCV",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -2236,8 +2040,8 @@
         {
           "itemCategory": "C",
           "itemName": "CCV",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2270,7 +2074,7 @@
         {
           "itemCategory": "Data Annotation and Synthesis",
           "itemName": "cleanlab",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2280,8 +2084,8 @@
         {
           "itemCategory": "Python",
           "itemName": "cleanlab",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2314,7 +2118,7 @@
         {
           "itemCategory": "Model, Data and Experiment Management",
           "itemName": "ClearML",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2324,8 +2128,8 @@
         {
           "itemCategory": "Python",
           "itemName": "ClearML",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2358,8 +2162,8 @@
         {
           "itemCategory": "Integrated Development Environment",
           "itemName": "CLion",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -2368,7 +2172,7 @@
         {
           "itemCategory": "Developer Tools",
           "itemName": "CLion",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -2402,8 +2206,8 @@
         {
           "itemCategory": "Go",
           "itemName": "Cloudforest",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2412,7 +2216,7 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "CloudForest",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -2446,7 +2250,7 @@
         {
           "itemCategory": "Model Training and Orchestration",
           "itemName": "CML",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2456,8 +2260,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "CML",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2490,7 +2294,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "Colossal-AI",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2500,8 +2304,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Colossal-AI",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2535,19 +2339,19 @@
           "itemCategory": "↑ Infographics and Data Visualization",
           "itemName": "csvkit",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Projects",
           "itemName": "csvkit",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -2578,7 +2382,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "CuML",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2588,10 +2392,10 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "cuML",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         }
@@ -2622,8 +2426,8 @@
         {
           "itemCategory": "Scripting",
           "itemName": "Cython",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -2632,10 +2436,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "Cython",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -2667,25 +2471,69 @@
           "itemCategory": "↑ Infographics and Data Visualization",
           "itemName": "D3js",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "Data-Driven Documents(D3js)",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         }
       ],
       "summary": "is a powerful data visualization javascript library.",
       "url": "https://d3js.org"
+    },
+    {
+      "caveat": "Candidate still needs human review before endorsement.",
+      "domain": "ai-ml",
+      "id": "cmnwkma6300sd1p4tczk8cj2c",
+      "label": "AI Candidate",
+      "maintenance": {
+        "archived": false,
+        "graveyarded": false
+      },
+      "name": "dagger/container-use",
+      "rationale": "Aislamiento real sin conflictos between agents",
+      "review": {
+        "caveat": "Candidate still needs human review before endorsement.",
+        "notes": "Aislamiento real sin conflictos between agents",
+        "reviewedAt": "2026-04-13",
+        "status": "AI Candidate"
+      },
+      "slug": "dagger-container-use",
+      "sourceSignal": "Found in 2 active sources: hesreallyhim/awesome-claude-code, punkpeye/awesome-mcp-servers",
+      "sourceTraces": [
+        {
+          "itemCategory": "Security",
+          "itemName": "Container Use",
+          "observedAt": "2026-12-07",
+          "sourceQuality": 86,
+          "sourceRepo": "hesreallyhim/awesome-claude-code",
+          "sourceStatus": "BENCH",
+          "sourceTitle": "awesome-claude-code",
+          "sourceUrl": "https://github.com/hesreallyhim/awesome-claude-code"
+        },
+        {
+          "itemCategory": "Server Implementations",
+          "itemName": "dagger/container-use",
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
+          "sourceRepo": "punkpeye/awesome-mcp-servers",
+          "sourceStatus": "ROSTER",
+          "sourceTitle": "awesome-mcp-servers",
+          "sourceUrl": "https://github.com/punkpeye/awesome-mcp-servers"
+        }
+      ],
+      "summary": "🏎️ 🏠 🐧 🍎 🪟 Containerized environments for coding agents. Multiple agents can work independently, isolated in fresh containers and git branches. No conflicts, many experiments. Full execution history, terminal...",
+      "url": "https://github.com/dagger/container-use"
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
@@ -2710,7 +2558,7 @@
         {
           "itemCategory": "Data Pipeline",
           "itemName": "Dagster",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2720,60 +2568,16 @@
         {
           "itemCategory": "Projects",
           "itemName": "dagster",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
       ],
       "summary": "A data orchestrator for machine learning, analytics, and ETL.",
       "url": "https://github.com/dagster-io/dagster"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "tooling",
-      "id": "cmnwkpszl02da1p4th7qoredg",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "Dash",
-      "rationale": "Offline API documentation browser for macOS with instant search access to Vue.js docs and 200+ other frameworks.",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "Offline API documentation browser for macOS with instant search access to Vue.js docs and 200+ other frameworks.",
-        "reviewedAt": "2026-04-13",
-        "status": "AI Candidate"
-      },
-      "slug": "kapeli",
-      "sourceSignal": "Found in 2 active sources: vuejs/awesome-vue, jaywcjlove/awesome-mac",
-      "sourceTraces": [
-        {
-          "itemCategory": "Components & Libraries",
-          "itemName": "Dash",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        },
-        {
-          "itemCategory": "Developer Tools",
-          "itemName": "Dash",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 100,
-          "sourceRepo": "jaywcjlove/awesome-mac",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-mac",
-          "sourceUrl": "https://github.com/jaywcjlove/awesome-mac"
-        }
-      ],
-      "summary": "Offline API documentation browser for macOS with instant search access to Vue.js docs and 200+ other frameworks.",
-      "url": "https://kapeli.com/dash"
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
@@ -2798,7 +2602,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "Dask",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2808,10 +2612,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "dask",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -2842,18 +2646,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "datacompy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "DataComPy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2886,7 +2690,7 @@
         {
           "itemCategory": "Numerical Libraries & Data Structures",
           "itemName": "DataFrames.jl",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -2896,8 +2700,8 @@
         {
           "itemCategory": "Julia",
           "itemName": "DataFrames",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2930,7 +2734,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "DEAP",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2940,8 +2744,8 @@
         {
           "itemCategory": "Python",
           "itemName": "deap",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -2974,7 +2778,7 @@
         {
           "itemCategory": "Deployment and Serving",
           "itemName": "DeepDetect",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -2984,8 +2788,8 @@
         {
           "itemCategory": "C++",
           "itemName": "DeepDetect",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3018,7 +2822,7 @@
         {
           "itemCategory": "Data Science Notebook",
           "itemName": "Deepnote",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3028,8 +2832,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "Deepnote",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3062,7 +2866,7 @@
         {
           "itemCategory": "Industry Strength Computer Vision",
           "itemName": "Detectron2",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3072,8 +2876,8 @@
         {
           "itemCategory": "Python",
           "itemName": "detectron2",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3106,7 +2910,7 @@
         {
           "itemCategory": "Model Training and Orchestration",
           "itemName": "Determined",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3116,8 +2920,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Determined",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3150,8 +2954,8 @@
         {
           "itemCategory": "User Interfaces",
           "itemName": "dive",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -3160,7 +2964,7 @@
         {
           "itemCategory": "Utilities",
           "itemName": "dive",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3194,18 +2998,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "dlib",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Frameworks",
           "itemName": "Dlib",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -3238,8 +3042,8 @@
         {
           "itemCategory": "Storage & Data",
           "itemName": "Docker Volume Backup",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -3248,7 +3052,7 @@
         {
           "itemCategory": "Software Packages",
           "itemName": "docker-volume-backup",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3282,7 +3086,7 @@
         {
           "itemCategory": "Model, Data and Experiment Management",
           "itemName": "Dolt",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3292,7 +3096,7 @@
         {
           "itemCategory": "Database",
           "itemName": "dolt",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3326,8 +3130,8 @@
         {
           "itemCategory": "Image Lifecycle",
           "itemName": "Dragonfly",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -3336,7 +3140,7 @@
         {
           "itemCategory": "Distributed Systems",
           "itemName": "Dragonfly",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3370,8 +3174,8 @@
         {
           "itemCategory": "Developer Workflow",
           "itemName": "Drone",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -3380,7 +3184,7 @@
         {
           "itemCategory": "Continuous Integration",
           "itemName": "drone",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3414,7 +3218,7 @@
         {
           "itemCategory": "Industry Strength Natural Language Processing",
           "itemName": "dspy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3424,10 +3228,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "dspy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -3458,7 +3262,7 @@
         {
           "itemCategory": "Model, Data and Experiment Management",
           "itemName": "DVC",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3468,8 +3272,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "DVC",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3502,7 +3306,7 @@
         {
           "itemCategory": "Market Data & Data Sources",
           "itemName": "edgartools",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -3512,10 +3316,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "edgartools",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -3546,7 +3350,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "einops",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3556,8 +3360,8 @@
         {
           "itemCategory": "Python",
           "itemName": "einops",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3590,8 +3394,8 @@
         {
           "itemCategory": "Container Operations",
           "itemName": "etcd",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -3600,7 +3404,7 @@
         {
           "itemCategory": "Server Applications",
           "itemName": "etcd",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3634,7 +3438,7 @@
         {
           "itemCategory": "Evaluation and Monitoring",
           "itemName": "Evidently",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3644,8 +3448,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Evidently",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3678,7 +3482,7 @@
         {
           "itemCategory": "Industry Strength Information Retrieval",
           "itemName": "Faiss",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3688,8 +3492,8 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "FAISS",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -3722,7 +3526,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "Flashlight",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -3732,8 +3536,8 @@
         {
           "itemCategory": "Artificial Intelligence",
           "itemName": "flashlight",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -3766,8 +3570,8 @@
         {
           "itemCategory": "Developer Workflow",
           "itemName": "Gebug",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -3776,7 +3580,7 @@
         {
           "itemCategory": "Software Packages",
           "itemName": "Gebug",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3811,19 +3615,19 @@
           "itemCategory": "↑ Social Network Analysis",
           "itemName": "Gephi",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "gephi",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         }
@@ -3854,18 +3658,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "ggplot2",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "R",
           "itemName": "ggplot2",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3898,8 +3702,8 @@
         {
           "itemCategory": "Go",
           "itemName": "GoCV",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3908,7 +3712,7 @@
         {
           "itemCategory": "Images",
           "itemName": "gocv",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3942,8 +3746,8 @@
         {
           "itemCategory": "Go",
           "itemName": "golearn",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3952,7 +3756,7 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "GoLearn",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -3986,8 +3790,8 @@
         {
           "itemCategory": "Go",
           "itemName": "gorgonia",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -3996,7 +3800,7 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "gorgonia",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -4030,8 +3834,8 @@
         {
           "itemCategory": "Go",
           "itemName": "gorse",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4040,7 +3844,7 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "gorse",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -4074,8 +3878,8 @@
         {
           "itemCategory": "Inter-process communication",
           "itemName": "gRPC",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -4084,10 +3888,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "grpcio",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -4118,7 +3922,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "GTK+",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -4128,8 +3932,8 @@
         {
           "itemCategory": "GUI",
           "itemName": "GTK+",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -4162,7 +3966,7 @@
         {
           "itemCategory": "Industry Strength Reinforcement Learning",
           "itemName": "Gymnasium",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4172,8 +3976,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Gymnasium",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4206,7 +4010,7 @@
         {
           "itemCategory": "Data Pipeline",
           "itemName": "Hamilton",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4216,8 +4020,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "Hamilton",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4250,7 +4054,7 @@
         {
           "itemCategory": "Industry Strength Natural Language Processing",
           "itemName": "Haystack",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4260,8 +4064,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Haystack",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4294,7 +4098,7 @@
         {
           "itemCategory": "Model Training and Orchestration",
           "itemName": "Hopsworks",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4304,8 +4108,8 @@
         {
           "itemCategory": "C++",
           "itemName": "Hopsworks",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4338,7 +4142,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "huggingface/tokenizers",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -4348,8 +4152,8 @@
         {
           "itemCategory": "Rust",
           "itemName": "huggingface/tokenizers",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4383,17 +4187,17 @@
           "itemCategory": "↑ Pastebins",
           "itemName": "ideone",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Online Compiler",
           "itemName": "Ideone",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -4426,7 +4230,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "ImGui",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -4436,8 +4240,8 @@
         {
           "itemCategory": "GUI",
           "itemName": "imgui",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -4470,8 +4274,8 @@
         {
           "itemCategory": "Database",
           "itemName": "Infinity",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -4480,8 +4284,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "Infinity",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4514,7 +4318,7 @@
         {
           "itemCategory": "Development tools",
           "itemName": "IntelliJ",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -4524,7 +4328,7 @@
         {
           "itemCategory": "Developer Tools",
           "itemName": "IntelliJ IDEA",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -4558,7 +4362,7 @@
         {
           "itemCategory": "Explainability and Fairness",
           "itemName": "InterpretML",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4568,8 +4372,8 @@
         {
           "itemCategory": "Python",
           "itemName": "InterpretML",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4602,7 +4406,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "Jax",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4612,10 +4416,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "jax",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -4646,7 +4450,7 @@
         {
           "itemCategory": "Data Science Notebook",
           "itemName": "Jupyter Notebooks",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4656,10 +4460,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "notebook",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -4690,8 +4494,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Neurolink",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4700,7 +4504,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "juspay/neurolink",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -4734,8 +4538,8 @@
         {
           "itemCategory": "Artificial Intelligence",
           "itemName": "Kaldi",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -4744,8 +4548,8 @@
         {
           "itemCategory": "C++",
           "itemName": "Kaldi",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4778,7 +4582,7 @@
         {
           "itemCategory": "AutoML",
           "itemName": "keras-tuner",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4788,8 +4592,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Keras Tuner",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -4822,7 +4626,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "kreuzberg-dev/kreuzberg",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -4832,10 +4636,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "kreuzberg",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -4866,8 +4670,8 @@
         {
           "itemCategory": "Running Containers",
           "itemName": "Kubernetes",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -4876,7 +4680,7 @@
         {
           "itemCategory": "Software Packages",
           "itemName": "kubernetes",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -4910,7 +4714,7 @@
         {
           "itemCategory": "Industry Strength Natural Language Processing",
           "itemName": "LangChain",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -4920,10 +4724,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "langchain",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -4954,8 +4758,8 @@
         {
           "itemCategory": "User Interfaces",
           "itemName": "lazyjournal",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -4964,7 +4768,7 @@
         {
           "itemCategory": "Logging",
           "itemName": "lazyjournal",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -4999,16 +4803,16 @@
           "itemCategory": "↑ Browsers",
           "itemName": "LibreWolf",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Browsers",
           "itemName": "LibreWolf",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -5042,7 +4846,7 @@
         {
           "itemCategory": "Industry Strength Computer Vision",
           "itemName": "LightlyTrain",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5052,8 +4856,8 @@
         {
           "itemCategory": "Python",
           "itemName": "LightlyTrain",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -5086,7 +4890,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "rust-ml/linfa",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -5096,8 +4900,8 @@
         {
           "itemCategory": "Rust",
           "itemName": "linfa",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -5130,7 +4934,7 @@
         {
           "itemCategory": "Deployment and Serving",
           "itemName": "LocalAI",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5140,7 +4944,7 @@
         {
           "itemCategory": "Artificial Intelligence",
           "itemName": "LocalAI",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -5174,8 +4978,8 @@
         {
           "itemCategory": "Docker Images",
           "itemName": "lstags",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -5184,7 +4988,7 @@
         {
           "itemCategory": "Software Packages",
           "itemName": "lstags",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -5218,7 +5022,7 @@
         {
           "itemCategory": "Data Pipeline",
           "itemName": "Luigi",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5228,10 +5032,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "luigi",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -5262,7 +5066,7 @@
         {
           "itemCategory": "Data Science Notebook",
           "itemName": "Marimo",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5272,10 +5076,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "marimo",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -5306,7 +5110,7 @@
         {
           "itemCategory": "Security",
           "itemName": "beelzebub",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -5316,7 +5120,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "mariocandela/beelzebub",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -5350,7 +5154,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "matplotlib",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5360,10 +5164,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "matplotlib",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -5394,7 +5198,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "capsule",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -5404,7 +5208,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "mavdol/capsule/mcp-server",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -5438,8 +5242,8 @@
         {
           "itemCategory": "Python",
           "itemName": "MCP Memory Service",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -5448,7 +5252,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "doobidoo/mcp-memory-service",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -5482,8 +5286,8 @@
         {
           "itemCategory": "Virtual Machines",
           "itemName": "MicroPython",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -5492,10 +5296,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "micropython",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -5526,17 +5330,17 @@
         {
           "itemCategory": "Projects",
           "itemName": "markitdown",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         },
         {
           "itemCategory": "Server Implementations",
           "itemName": "microsoft/markitdown",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -5570,7 +5374,7 @@
         {
           "itemCategory": "Data Storage Optimisation",
           "itemName": "Milvus",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5580,7 +5384,7 @@
         {
           "itemCategory": "Database",
           "itemName": "Milvus",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -5614,7 +5418,7 @@
         {
           "itemCategory": "Explainability and Fairness",
           "itemName": "mljar-supervised",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5624,8 +5428,8 @@
         {
           "itemCategory": "Python",
           "itemName": "mljar-supervised",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -5658,18 +5462,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "MLxtend",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "mlxtend",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -5702,8 +5506,8 @@
         {
           "itemCategory": "Official Projects",
           "itemName": "Moby",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -5712,7 +5516,7 @@
         {
           "itemCategory": "Software Packages",
           "itemName": "Moby",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -5722,50 +5526,6 @@
       ],
       "summary": "Collaborative project for the container ecosystem to assemble container-based systems.",
       "url": "https://github.com/moby/moby"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "devops",
-      "id": "cmnwm1i1d02rbvn4dz1jybuup",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "MyIP",
-      "rationale": "All in one IP Toolbox. Easy to check all your IPs, IP geolocation, check for DNS leaks, examine WebRTC connections, speed test, ping test, MTR...",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "All in one IP Toolbox. Easy to check all your IPs, IP geolocation, check for DNS leaks, examine WebRTC connections, speed test, ping test, MTR...",
-        "reviewedAt": "2026-04-13",
-        "status": "AI Candidate"
-      },
-      "slug": "jason5ng32-myip",
-      "sourceSignal": "Found in 2 active sources: veggiemonk/awesome-docker, vuejs/awesome-vue",
-      "sourceTraces": [
-        {
-          "itemCategory": "Container Operations",
-          "itemName": "MyIP",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
-          "sourceRepo": "veggiemonk/awesome-docker",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-docker",
-          "sourceUrl": "https://github.com/veggiemonk/awesome-docker"
-        },
-        {
-          "itemCategory": "Projects Using Vue.js",
-          "itemName": "MyIP",
-          "observedAt": "2026-11-09",
-          "sourceQuality": 88,
-          "sourceRepo": "vuejs/awesome-vue",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-vue",
-          "sourceUrl": "https://github.com/vuejs/awesome-vue"
-        }
-      ],
-      "summary": "All in one IP Toolbox. Easy to check all your IPs, IP geolocation, check for DNS leaks, examine WebRTC connections, speed test, ping test, MTR test, check availability, whois search and more. By jason5ng32.",
-      "url": "https://github.com/jason5ng32/myip"
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
@@ -5790,7 +5550,7 @@
         {
           "itemCategory": "Trading & Backtesting",
           "itemName": "nautilus_trader",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -5800,7 +5560,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "nautechsystems/nautilus_trader",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -5834,8 +5594,8 @@
         {
           "itemCategory": "Container Operations",
           "itemName": "netdata",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -5844,7 +5604,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "netdata/netdata#Netdata",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -5878,7 +5638,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "Nuklear",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -5888,8 +5648,8 @@
         {
           "itemCategory": "GUI",
           "itemName": "nuklear",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -5922,7 +5682,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "Numba",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -5932,10 +5692,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "numba",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -5966,7 +5726,7 @@
         {
           "itemCategory": "Numerical Libraries & Data Structures",
           "itemName": "numpy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -5976,8 +5736,8 @@
         {
           "itemCategory": "Python",
           "itemName": "NumPy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6010,7 +5770,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "nwiizo/tfmcp",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -6020,7 +5780,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "nwiizo/tfmcp",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -6055,16 +5815,16 @@
           "itemCategory": "↑ Other Tools",
           "itemName": "Obsidian",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Reading and Writing Tools",
           "itemName": "Obsidian",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -6098,8 +5858,8 @@
         {
           "itemCategory": "Artificial Intelligence",
           "itemName": "oneDNN",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -6108,8 +5868,8 @@
         {
           "itemCategory": "C++",
           "itemName": "oneDNN",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6143,17 +5903,17 @@
           "itemCategory": "↑ Geospatial Research and Mapping Tools",
           "itemName": "OpenLayers",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Maps",
           "itemName": "OpenLayers3",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 86,
           "sourceRepo": "sorrycc/awesome-javascript",
           "sourceStatus": "BENCH",
           "sourceTitle": "awesome-javascript",
@@ -6186,7 +5946,7 @@
         {
           "itemCategory": "Evaluation and Monitoring",
           "itemName": "Opik",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6196,8 +5956,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Opik",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6230,7 +5990,7 @@
         {
           "itemCategory": "AutoML",
           "itemName": "Optuna",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6240,8 +6000,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Optuna",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6274,8 +6034,8 @@
         {
           "itemCategory": "User Interfaces",
           "itemName": "oxker",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -6284,7 +6044,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "mrjackwills/oxker",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -6318,7 +6078,7 @@
         {
           "itemCategory": "Numerical Libraries & Data Structures",
           "itemName": "pandas",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -6328,8 +6088,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Pandas",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6362,7 +6122,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "pathwaycom/pathway",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -6372,10 +6132,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "pathway",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6406,7 +6166,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Perspective",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6417,9 +6177,9 @@
           "itemCategory": "↑ Infographics and Data Visualization",
           "itemName": "Perspective",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         }
@@ -6450,8 +6210,8 @@
         {
           "itemCategory": "Python",
           "itemName": "pgmpy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6460,10 +6220,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "pgmpy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6494,7 +6254,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Plotly",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6504,10 +6264,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "plotly",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6538,7 +6298,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "pola-rs/polars",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -6548,10 +6308,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "polars",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6582,7 +6342,7 @@
         {
           "itemCategory": "Data Pipeline",
           "itemName": "Prefect Core",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6592,10 +6352,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "prefect",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6626,7 +6386,7 @@
         {
           "itemCategory": "Evaluation and Monitoring",
           "itemName": "Promptfoo",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6636,8 +6396,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "promptfoo",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6670,7 +6430,7 @@
         {
           "itemCategory": "Trading & Backtesting",
           "itemName": "PyBroker",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -6680,8 +6440,8 @@
         {
           "itemCategory": "Python",
           "itemName": "PyBroker",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6714,17 +6474,17 @@
         {
           "itemCategory": "Projects",
           "itemName": "pydantic-ai",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         },
         {
           "itemCategory": "Server Implementations",
           "itemName": "pydantic/pydantic-ai/mcp-run-python",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -6758,8 +6518,8 @@
         {
           "itemCategory": "Python",
           "itemName": "PyMC",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6768,10 +6528,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "pymc",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6802,7 +6562,7 @@
         {
           "itemCategory": "Industry-strength Anomaly Detection",
           "itemName": "PyOD",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6812,8 +6572,8 @@
         {
           "itemCategory": "Python",
           "itemName": "PyOD",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6846,8 +6606,8 @@
         {
           "itemCategory": "Python",
           "itemName": "PyQtGraph",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6856,10 +6616,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "pyqtgraph",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6890,7 +6650,7 @@
         {
           "itemCategory": "Privacy and Safety",
           "itemName": "PySyft",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6900,8 +6660,8 @@
         {
           "itemCategory": "Python",
           "itemName": "PySyft",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -6934,7 +6694,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "PyTorch Lightning",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6944,10 +6704,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "pytorch-lightning",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -6978,7 +6738,7 @@
         {
           "itemCategory": "Industry Strength Information Retrieval",
           "itemName": "Qdrant",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -6988,7 +6748,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "Qdrant",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7022,7 +6782,7 @@
         {
           "itemCategory": "Cross-Language Frameworks",
           "itemName": "QuantLib",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -7032,8 +6792,8 @@
         {
           "itemCategory": "Math",
           "itemName": "QuantLib",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -7067,16 +6827,16 @@
           "itemCategory": "↑ News Digest and Discovery Tools",
           "itemName": "Reeder",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Reading and Writing Tools",
           "itemName": "Reeder 5",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -7110,8 +6870,8 @@
         {
           "itemCategory": "Image Lifecycle",
           "itemName": "RepoFlow",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -7120,7 +6880,7 @@
         {
           "itemCategory": "Registries",
           "itemName": "RepoFlow :heavy_dollar_sign:",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7154,7 +6914,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Rerun",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -7164,7 +6924,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "rerun",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7198,7 +6958,7 @@
         {
           "itemCategory": "Data Stream Processing",
           "itemName": "RisingWave",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -7208,7 +6968,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "RisingWaveLabs/RisingWave",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7242,8 +7002,8 @@
         {
           "itemCategory": "Frameworks",
           "itemName": "ROOT",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -7252,8 +7012,8 @@
         {
           "itemCategory": "C++",
           "itemName": "ROOT",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7286,7 +7046,7 @@
         {
           "itemCategory": "Deployment and Serving",
           "itemName": "RunAnywhere",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -7296,8 +7056,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "RunAnywhere",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7330,7 +7090,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "guillaume-be/rust-bert",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7340,8 +7100,8 @@
         {
           "itemCategory": "Rust",
           "itemName": "rust-bert",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7374,7 +7134,7 @@
         {
           "itemCategory": "Development tools",
           "itemName": "RustRover",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7384,7 +7144,7 @@
         {
           "itemCategory": "Developer Tools",
           "itemName": "RustRover",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -7418,7 +7178,7 @@
         {
           "itemCategory": "Model, Data and Experiment Management",
           "itemName": "Sacred",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -7428,8 +7188,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "Sacred",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7462,7 +7222,7 @@
         {
           "itemCategory": "Security",
           "itemName": "SafeDep/vet",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -7472,7 +7232,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "safedep/vet",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -7506,7 +7266,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "mozilla/sccache",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7516,8 +7276,8 @@
         {
           "itemCategory": "Build Systems",
           "itemName": "Sccache",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -7550,18 +7310,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "scikit-opt",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "Scikit-Opt",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7594,7 +7354,7 @@
         {
           "itemCategory": "Numerical Libraries & Data Structures",
           "itemName": "scipy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -7604,8 +7364,8 @@
         {
           "itemCategory": "Python",
           "itemName": "SciPy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7638,7 +7398,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "seaborn",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -7648,10 +7408,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "seaborn",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -7682,7 +7442,7 @@
         {
           "itemCategory": "Deployment and Serving",
           "itemName": "SGLang",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -7692,10 +7452,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "sglang",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -7726,7 +7486,7 @@
         {
           "itemCategory": "Explainability and Fairness",
           "itemName": "SHAPash",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -7736,8 +7496,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Shapash",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7771,19 +7531,19 @@
           "itemCategory": "↑ Username Check",
           "itemName": "Sherlock",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Projects",
           "itemName": "sherlock-project",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -7814,8 +7574,8 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "SHOGUN",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -7824,8 +7584,8 @@
         {
           "itemCategory": "C++",
           "itemName": "Shogun",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7858,7 +7618,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "slint-ui/slint",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -7868,8 +7628,8 @@
         {
           "itemCategory": "GUI",
           "itemName": "Slint",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -7902,8 +7662,8 @@
         {
           "itemCategory": "Go",
           "itemName": "Spago",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -7912,7 +7672,7 @@
         {
           "itemCategory": "Natural Language Processing",
           "itemName": "spaGO",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -7946,7 +7706,7 @@
         {
           "itemCategory": "Prediction Markets",
           "itemName": "SimpleFunctions",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -7956,7 +7716,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "spfunctions/simplefunctions-cli",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -7990,8 +7750,8 @@
         {
           "itemCategory": "Documentation",
           "itemName": "Sphinx",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -8000,10 +7760,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "sphinx",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -8034,7 +7794,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "ssh-vault",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -8044,7 +7804,7 @@
         {
           "itemCategory": "Security",
           "itemName": "ssh-vault",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -8078,8 +7838,8 @@
         {
           "itemCategory": "Python",
           "itemName": "statsmodels",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -8088,10 +7848,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "statsmodels",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -8122,8 +7882,8 @@
         {
           "itemCategory": "Go",
           "itemName": "SVGo",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -8132,7 +7892,7 @@
         {
           "itemCategory": "Images",
           "itemName": "svgo",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -8166,8 +7926,8 @@
         {
           "itemCategory": "Image Lifecycle",
           "itemName": "Syft",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 91,
           "sourceRepo": "veggiemonk/awesome-docker",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-docker",
@@ -8176,7 +7936,7 @@
         {
           "itemCategory": "Package Management",
           "itemName": "syft",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -8210,8 +7970,8 @@
         {
           "itemCategory": "Python",
           "itemName": "SymPy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -8220,10 +7980,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "sympy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -8254,7 +8014,7 @@
         {
           "itemCategory": "Data Annotation and Synthesis",
           "itemName": "TabGAN",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8264,10 +8024,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "TabGAN",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -8298,7 +8058,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "LaurentMazare/tch-rs",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -8308,8 +8068,8 @@
         {
           "itemCategory": "Rust",
           "itemName": "tch-rs",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -8342,7 +8102,7 @@
         {
           "itemCategory": "Libraries",
           "itemName": "tencent/tquic",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -8352,8 +8112,8 @@
         {
           "itemCategory": "Networking",
           "itemName": "TQUIC",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -8386,7 +8146,7 @@
         {
           "itemCategory": "Industry Strength Reinforcement Learning",
           "itemName": "TF-Agents",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8396,10 +8156,10 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "TF-Agents",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         }
@@ -8430,7 +8190,7 @@
         {
           "itemCategory": "AutoML",
           "itemName": "TPOT",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8440,8 +8200,8 @@
         {
           "itemCategory": "Python",
           "itemName": "TPOT",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -8474,7 +8234,7 @@
         {
           "itemCategory": "AutoML",
           "itemName": "tsfresh",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8484,7 +8244,7 @@
         {
           "itemCategory": "Time Series Analysis",
           "itemName": "tsfresh",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -8518,7 +8278,7 @@
         {
           "itemCategory": "Software Packages",
           "itemName": "kubefwd",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -8528,7 +8288,7 @@
         {
           "itemCategory": "Server Implementations",
           "itemName": "txn2/kubefwd",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 97,
           "sourceRepo": "punkpeye/awesome-mcp-servers",
           "sourceStatus": "ROSTER",
@@ -8562,7 +8322,7 @@
         {
           "itemCategory": "Market Data & Data Sources",
           "itemName": "uk-company-number",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -8573,9 +8333,9 @@
           "itemCategory": "↑ Company Research",
           "itemName": "uk-company-number",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         }
@@ -8606,7 +8366,7 @@
         {
           "itemCategory": "Market Data & Data Sources",
           "itemName": "uk-sic-codes",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -8617,9 +8377,9 @@
           "itemCategory": "↑ Company Research",
           "itemName": "uk-sic-codes",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         }
@@ -8650,7 +8410,7 @@
         {
           "itemCategory": "Model Training and Orchestration",
           "itemName": "unsloth",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8660,10 +8420,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "unsloth",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -8694,7 +8454,7 @@
         {
           "itemCategory": "Applications",
           "itemName": "USearch",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -8704,8 +8464,8 @@
         {
           "itemCategory": "Machine Learning",
           "itemName": "USearch",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -8738,7 +8498,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "Vaex",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8748,8 +8508,8 @@
         {
           "itemCategory": "Python",
           "itemName": "Vaex",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -8782,7 +8542,7 @@
         {
           "itemCategory": "Industry Strength Visualisation",
           "itemName": "Vega-Altair",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8792,10 +8552,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "altair",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -8826,8 +8586,8 @@
         {
           "itemCategory": "Python",
           "itemName": "vispy",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -8836,10 +8596,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "vispy",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -8871,16 +8631,16 @@
           "itemCategory": "↑ Browsers",
           "itemName": "Vivaldi",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Browsers",
           "itemName": "Vivaldi",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -8914,18 +8674,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "vizzu",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Data Visualization",
           "itemName": "vizzu",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 86,
           "sourceRepo": "sorrycc/awesome-javascript",
           "sourceStatus": "BENCH",
           "sourceTitle": "awesome-javascript",
@@ -8958,7 +8718,7 @@
         {
           "itemCategory": "Deployment and Serving",
           "itemName": "vLLM",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -8968,10 +8728,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "vllm",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -9002,7 +8762,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "Vowpal Wabbit",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -9012,8 +8772,8 @@
         {
           "itemCategory": "C++",
           "itemName": "Vowpal Wabbit (VW)",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9046,8 +8806,8 @@
         {
           "itemCategory": "Audio",
           "itemName": "Wav2Letter++",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -9056,8 +8816,8 @@
         {
           "itemCategory": "Lua",
           "itemName": "wav2letter",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9090,8 +8850,8 @@
         {
           "itemCategory": "Integrated Development Environment",
           "itemName": "Xcode",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "fffaraz/awesome-cpp",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-cpp",
@@ -9100,7 +8860,7 @@
         {
           "itemCategory": "Developer Tools",
           "itemName": "Xcode",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -9134,18 +8894,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "xLearn",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "C++",
           "itemName": "xLearn",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9178,7 +8938,7 @@
         {
           "itemCategory": "Market Data & Data Sources",
           "itemName": "yfinance",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "wilsonfreitas/awesome-quant",
           "sourceStatus": "ROSTER",
@@ -9188,10 +8948,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "yfinance",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -9222,18 +8982,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "Yolov8",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "C",
           "itemName": "YOLOv8",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9267,19 +9027,19 @@
           "itemCategory": "↑ Video Search and Other Video Tools",
           "itemName": "yt-dlp",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Projects",
           "itemName": "yt-dlp",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -9310,7 +9070,7 @@
         {
           "itemCategory": "Model, Data and Experiment Management",
           "itemName": "Polyaxon",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -9320,18 +9080,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "Polyaxon",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "C++",
           "itemName": "Polyaxon",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9364,7 +9124,7 @@
         {
           "itemCategory": null,
           "itemName": "Awesome RAG Production",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -9374,8 +9134,8 @@
         {
           "itemCategory": "Tools",
           "itemName": "Awesome RAG Production",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9408,18 +9168,18 @@
         {
           "itemCategory": "Other Awesome Lists",
           "itemName": "Data Science IPython Notebooks.",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "data-science-ipython-notebooks",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9452,7 +9212,7 @@
         {
           "itemCategory": "Software Packages",
           "itemName": "Docker",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "avelino/awesome-go",
           "sourceStatus": "ROSTER",
@@ -9462,7 +9222,7 @@
         {
           "itemCategory": "Developer Tools",
           "itemName": "Docker",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -9496,18 +9256,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "modAL",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "modAL",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9540,7 +9300,7 @@
         {
           "itemCategory": "Model Training and Orchestration",
           "itemName": "PyCaret",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -9550,8 +9310,8 @@
         {
           "itemCategory": "C++",
           "itemName": "PyCaret",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9585,16 +9345,16 @@
           "itemCategory": "↑ Browsers",
           "itemName": "Safari",
           "observedAt": "2026-11-30",
-          "sourceQuality": 97,
+          "sourceQuality": 91,
           "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "ROSTER",
+          "sourceStatus": "BENCH",
           "sourceTitle": "awesome-osint",
           "sourceUrl": "https://github.com/jivoi/awesome-osint"
         },
         {
           "itemCategory": "Browsers",
           "itemName": "Safari",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -9619,7 +9379,7 @@
       "review": {
         "caveat": "Candidate still needs human review before endorsement.",
         "notes": "API consistente y previsible entre estimadores",
-        "reviewedAt": "2026-10-06",
+        "reviewedAt": "2026-12-05",
         "status": "Context Resource"
       },
       "slug": "scikit-learn-scikit-learn",
@@ -9628,7 +9388,7 @@
         {
           "itemCategory": "Computation and Communication Optimisation",
           "itemName": "scikit-learn",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 89,
           "sourceRepo": "EthicalML/awesome-production-machine-learning",
           "sourceStatus": "BENCH",
@@ -9638,10 +9398,10 @@
         {
           "itemCategory": "Projects",
           "itemName": "scikit-learn",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 91,
           "sourceRepo": "vinta/awesome-python",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-python",
           "sourceUrl": "https://github.com/vinta/awesome-python"
         }
@@ -9672,18 +9432,18 @@
         {
           "itemCategory": "The Data Science Toolbox",
           "itemName": "skorch",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 87,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 97,
           "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "BENCH",
+          "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-datascience",
           "sourceUrl": "https://github.com/academic/awesome-datascience"
         },
         {
           "itemCategory": "Python",
           "itemName": "skorch",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 94,
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
           "sourceRepo": "josephmisiti/awesome-machine-learning",
           "sourceStatus": "ROSTER",
           "sourceTitle": "awesome-machine-learning",
@@ -9716,7 +9476,7 @@
         {
           "itemCategory": "Development tools",
           "itemName": "Visual Studio Code",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 99,
           "sourceRepo": "rust-unofficial/awesome-rust",
           "sourceStatus": "ROSTER",
@@ -9726,7 +9486,7 @@
         {
           "itemCategory": "Developer Tools",
           "itemName": "Visual Studio Code",
-          "observedAt": "2026-11-30",
+          "observedAt": "2026-12-07",
           "sourceQuality": 100,
           "sourceRepo": "jaywcjlove/awesome-mac",
           "sourceStatus": "ROSTER",
@@ -9746,16 +9506,16 @@
     "cmnwkksix004a1p4ts95hlr2z"
   ],
   "summary": {
-    "aiCandidates": 190,
+    "aiCandidates": 188,
     "graveyard": 0,
-    "humanPicks": 6,
+    "humanPicks": 5,
     "needsReview": 0,
     "popularStandards": 1,
-    "publicRecommendations": 215,
+    "publicRecommendations": 208,
     "sources": 20
   },
   "validation": {
-    "checkedAt": "2026-12-05T10:00:14.353Z",
+    "checkedAt": "2026-12-07T10:00:15.444Z",
     "status": "pass",
     "warnings": []
   }

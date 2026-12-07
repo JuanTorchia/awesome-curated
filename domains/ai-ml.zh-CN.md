@@ -245,20 +245,6 @@ SIMD-accelerated vector distances and similarity functions for x86 AVX2 & AVX-51
 
 ---
 
-### [askbudi/roundtable](https://github.com/askbudi/roundtable)
-
-![](https://img.shields.io/github/stars/askbudi/roundtable?style=flat-square&label=⭐) · 收录于 2 个活跃来源: vuejs/awesome-vue, punkpeye/awesome-mcp-servers
-
-**审核:** AI Candidate · **说明 / 审核:** 候选工具仍需人工审核后才能获得认可。
-
-📇 ☁️ 🏠 🍎 🪟 🐧 Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent auto-discovery and standardized MCP interface, providing zero-configuration access...
-
-**收录原因:** 📇 ☁️ 🏠 🍎 🪟 🐧 Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent...
-
-**证据记录:** [完整证据](../catalog/ai-ml.md#askbudi-roundtable-askbudi-roundtable) · [data/latest.json](../data/latest.json)
-
----
-
 ### [Bread WandB Viewer](https://github.com/bread-technologies/bread_wandb_viewer_extension)
 
 ![](https://img.shields.io/github/stars/bread-technologies/bread_wandb_viewer_extension?style=flat-square&label=⭐) · 收录于 2 个活跃来源: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
@@ -340,6 +326,20 @@ A library for doing continuous integration with ML projects. Use GitHub Actions 
 **收录原因:** A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like...
 
 **证据记录:** [完整证据](../catalog/ai-ml.md#cml-iterative-cml) · [data/latest.json](../data/latest.json)
+
+---
+
+### [dagger/container-use](https://github.com/dagger/container-use)
+
+![](https://img.shields.io/github/stars/dagger/container-use?style=flat-square&label=⭐) · 收录于 2 个活跃来源: hesreallyhim/awesome-claude-code, punkpeye/awesome-mcp-servers
+
+**审核:** AI Candidate · **说明 / 审核:** 候选工具仍需人工审核后才能获得认可。
+
+🏎️ 🏠 🐧 🍎 🪟 Containerized environments for coding agents. Multiple agents can work independently, isolated in fresh containers and git branches. No conflicts, many experiments. Full execution history, terminal...
+
+**收录原因:** Aislamiento real sin conflictos between agents
+
+**证据记录:** [完整证据](../catalog/ai-ml.md#dagger-container-use-dagger-container-use) · [data/latest.json](../data/latest.json)
 
 ---
 

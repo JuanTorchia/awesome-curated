@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-05 · Tool entries: 41
+Generated: 2026-12-07 · Tool entries: 41
 
 ### <a id="gradio-gradio-app-gradio"></a>[gradio](https://github.com/gradio-app/gradio)
 
@@ -16,9 +16,9 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -34,9 +34,9 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -52,8 +52,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-11-30
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · ROSTER · quality 97 · observed 2026-11-30
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · ROSTER · quality 97 · observed 2026-12-07
 
 ---
 
@@ -69,8 +69,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -86,8 +86,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 87 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 86 · observed 2026-12-07
 
 ---
 
@@ -103,8 +103,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -120,8 +120,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · BENCH · quality 87 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -137,8 +137,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -154,8 +154,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · BENCH · quality 91 · observed 2026-11-30
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -171,8 +171,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · BENCH · quality 87 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-07
 
 ---
 
@@ -188,8 +188,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -205,8 +205,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -222,8 +222,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · BENCH · quality 87 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -239,8 +239,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -256,8 +256,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -273,8 +273,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
 
 ---
 
@@ -290,8 +290,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -307,8 +307,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker) · ROSTER · quality 97 · observed 2026-11-30
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-11-30
+- [veggiemonk/awesome-docker](https://github.com/veggiemonk/awesome-docker) · ROSTER · quality 91 · observed 2026-12-07
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
 
 ---
 
@@ -324,8 +324,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-11-30
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · BENCH · quality 87 · observed 2026-11-30
+- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · BENCH · quality 91 · observed 2026-11-30
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-07
 
 ---
 
@@ -341,8 +341,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · BENCH · quality 87 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -358,8 +358,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -375,8 +375,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -392,8 +392,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -409,8 +409,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -426,8 +426,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -443,8 +443,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · BENCH · quality 91 · observed 2026-11-30
 
 ---
 
@@ -460,8 +460,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -477,8 +477,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -494,8 +494,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -511,8 +511,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -528,8 +528,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-07
 
 ---
 
@@ -545,8 +545,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-07
 
 ---
 
@@ -562,8 +562,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -579,8 +579,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -596,8 +596,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -613,8 +613,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
 
 ---
 
@@ -630,8 +630,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 
@@ -647,8 +647,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -664,8 +664,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 94 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---
 
@@ -681,8 +681,8 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · BENCH · quality 87 · observed 2026-11-30
-- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 87 · observed 2026-11-30
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-07
+- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 86 · observed 2026-12-07
 
 ---
 
@@ -698,7 +698,7 @@ Generated: 2026-12-05 · Tool entries: 41
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-11-30
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 91 · observed 2026-11-30
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
 
 ---

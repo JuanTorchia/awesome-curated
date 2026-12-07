@@ -6,9 +6,9 @@ Ler em outros idiomas: [🇬🇧 English](README.md) · [🇪🇸 Español](READ
 
 ### Um **radar semanal** de ferramentas dev encontradas em repos `awesome-*` ativos, com referências e uma seleção revisada por pessoas.
 
-[![Human Picks](https://img.shields.io/badge/Human_Picks-6-gold?style=for-the-badge)](#human-reviewed-picks)
+[![Human Picks](https://img.shields.io/badge/Human_Picks-5-gold?style=for-the-badge)](#human-reviewed-picks)
 [![Sources](https://img.shields.io/badge/Sources-20-purple?style=for-the-badge)](SOURCES.md)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-05-green?style=for-the-badge)](UPDATE-SUMMARY.md)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-07-green?style=for-the-badge)](UPDATE-SUMMARY.md)
 [![Evidence](https://img.shields.io/badge/Evidence-public_snapshot-blue?style=for-the-badge)](data/latest.json)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -20,7 +20,6 @@ Ler em outros idiomas: [🇬🇧 English](README.md) · [🇪🇸 Español](READ
 
 | Tarefa | Ferramenta | Experimente |
 |---|---|---|
-| Validar um formulário | [Vest](https://github.com/ealush/vest) · Worth Trying | [Experimente](GUIDE.md#vest) |
 | Inspecionar um modelo | [Netron](https://github.com/lutzroeder/netron) · Human Pick | [Experimente](GUIDE.md#netron) |
 
 [Exemplos reproduzíveis](GUIDE.md) · Inglês / espanhol · versões fixas, dados de teste, resultados e limites. Testes automatizados não alteram os vereditos.
@@ -33,9 +32,9 @@ Algum exemplo foi útil? Dê uma estrela no [repo](https://github.com/JuanTorchi
 
 ### Snapshot de confiança
 
-- **Última atualização gerada**: 2026-12-05
+- **Última atualização gerada**: 2026-12-07
 - **fontes ativas**: 20
-- **Human Picks**: 6
+- **Human Picks**: 5
 - **Metodologia**: [METHODOLOGY.md](METHODOLOGY.md)
 - **Fontes rastreadas**: [SOURCES.md](SOURCES.md)
 - **Resumo de mudanças**: [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md)
@@ -43,14 +42,14 @@ Algum exemplo foi útil? Dê uma estrela no [repo](https://github.com/JuanTorchi
 - **Catálogo consultável**: [TOOLS.md](TOOLS.md)
 - **Padrões populares**: 1
 - **Estado Needs Review (rever referências)**: 0
-- **AI Candidates aguardando aprovação humana**: 190
+- **AI Candidates aguardando aprovação humana**: 188
 - Os candidatos não foram recomendados por Juan. Consulte o catálogo e as páginas por domínio.
 
 ---
 
 ## 🗺️ Encontre seu stack
 
-[🌐 **Web** · 12](domains/web.pt-BR.md) · [🤖 **IA e ML** · 76](domains/ai-ml.pt-BR.md) · [🛠️ **DevOps** · 11](domains/devops.pt-BR.md) · [📱 **Mobile** · 1](domains/mobile.pt-BR.md) · [💾 **Dados e Bancos** · 41](domains/data.pt-BR.md) · [🔐 **Segurança e Cripto** · 10](domains/security.pt-BR.md) · [⚡ **Performance** · 3](domains/performance.pt-BR.md) · [🧰 **Ferramentas Dev** · 43](domains/tooling.pt-BR.md) · [🎨 **Outros** · 8](domains/other.pt-BR.md)
+[🌐 **Web** · 7](domains/web.pt-BR.md) · [🤖 **IA e ML** · 76](domains/ai-ml.pt-BR.md) · [🛠️ **DevOps** · 10](domains/devops.pt-BR.md) · [📱 **Mobile** · 1](domains/mobile.pt-BR.md) · [💾 **Dados e Bancos** · 41](domains/data.pt-BR.md) · [🔐 **Segurança e Cripto** · 10](domains/security.pt-BR.md) · [⚡ **Performance** · 3](domains/performance.pt-BR.md) · [🧰 **Ferramentas Dev** · 42](domains/tooling.pt-BR.md) · [🎨 **Outros** · 8](domains/other.pt-BR.md)
 
 ---
 
@@ -154,15 +153,15 @@ Ferramentas revisadas por pessoas e as tarefas que ajudam a resolver.
 
 ---
 
-## Candidatos à revisão humana
+## Alterações do catálogo
 
-- [Deepchecks](https://github.com/deepchecks/deepchecks) — AI & ML · Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
-- [Feature Engine](https://github.com/feature-engine/feature_engine) — AI & ML · Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-- [askbudi/roundtable](https://github.com/askbudi/roundtable) — AI & ML · Found in 2 active sources: vuejs/awesome-vue, punkpeye/awesome-mcp-servers
-- [Cython](https://github.com/cython/cython) — Performance · Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python
-- [DEAP](https://github.com/deap/deap) — AI & ML · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+- [dagger/container-use](https://github.com/dagger/container-use) — newly reviewed · AI Candidate: Aislamiento real sin conflictos between agents
+- [swiper](https://github.com/nolimits4web/swiper) — removed: No longer present in the current public recommendation set.
+- [Bit](https://github.com/teambit/bit) — removed: No longer present in the current public recommendation set.
+- [schedule-x](https://github.com/schedule-x/schedule-x) — removed: No longer present in the current public recommendation set.
+- [tsParticles](https://github.com/matteobruni/tsparticles) — removed: No longer present in the current public recommendation set.
 
-Candidatos não são recomendações pessoais. Peça uma revisão via GitHub issues ou consulte a fila completa em TOOLS.md. [GitHub issues](https://github.com/JuanTorchia/awesome-curated/issues/new/choose) · [TOOLS.md](TOOLS.md)
+See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 ---
 
@@ -172,11 +171,11 @@ Candidatos não são recomendações pessoais. Peça uma revisão via GitHub iss
 
 | Tool | O que faz | Sinal |
 |---|---|---|
-| 👤 [**swiper**](https://github.com/nolimits4web/swiper) | docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior. | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Human Pick |
-| 👤 [**Bit**](https://github.com/teambit/bit) | Manage and reuse vue components between projects. Easily isolate and share components from any project without... | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Worth Trying |
-| 👤 [**schedule-x**](https://github.com/schedule-x/schedule-x) | Material design event calendar and date picker components. Demo site: https://schedule-x.dev/ | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Worth Trying |
+| [**D3js**](https://d3js.org) | is a powerful data visualization javascript library. | Found in 2 active sources: jivoi/awesome-osint, academic/awesome-datascience · AI Candidate |
+| [**grpc**](https://github.com/grpc/grpc) | Remote Procedure Calls (RPCs) provide a useful abstraction for building distributed applications and services. The... | Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python · AI Candidate |
+| [**juspay/neurolink**](https://github.com/juspay/neurolink) | 📇 ☁️ 🏠 🍎 🪟 🐧 Making enterprise AI infrastructure universally accessible. Edge-first platform unifying 12... | Found in 2 active sources: josephmisiti/awesome-machine-learning, punkpeye/awesome-mcp-servers · AI Candidate |
 
-📖 mais 9 na [página detalhada →](domains/web.pt-BR.md)
+📖 mais 4 na [página detalhada →](domains/web.pt-BR.md)
 
 ### 🤖 IA e ML
 
@@ -196,7 +195,7 @@ Candidatos não são recomendações pessoais. Peça uma revisão via GitHub iss
 | [**docker-volume-backup**](https://github.com/offen/docker-volume-backup) | Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. | Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go · AI Candidate |
 | [**Dragonfly**](https://github.com/dragonflyoss/dragonfly2) | Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best... | Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go · AI Candidate |
 
-📖 mais 8 na [página detalhada →](domains/devops.pt-BR.md)
+📖 mais 7 na [página detalhada →](domains/devops.pt-BR.md)
 
 ### 📱 Mobile
 
@@ -244,7 +243,7 @@ Candidatos não são recomendações pessoais. Peça uma revisão via GitHub iss
 | [**Pytorch**](https://github.com/pytorch/pytorch) | PyTorch is an open source machine learning library based on the Torch library, used for applications such as... | Found in 5 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more · Popular Standard |
 | [**Bokeh**](https://github.com/bokeh/bokeh) | Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation... | Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python · AI Candidate |
 
-📖 mais 40 na [página detalhada →](domains/tooling.pt-BR.md)
+📖 mais 39 na [página detalhada →](domains/tooling.pt-BR.md)
 
 ### 🎨 Outros
 

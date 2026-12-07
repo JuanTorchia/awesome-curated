@@ -6,9 +6,9 @@
 
 ### 一个**每周开发工具雷达**，整理活跃 `awesome-*` 仓库收录的工具，提供来源记录和人工审核的精选。
 
-[![Human Picks](https://img.shields.io/badge/Human_Picks-6-gold?style=for-the-badge)](#human-reviewed-picks)
+[![Human Picks](https://img.shields.io/badge/Human_Picks-5-gold?style=for-the-badge)](#human-reviewed-picks)
 [![Sources](https://img.shields.io/badge/Sources-20-purple?style=for-the-badge)](SOURCES.md)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-05-green?style=for-the-badge)](UPDATE-SUMMARY.md)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-07-green?style=for-the-badge)](UPDATE-SUMMARY.md)
 [![Evidence](https://img.shields.io/badge/Evidence-public_snapshot-blue?style=for-the-badge)](data/latest.json)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -20,7 +20,6 @@
 
 | 任务 | 工具 | 试用 |
 |---|---|---|
-| 验证表单 | [Vest](https://github.com/ealush/vest) · Worth Trying | [试用](GUIDE.md#vest) |
 | 检查模型图 | [Netron](https://github.com/lutzroeder/netron) · Human Pick | [试用](GUIDE.md#netron) |
 
 [可复现示例](GUIDE.md) · 英语 / 西班牙语：固定版本、测试数据、结果与限制。自动化测试不改变审核标签。
@@ -33,9 +32,9 @@
 
 ### 信任快照
 
-- **最新生成更新**: 2026-12-05
+- **最新生成更新**: 2026-12-07
 - **活跃来源**: 20
-- **Human Picks**: 6
+- **Human Picks**: 5
 - **方法论**: [METHODOLOGY.md](METHODOLOGY.md)
 - **跟踪来源**: [SOURCES.md](SOURCES.md)
 - **更新摘要**: [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md)
@@ -43,14 +42,14 @@
 - **可查阅目录**: [TOOLS.md](TOOLS.md)
 - **常用标准工具**: 1
 - **Needs Review 状态（复核来源）**: 0
-- **等待人工认可的 AI Candidates**: 190
+- **等待人工认可的 AI Candidates**: 188
 - 候选工具尚未获得 Juan 的认可。请查看目录和领域页面。
 
 ---
 
 ## 🗺️ 找到你的技术栈
 
-[🌐 **Web** · 12](domains/web.zh-CN.md) · [🤖 **AI 与机器学习** · 76](domains/ai-ml.zh-CN.md) · [🛠️ **DevOps** · 11](domains/devops.zh-CN.md) · [📱 **移动端** · 1](domains/mobile.zh-CN.md) · [💾 **数据与数据库** · 41](domains/data.zh-CN.md) · [🔐 **安全与加密** · 10](domains/security.zh-CN.md) · [⚡ **性能** · 3](domains/performance.zh-CN.md) · [🧰 **开发工具** · 43](domains/tooling.zh-CN.md) · [🎨 **其他** · 8](domains/other.zh-CN.md)
+[🌐 **Web** · 7](domains/web.zh-CN.md) · [🤖 **AI 与机器学习** · 76](domains/ai-ml.zh-CN.md) · [🛠️ **DevOps** · 10](domains/devops.zh-CN.md) · [📱 **移动端** · 1](domains/mobile.zh-CN.md) · [💾 **数据与数据库** · 41](domains/data.zh-CN.md) · [🔐 **安全与加密** · 10](domains/security.zh-CN.md) · [⚡ **性能** · 3](domains/performance.zh-CN.md) · [🧰 **开发工具** · 42](domains/tooling.zh-CN.md) · [🎨 **其他** · 8](domains/other.zh-CN.md)
 
 ---
 
@@ -154,15 +153,15 @@
 
 ---
 
-## 等待人工审核的候选工具
+## 目录变更
 
-- [Deepchecks](https://github.com/deepchecks/deepchecks) — AI & ML · Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
-- [Feature Engine](https://github.com/feature-engine/feature_engine) — AI & ML · Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-- [askbudi/roundtable](https://github.com/askbudi/roundtable) — AI & ML · Found in 2 active sources: vuejs/awesome-vue, punkpeye/awesome-mcp-servers
-- [Cython](https://github.com/cython/cython) — Performance · Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python
-- [DEAP](https://github.com/deap/deap) — AI & ML · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+- [dagger/container-use](https://github.com/dagger/container-use) — newly reviewed · AI Candidate: Aislamiento real sin conflictos between agents
+- [swiper](https://github.com/nolimits4web/swiper) — removed: No longer present in the current public recommendation set.
+- [Bit](https://github.com/teambit/bit) — removed: No longer present in the current public recommendation set.
+- [schedule-x](https://github.com/schedule-x/schedule-x) — removed: No longer present in the current public recommendation set.
+- [tsParticles](https://github.com/matteobruni/tsparticles) — removed: No longer present in the current public recommendation set.
 
-候选工具不代表个人推荐。可通过 GitHub issues 请求审核，或在 TOOLS.md 查看完整队列。 [GitHub issues](https://github.com/JuanTorchia/awesome-curated/issues/new/choose) · [TOOLS.md](TOOLS.md)
+See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 ---
 
@@ -172,11 +171,11 @@
 
 | 工具 | 作用 | 信号 |
 |---|---|---|
-| 👤 [**swiper**](https://github.com/nolimits4web/swiper) | docs The most modern free mobile touch slider with hardware accelerated transitions and amazing native behavior. | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Human Pick |
-| 👤 [**Bit**](https://github.com/teambit/bit) | Manage and reuse vue components between projects. Easily isolate and share components from any project without... | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Worth Trying |
-| 👤 [**schedule-x**](https://github.com/schedule-x/schedule-x) | Material design event calendar and date picker components. Demo site: https://schedule-x.dev/ | Found in 2 active sources: sorrycc/awesome-javascript, vuejs/awesome-vue · Worth Trying |
+| [**D3js**](https://d3js.org) | is a powerful data visualization javascript library. | Found in 2 active sources: jivoi/awesome-osint, academic/awesome-datascience · AI Candidate |
+| [**grpc**](https://github.com/grpc/grpc) | Remote Procedure Calls (RPCs) provide a useful abstraction for building distributed applications and services. The... | Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python · AI Candidate |
+| [**juspay/neurolink**](https://github.com/juspay/neurolink) | 📇 ☁️ 🏠 🍎 🪟 🐧 Making enterprise AI infrastructure universally accessible. Edge-first platform unifying 12... | Found in 2 active sources: josephmisiti/awesome-machine-learning, punkpeye/awesome-mcp-servers · AI Candidate |
 
-📖 更多 9 个见[详细页面 →](domains/web.zh-CN.md)
+📖 更多 4 个见[详细页面 →](domains/web.zh-CN.md)
 
 ### 🤖 AI 与机器学习
 
@@ -196,7 +195,7 @@
 | [**docker-volume-backup**](https://github.com/offen/docker-volume-backup) | Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage. | Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go · AI Candidate |
 | [**Dragonfly**](https://github.com/dragonflyoss/dragonfly2) | Provide efficient, stable and secure file distribution and image acceleration based on p2p technology to be the best... | Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go · AI Candidate |
 
-📖 更多 8 个见[详细页面 →](domains/devops.zh-CN.md)
+📖 更多 7 个见[详细页面 →](domains/devops.zh-CN.md)
 
 ### 📱 移动端
 
@@ -244,7 +243,7 @@
 | [**Pytorch**](https://github.com/pytorch/pytorch) | PyTorch is an open source machine learning library based on the Torch library, used for applications such as... | Found in 5 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more · Popular Standard |
 | [**Bokeh**](https://github.com/bokeh/bokeh) | Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation... | Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python · AI Candidate |
 
-📖 更多 40 个见[详细页面 →](domains/tooling.zh-CN.md)
+📖 更多 39 个见[详细页面 →](domains/tooling.zh-CN.md)
 
 ### 🎨 其他
 
