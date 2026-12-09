@@ -82,8 +82,8 @@
       "url": "https://github.com/jason5ng32/myip"
     }
   ],
-  "commitSha": "46fc2baf2a51",
-  "generatedAt": "2026-12-08T10:00:18.589Z",
+  "commitSha": "ffb32586590d",
+  "generatedAt": "2026-12-09T10:00:18.699Z",
   "recommendations": [
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -5145,7 +5145,7 @@
       "review": {
         "caveat": "Candidate still needs human review before endorsement.",
         "notes": "APIs consistentes, composable transformers",
-        "reviewedAt": "2026-10-11",
+        "reviewedAt": "2026-12-08",
         "status": "AI Candidate"
       },
       "slug": "matplotlib-matplotlib",
@@ -9515,7 +9515,7 @@
     "sources": 20
   },
   "validation": {
-    "checkedAt": "2026-12-08T10:00:18.589Z",
+    "checkedAt": "2026-12-09T10:00:18.699Z",
     "status": "pass",
     "warnings": []
   }
