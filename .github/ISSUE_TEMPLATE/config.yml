@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
+  - name: Ask a question in Discussions
+    url: https://github.com/JuanTorchia/awesome-curated/discussions/new?category=q-a
+    about: Get help with the catalog, methodology, or examples.
   - name: Read the methodology
     url: https://github.com/JuanTorchia/awesome-curated/blob/main/METHODOLOGY.md
     about: Check how tools are selected before opening an issue.

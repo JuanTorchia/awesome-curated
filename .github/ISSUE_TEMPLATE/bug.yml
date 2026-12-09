@@ -1,0 +1,46 @@
+name: Report a catalog or example bug
+description: Report a broken link, invalid snapshot, or reproducible example failure.
+title: "[Bug]: "
+labels:
+  - bug
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping keep the public evidence reproducible. Do not report security vulnerabilities here; use the private path in SECURITY.md.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Catalog or source trace
+        - Reproducible example
+        - Documentation or translation
+        - Automation
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Snapshot or commit
+      description: Date, tag, or commit SHA where you observed the problem.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, runtime and versions, when relevant.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Commands, input, expected result and actual result.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Link the affected entry or file. Remove credentials and personal data.

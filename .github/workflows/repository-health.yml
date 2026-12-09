@@ -1,0 +1,28 @@
+name: Repository health
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate the public snapshot
+        run: |
+          jq -e '.summary.publicRecommendations == (.recommendations | length)' data/latest.json
+          jq -e 'all(.recommendations[]; (.name | length) > 0 and (.url | startswith("http")))' data/latest.json
+      - name: Verify practical example manifests
+        run: |
+          cd examples/practical
+          node -e 'const fs=require("fs"); for (const f of ["expected.json","manifest.json","versions.json"]) JSON.parse(fs.readFileSync(f,"utf8"));'
+      - name: Check Markdown links
+        uses: lycheeverse/lychee-action@v2.4.1
+        with:
+          args: --no-progress --accept 200,206,429 --exclude-mail README.md GUIDE.md GUIDE.es.md CONTRIBUTING.md METHODOLOGY.md SOURCES.md SECURITY.md CODE_OF_CONDUCT.md
+          fail: true
