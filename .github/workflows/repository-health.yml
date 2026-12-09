@@ -24,5 +24,5 @@ jobs:
       - name: Check Markdown links
         uses: lycheeverse/lychee-action@v2.4.1
         with:
-          args: --no-progress --accept 200,206,429 --exclude-mail README.md GUIDE.md GUIDE.es.md CONTRIBUTING.md METHODOLOGY.md SOURCES.md SECURITY.md CODE_OF_CONDUCT.md
+          args: --no-progress --accept 200,206,429 README.md GUIDE.md GUIDE.es.md CONTRIBUTING.md METHODOLOGY.md SOURCES.md SECURITY.md CODE_OF_CONDUCT.md
           fail: true

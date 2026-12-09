@@ -54,20 +54,20 @@ health**. A list with thousands of stars and no commits in two years will be
 declined — stale sources quietly poison the low-noise promise. That has already
 happened to real nominations, so please check the last commit date first.
 
-→ [Nominate a source](../../issues/new?template=nominate-source.yml)
+→ [Nominate a source](https://github.com/JuanTorchia/awesome-curated/issues/new?template=nominate-source.yml)
 
 ### 2. Challenge a classification
 
 Wrong domain, wrong label, a duplicate that should have collapsed, a verdict the
 evidence does not support. These make the output measurably better.
 
-→ [Open a classification challenge](../../issues/new?template=challenge-classification.yml)
+→ [Open a classification challenge](https://github.com/JuanTorchia/awesome-curated/issues/new?template=challenge-classification.yml)
 
 ### 3. Request human review
 
 An entry sitting on an automated verdict that deserves a person looking at it.
 
-→ [Request a review](../../issues/new?template=request-human-review.yml)
+→ [Request a review](https://github.com/JuanTorchia/awesome-curated/issues/new?template=request-human-review.yml)
 
 ### 4. Suggest a tool
 
@@ -77,7 +77,7 @@ missing source.
 
 If the tool is yours, **say so**. Disclosure is not disqualifying; hiding it is.
 
-→ [Suggest a tool](../../issues/new?template=suggest-tool.yml)
+→ [Suggest a tool](https://github.com/JuanTorchia/awesome-curated/issues/new?template=suggest-tool.yml)
 
 ## What happens after you open an issue
 

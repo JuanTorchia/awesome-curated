@@ -249,7 +249,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 | Tool | What it does | Signal |
 |---|---|---|
-| [**AI Job Displacement Tracker**](https://github.com/noahaust2/ai-displacement-tracker) | Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13... | Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience · AI Candidate |
+| **AI Job Displacement Tracker** — source currently unavailable; revalidation pending | Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13... | Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience · AI Candidate |
 | [**nautilustrader**](https://github.com/nautechsystems/nautilus_trader) | Python Rust A high-performance algorithmic trading platform and event-driven backtester. | Found in 2 active sources: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust · AI Candidate |
 | [**OpenLayers3**](https://openlayers.org) | A high-performance, feature-packed library for all your mapping needs. | Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript · AI Candidate |
 
@@ -284,7 +284,7 @@ More technical detail → [Blog series on juanchi.dev](https://juanchi.dev/blog/
 
 ## 📬 Newsletter
 
-Get the monthly digest with new tools entering the roster → [juanchi.dev/newsletter](https://juanchi.dev/newsletter)
+Follow the monthly digest in the [Awesome Curated Tools series](https://juanchi.dev/es/blog/series/awesome-curated-tools).
 
 ---
 
