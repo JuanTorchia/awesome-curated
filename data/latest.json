@@ -82,8 +82,8 @@
       "url": "https://github.com/jason5ng32/myip"
     }
   ],
-  "commitSha": "9969ec1e1506",
-  "generatedAt": "2026-12-10T10:00:17.153Z",
+  "commitSha": "c3c61993e1bf",
+  "generatedAt": "2026-12-11T10:00:17.121Z",
   "recommendations": [
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -1037,7 +1037,7 @@
       "review": {
         "caveat": "Candidate still needs human review before endorsement.",
         "notes": "Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for...",
-        "reviewedAt": "2026-06-23",
+        "reviewedAt": "2026-12-10",
         "status": "AI Candidate"
       },
       "slug": "microsoft-lightgbm",
@@ -9515,7 +9515,7 @@
     "sources": 20
   },
   "validation": {
-    "checkedAt": "2026-12-10T10:00:17.153Z",
+    "checkedAt": "2026-12-11T10:00:17.121Z",
     "status": "pass",
     "warnings": []
   }
