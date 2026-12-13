@@ -2,7 +2,7 @@
 
 <p><sub>← [Volver al main](../README.es.md)</sub></p>
 
-**0 Revisado por humano · 0 Estándares populares · 8 Candidatos de IA · 0 Estado Needs Review**
+**0 Revisado por humano · 0 Estándares populares · 7 Candidatos de IA · 0 Estado Needs Review**
 
 Catálogo consultable: [TOOLS.md](../TOOLS.md) · Snapshot de evidencia: [data/latest.json](../data/latest.json)
 
@@ -14,20 +14,6 @@ Catálogo consultable: [TOOLS.md](../TOOLS.md) · Snapshot de evidencia: [data/l
 ## Candidatos de IA
 
 Candidatos automatizados con cobertura suficiente entre fuentes; todavía no tienen aval humano.
-
-### [AI Job Displacement Tracker](https://github.com/noahaust2/ai-displacement-tracker)
-
-![](https://img.shields.io/github/stars/noahaust2/ai-displacement-tracker?style=flat-square&label=⭐) · Encontrada en 2 fuentes activas: EthicalML/awesome-production-machine-learning, academic/awesome-datascience
-
-**Revisión:** AI Candidate · **Nota / revisión:** El candidato todavía necesita revisión humana antes de recibir aval.
-
-Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13 countries, 13 sectors). Every entry includes source URLs, attribution tier, and job functions.
-
-**Por qué está incluida:** Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13 countries, 13 sectors). Every entry...
-
-**Registro de evidencia:** [Evidencia completa](../catalog/other.md#ai-job-displacement-tracker-noahaust2-ai-displacement-tracker) · [data/latest.json](../data/latest.json)
-
----
 
 ### [nautilustrader](https://github.com/nautechsystems/nautilus_trader)
 

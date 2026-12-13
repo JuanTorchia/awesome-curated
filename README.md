@@ -42,14 +42,14 @@ Found an example useful? Star the [repo](https://github.com/JuanTorchia/awesome-
 - **Inspectable catalog**: [TOOLS.md](TOOLS.md)
 - **Popular standards**: 1
 - **Needs Review label (trace recheck)**: 0
-- **AI Candidates awaiting human endorsement**: 188
+- **AI Candidates awaiting human endorsement**: 187
 - Candidates have not been endorsed by Juan. See the catalog and domain pages.
 
 ---
 
 ## 🗺️ Find your stack
 
-[🌐 **Web** · 7](domains/web.md) · [🤖 **AI & ML** · 76](domains/ai-ml.md) · [🛠️ **DevOps** · 10](domains/devops.md) · [📱 **Mobile** · 1](domains/mobile.md) · [💾 **Data & Databases** · 41](domains/data.md) · [🔐 **Security & Crypto** · 10](domains/security.md) · [⚡ **Performance** · 3](domains/performance.md) · [🧰 **Dev Tooling** · 42](domains/tooling.md) · [🎨 **Other** · 8](domains/other.md)
+[🌐 **Web** · 7](domains/web.md) · [🤖 **AI & ML** · 76](domains/ai-ml.md) · [🛠️ **DevOps** · 10](domains/devops.md) · [📱 **Mobile** · 1](domains/mobile.md) · [💾 **Data & Databases** · 41](domains/data.md) · [🔐 **Security & Crypto** · 10](domains/security.md) · [⚡ **Performance** · 3](domains/performance.md) · [🧰 **Dev Tooling** · 42](domains/tooling.md) · [🎨 **Other** · 7](domains/other.md)
 
 ---
 
@@ -249,11 +249,11 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 | Tool | What it does | Signal |
 |---|---|---|
-| [**AI Job Displacement Tracker**](https://github.com/noahaust2/ai-displacement-tracker) | Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13... | Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience · AI Candidate |
 | [**nautilustrader**](https://github.com/nautechsystems/nautilus_trader) | Python Rust A high-performance algorithmic trading platform and event-driven backtester. | Found in 2 active sources: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust · AI Candidate |
 | [**OpenLayers3**](https://openlayers.org) | A high-performance, feature-packed library for all your mapping needs. | Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript · AI Candidate |
+| [**QuantLib**](https://github.com/lballabio/quantlib) | The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance. | Found in 2 active sources: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp · AI Candidate |
 
-📖 5 more in [detail page →](domains/other.md) · Full evidence in [TOOLS.md](TOOLS.md)
+📖 4 more in [detail page →](domains/other.md) · Full evidence in [TOOLS.md](TOOLS.md)
 
 ---
 
@@ -284,7 +284,7 @@ More technical detail → [Blog series on juanchi.dev](https://juanchi.dev/blog/
 
 ## 📬 Newsletter
 
-Get the monthly digest with new tools entering the roster → [juanchi.dev/newsletter](https://juanchi.dev/newsletter)
+Get the monthly digest with new tools entering the roster → [juanchi.dev/en/blog](https://juanchi.dev/en/blog)
 
 ---
 

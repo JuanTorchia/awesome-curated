@@ -9,11 +9,11 @@
 ## Current Snapshot
 
 - Human Picks: 5
-- AI Candidates: 188
+- AI Candidates: 187
 - Popular Standards: 1
 - Needs Review: 0
 - Active Sources: 20
-- Public Recommendations: 208
+- Public Recommendations: 207
 - Graveyard tools: 0
 - Open issues: 4
 

@@ -42,14 +42,14 @@ Algum exemplo foi útil? Dê uma estrela no [repo](https://github.com/JuanTorchi
 - **Catálogo consultável**: [TOOLS.md](TOOLS.md)
 - **Padrões populares**: 1
 - **Estado Needs Review (rever referências)**: 0
-- **AI Candidates aguardando aprovação humana**: 188
+- **AI Candidates aguardando aprovação humana**: 187
 - Os candidatos não foram recomendados por Juan. Consulte o catálogo e as páginas por domínio.
 
 ---
 
 ## 🗺️ Encontre seu stack
 
-[🌐 **Web** · 7](domains/web.pt-BR.md) · [🤖 **IA e ML** · 76](domains/ai-ml.pt-BR.md) · [🛠️ **DevOps** · 10](domains/devops.pt-BR.md) · [📱 **Mobile** · 1](domains/mobile.pt-BR.md) · [💾 **Dados e Bancos** · 41](domains/data.pt-BR.md) · [🔐 **Segurança e Cripto** · 10](domains/security.pt-BR.md) · [⚡ **Performance** · 3](domains/performance.pt-BR.md) · [🧰 **Ferramentas Dev** · 42](domains/tooling.pt-BR.md) · [🎨 **Outros** · 8](domains/other.pt-BR.md)
+[🌐 **Web** · 7](domains/web.pt-BR.md) · [🤖 **IA e ML** · 76](domains/ai-ml.pt-BR.md) · [🛠️ **DevOps** · 10](domains/devops.pt-BR.md) · [📱 **Mobile** · 1](domains/mobile.pt-BR.md) · [💾 **Dados e Bancos** · 41](domains/data.pt-BR.md) · [🔐 **Segurança e Cripto** · 10](domains/security.pt-BR.md) · [⚡ **Performance** · 3](domains/performance.pt-BR.md) · [🧰 **Ferramentas Dev** · 42](domains/tooling.pt-BR.md) · [🎨 **Outros** · 7](domains/other.pt-BR.md)
 
 ---
 
@@ -249,11 +249,11 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 | Tool | O que faz | Sinal |
 |---|---|---|
-| [**AI Job Displacement Tracker**](https://github.com/noahaust2/ai-displacement-tracker) | Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13... | Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience · AI Candidate |
 | [**nautilustrader**](https://github.com/nautechsystems/nautilus_trader) | Python Rust A high-performance algorithmic trading platform and event-driven backtester. | Found in 2 active sources: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust · AI Candidate |
 | [**OpenLayers3**](https://openlayers.org) | A high-performance, feature-packed library for all your mapping needs. | Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript · AI Candidate |
+| [**QuantLib**](https://github.com/lballabio/quantlib) | The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance. | Found in 2 active sources: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp · AI Candidate |
 
-📖 mais 5 na [página detalhada →](domains/other.pt-BR.md)
+📖 mais 4 na [página detalhada →](domains/other.pt-BR.md)
 
 ---
 
@@ -284,7 +284,7 @@ Mais detalhes técnicos → [Série no blog juanchi.dev](https://juanchi.dev/blo
 
 ## 📬 Newsletter
 
-Receba o digest mensal com novas ferramentas no roster → [juanchi.dev/newsletter](https://juanchi.dev/newsletter)
+Receba o digest mensal com novas ferramentas no roster → [juanchi.dev/en/blog](https://juanchi.dev/en/blog)
 
 ---
 
