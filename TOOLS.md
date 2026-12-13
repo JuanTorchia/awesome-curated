@@ -2,14 +2,14 @@
 
 Browse a domain below for complete rationale, caveats and source traces. This index mirrors the current [data/latest.json](data/latest.json); entries retain their review labels.
 
-Generated: 2026-12-12 · Public recommendations: 207 · Tool entries: 197
+Generated: 2026-12-13 · Public recommendations: 203 · Tool entries: 193
 
 ## Browse by domain
 
 | Domain | Tool entries | Full evidence |
 |---|---:|---|
 | 🌐 Web | 7 | [Open catalog](catalog/web.md) |
-| 🤖 AI & ML | 76 | [Open catalog](catalog/ai-ml.md) |
+| 🤖 AI & ML | 74 | [Open catalog](catalog/ai-ml.md) |
 | 🛠️ DevOps | 10 | [Open catalog](catalog/devops.md) |
 | 📱 Mobile | 1 | [Open catalog](catalog/mobile.md) |
 | 💾 Data & Databases | 41 | [Open catalog](catalog/data.md) |
@@ -17,7 +17,7 @@ Generated: 2026-12-12 · Public recommendations: 207 · Tool entries: 197
 | ⚡ Performance | 3 | [Open catalog](catalog/performance.md) |
 | 🧰 Dev Tooling | 42 | [Open catalog](catalog/tooling.md) |
 | 🎓 Learning | 0 | [Open catalog](catalog/learning.md) |
-| 🎨 Other | 7 | [Open catalog](catalog/other.md) |
+| 🎨 Other | 5 | [Open catalog](catalog/other.md) |
 
 ## Review Shortlist
 
@@ -96,7 +96,6 @@ Existing TOOLS.md anchors remain here and lead to each full evidence record.
 - <a id="flashlight-flashlight-flashlight"></a>[Flashlight](catalog/ai-ml.md#flashlight-flashlight-flashlight) · AI Candidate
 - <a id="gocv-hybridgroup-gocv"></a>[GoCV](catalog/ai-ml.md#gocv-hybridgroup-gocv) · AI Candidate
 - <a id="golearn-sjwhitworth-golearn"></a>[GoLearn](catalog/ai-ml.md#golearn-sjwhitworth-golearn) · AI Candidate
-- <a id="gorse-zhenghaoz-gorse"></a>[gorse](catalog/ai-ml.md#gorse-zhenghaoz-gorse) · AI Candidate
 - <a id="gymnasium-farama-foundation-gymnasium"></a>[Gymnasium](catalog/ai-ml.md#gymnasium-farama-foundation-gymnasium) · AI Candidate
 - <a id="haystack-deepset-ai-haystack"></a>[Haystack](catalog/ai-ml.md#haystack-deepset-ai-haystack) · AI Candidate
 - <a id="hopsworks-logicalclocks-hopsworks"></a>[Hopsworks](catalog/ai-ml.md#hopsworks-logicalclocks-hopsworks) · AI Candidate
@@ -127,7 +126,6 @@ Existing TOOLS.md anchors remain here and lead to each full evidence record.
 - <a id="shapash-maif-shapash"></a>[SHAPash](catalog/ai-ml.md#shapash-maif-shapash) · AI Candidate
 - <a id="shogun-shogun-toolbox-shogun"></a>[SHOGUN](catalog/ai-ml.md#shogun-shogun-toolbox-shogun) · AI Candidate
 - <a id="spago-nlpodyssey-spago"></a>[spaGO](catalog/ai-ml.md#spago-nlpodyssey-spago) · AI Candidate
-- <a id="spfunctions-simplefunctions-cli-spfunctions-simplefunctions-cli"></a>[spfunctions/simplefunctions-cli](catalog/ai-ml.md#spfunctions-simplefunctions-cli-spfunctions-simplefunctions-cli) · AI Candidate
 - <a id="tabgan-diyago-tabular-data-generation"></a>[TabGAN](catalog/ai-ml.md#tabgan-diyago-tabular-data-generation) · AI Candidate
 - <a id="tch-rs-laurentmazare-tch-rs"></a>[tch-rs](catalog/ai-ml.md#tch-rs-laurentmazare-tch-rs) · AI Candidate
 - <a id="tf-agents-tensorflow-agents"></a>[TF-Agents](catalog/ai-ml.md#tf-agents-tensorflow-agents) · AI Candidate
@@ -271,5 +269,3 @@ Existing TOOLS.md anchors remain here and lead to each full evidence record.
 - <a id="quantlib-lballabio-quantlib"></a>[QuantLib](catalog/other.md#quantlib-lballabio-quantlib) · AI Candidate
 - <a id="reeder-5-reederapp"></a>[Reeder 5](catalog/other.md#reeder-5-reederapp) · AI Candidate
 - <a id="svgo-ajstarks-svgo"></a>[SVGo](catalog/other.md#svgo-ajstarks-svgo) · AI Candidate
-- <a id="uk-company-number-borschai-uk-company-number"></a>[uk-company-number](catalog/other.md#uk-company-number-borschai-uk-company-number) · AI Candidate
-- <a id="uk-sic-codes-borschai-uk-sic-codes"></a>[uk-sic-codes](catalog/other.md#uk-sic-codes-borschai-uk-sic-codes) · AI Candidate

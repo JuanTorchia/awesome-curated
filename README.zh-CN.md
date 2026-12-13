@@ -8,7 +8,7 @@
 
 [![Human Picks](https://img.shields.io/badge/Human_Picks-5-gold?style=for-the-badge)](#human-reviewed-picks)
 [![Sources](https://img.shields.io/badge/Sources-20-purple?style=for-the-badge)](SOURCES.md)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-12-green?style=for-the-badge)](UPDATE-SUMMARY.md)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-13-green?style=for-the-badge)](UPDATE-SUMMARY.md)
 [![Evidence](https://img.shields.io/badge/Evidence-public_snapshot-blue?style=for-the-badge)](data/latest.json)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -32,7 +32,7 @@
 
 ### 信任快照
 
-- **最新生成更新**: 2026-12-12
+- **最新生成更新**: 2026-12-13
 - **活跃来源**: 20
 - **Human Picks**: 5
 - **方法论**: [METHODOLOGY.md](METHODOLOGY.md)
@@ -42,14 +42,14 @@
 - **可查阅目录**: [TOOLS.md](TOOLS.md)
 - **常用标准工具**: 1
 - **Needs Review 状态（复核来源）**: 0
-- **等待人工认可的 AI Candidates**: 187
+- **等待人工认可的 AI Candidates**: 183
 - 候选工具尚未获得 Juan 的认可。请查看目录和领域页面。
 
 ---
 
 ## 🗺️ 找到你的技术栈
 
-[🌐 **Web** · 7](domains/web.zh-CN.md) · [🤖 **AI 与机器学习** · 76](domains/ai-ml.zh-CN.md) · [🛠️ **DevOps** · 10](domains/devops.zh-CN.md) · [📱 **移动端** · 1](domains/mobile.zh-CN.md) · [💾 **数据与数据库** · 41](domains/data.zh-CN.md) · [🔐 **安全与加密** · 10](domains/security.zh-CN.md) · [⚡ **性能** · 3](domains/performance.zh-CN.md) · [🧰 **开发工具** · 42](domains/tooling.zh-CN.md) · [🎨 **其他** · 7](domains/other.zh-CN.md)
+[🌐 **Web** · 7](domains/web.zh-CN.md) · [🤖 **AI 与机器学习** · 74](domains/ai-ml.zh-CN.md) · [🛠️ **DevOps** · 10](domains/devops.zh-CN.md) · [📱 **移动端** · 1](domains/mobile.zh-CN.md) · [💾 **数据与数据库** · 41](domains/data.zh-CN.md) · [🔐 **安全与加密** · 10](domains/security.zh-CN.md) · [⚡ **性能** · 3](domains/performance.zh-CN.md) · [🧰 **开发工具** · 42](domains/tooling.zh-CN.md) · [🎨 **其他** · 5](domains/other.zh-CN.md)
 
 ---
 
@@ -155,11 +155,10 @@
 
 ## 目录变更
 
-- [dagger/container-use](https://github.com/dagger/container-use) — newly reviewed · AI Candidate: Aislamiento real sin conflictos between agents
-- [swiper](https://github.com/nolimits4web/swiper) — removed: No longer present in the current public recommendation set.
-- [Bit](https://github.com/teambit/bit) — removed: No longer present in the current public recommendation set.
-- [schedule-x](https://github.com/schedule-x/schedule-x) — removed: No longer present in the current public recommendation set.
-- [tsParticles](https://github.com/matteobruni/tsparticles) — removed: No longer present in the current public recommendation set.
+- [gorse](https://github.com/zhenghaoz/gorse) — removed: No longer present in the current public recommendation set.
+- [spfunctions/simplefunctions-cli](https://github.com/spfunctions/simplefunctions-cli) — removed: No longer present in the current public recommendation set.
+- [uk-company-number](https://github.com/borschai/uk-company-number) — removed: No longer present in the current public recommendation set.
+- [uk-sic-codes](https://github.com/borschai/uk-sic-codes) — removed: No longer present in the current public recommendation set.
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
@@ -185,7 +184,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
 | 👤 [**Aim**](https://github.com/aimhubio/aim) | A super-easy way to record, search and compare AI experiments. | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · Worth Trying |
 
-📖 更多 73 个见[详细页面 →](domains/ai-ml.zh-CN.md)
+📖 更多 71 个见[详细页面 →](domains/ai-ml.zh-CN.md)
 
 ### 🛠️ DevOps
 
@@ -253,7 +252,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | [**OpenLayers3**](https://openlayers.org) | A high-performance, feature-packed library for all your mapping needs. | Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript · AI Candidate |
 | [**QuantLib**](https://github.com/lballabio/quantlib) | The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance. | Found in 2 active sources: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp · AI Candidate |
 
-📖 更多 4 个见[详细页面 →](domains/other.zh-CN.md)
+📖 更多 2 个见[详细页面 →](domains/other.zh-CN.md)
 
 ---
 
@@ -284,7 +283,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 ## 📬 Newsletter
 
-每月获取进入 roster 的新工具摘要 → [juanchi.dev/en/blog](https://juanchi.dev/en/blog)
+每月获取进入 roster 的新工具摘要 → [juanchi.dev/newsletter](https://juanchi.dev/en/newsletter)
 
 ---
 

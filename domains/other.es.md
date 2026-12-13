@@ -2,7 +2,7 @@
 
 <p><sub>← [Volver al main](../README.es.md)</sub></p>
 
-**0 Revisado por humano · 0 Estándares populares · 7 Candidatos de IA · 0 Estado Needs Review**
+**0 Revisado por humano · 0 Estándares populares · 5 Candidatos de IA · 0 Estado Needs Review**
 
 Catálogo consultable: [TOOLS.md](../TOOLS.md) · Snapshot de evidencia: [data/latest.json](../data/latest.json)
 
@@ -82,34 +82,6 @@ The Go Language library for SVG generation.
 **Por qué está incluida:** The Go Language library for SVG generation.
 
 **Registro de evidencia:** [Evidencia completa](../catalog/other.md#svgo-ajstarks-svgo) · [data/latest.json](../data/latest.json)
-
----
-
-### [uk-company-number](https://github.com/borschai/uk-company-number)
-
-![](https://img.shields.io/github/stars/borschai/uk-company-number?style=flat-square&label=⭐) · Encontrada en 2 fuentes activas: wilsonfreitas/awesome-quant, jivoi/awesome-osint
-
-**Revisión:** AI Candidate · **Nota / revisión:** El candidato todavía necesita revisión humana antes de recibir aval.
-
-Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI
-
-**Por qué está incluida:** Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI
-
-**Registro de evidencia:** [Evidencia completa](../catalog/other.md#uk-company-number-borschai-uk-company-number) · [data/latest.json](../data/latest.json)
-
----
-
-### [uk-sic-codes](https://github.com/borschai/uk-sic-codes)
-
-![](https://img.shields.io/github/stars/borschai/uk-sic-codes?style=flat-square&label=⭐) · Encontrada en 2 fuentes activas: wilsonfreitas/awesome-quant, jivoi/awesome-osint
-
-**Revisión:** AI Candidate · **Nota / revisión:** El candidato todavía necesita revisión humana antes de recibir aval.
-
-Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI
-
-**Por qué está incluida:** Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI
-
-**Registro de evidencia:** [Evidencia completa](../catalog/other.md#uk-sic-codes-borschai-uk-sic-codes) · [data/latest.json](../data/latest.json)
 
 ---
 

@@ -2,7 +2,7 @@
 
 <p><sub>← [メインに戻る](../README.ja.md)</sub></p>
 
-**0 人間レビュー済み · 0 広く使われる標準ツール · 7 AI 候補 · 0 Needs Review 状態**
+**0 人間レビュー済み · 0 広く使われる標準ツール · 5 AI 候補 · 0 Needs Review 状態**
 
 確認できるカタログ: [TOOLS.md](../TOOLS.md) · 根拠のスナップショット: [data/latest.json](../data/latest.json)
 
@@ -82,34 +82,6 @@ The Go Language library for SVG generation.
 **掲載理由:** The Go Language library for SVG generation.
 
 **根拠の記録:** [根拠の詳細](../catalog/other.md#svgo-ajstarks-svgo) · [data/latest.json](../data/latest.json)
-
----
-
-### [uk-company-number](https://github.com/borschai/uk-company-number)
-
-![](https://img.shields.io/github/stars/borschai/uk-company-number?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: wilsonfreitas/awesome-quant, jivoi/awesome-osint
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI
-
-**掲載理由:** Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI
-
-**根拠の記録:** [根拠の詳細](../catalog/other.md#uk-company-number-borschai-uk-company-number) · [data/latest.json](../data/latest.json)
-
----
-
-### [uk-sic-codes](https://github.com/borschai/uk-sic-codes)
-
-![](https://img.shields.io/github/stars/borschai/uk-sic-codes?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: wilsonfreitas/awesome-quant, jivoi/awesome-osint
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI
-
-**掲載理由:** Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI
-
-**根拠の記録:** [根拠の詳細](../catalog/other.md#uk-sic-codes-borschai-uk-sic-codes) · [data/latest.json](../data/latest.json)
 
 ---
 

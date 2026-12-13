@@ -2,7 +2,7 @@
 
 <p><sub>← [メインに戻る](../README.ja.md)</sub></p>
 
-**6 人間レビュー済み · 0 広く使われる標準ツール · 70 AI 候補 · 0 Needs Review 状態**
+**6 人間レビュー済み · 0 広く使われる標準ツール · 68 AI 候補 · 0 Needs Review 状態**
 
 確認できるカタログ: [TOOLS.md](../TOOLS.md) · 根拠のスナップショット: [data/latest.json](../data/latest.json)
 
@@ -385,7 +385,7 @@ Detectron2 is Facebook AI Research's next generation library that provides state
 
 ---
 
-_Showing 20 of 70. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+_Showing 20 of 68. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

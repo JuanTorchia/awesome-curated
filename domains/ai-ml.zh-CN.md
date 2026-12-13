@@ -2,7 +2,7 @@
 
 <p><sub>← [返回主页](../README.zh-CN.md)</sub></p>
 
-**6 人工审核 · 0 常用标准工具 · 70 AI 候选工具 · 0 Needs Review 状态**
+**6 人工审核 · 0 常用标准工具 · 68 AI 候选工具 · 0 Needs Review 状态**
 
 可查阅目录: [TOOLS.md](../TOOLS.md) · 证据快照: [data/latest.json](../data/latest.json)
 
@@ -385,7 +385,7 @@ Detectron2 is Facebook AI Research's next generation library that provides state
 
 ---
 
-_Showing 20 of 70. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+_Showing 20 of 68. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

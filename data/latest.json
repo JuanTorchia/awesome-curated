@@ -1,89 +1,44 @@
 {
   "changes": [
     {
-      "changedAt": "2026-12-07",
-      "currentLabel": "AI Candidate",
-      "name": "dagger/container-use",
-      "reason": "Aislamiento real sin conflictos between agents",
-      "toolId": "cmnwkma6300sd1p4tczk8cj2c",
-      "type": "newly reviewed",
-      "url": "https://github.com/dagger/container-use"
-    },
-    {
-      "changedAt": "2026-12-07",
-      "name": "swiper",
-      "previousLabel": "Human Pick",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwm25610313vn4dbca3wvvp",
-      "type": "removed",
-      "url": "https://github.com/nolimits4web/swiper"
-    },
-    {
-      "changedAt": "2026-12-07",
-      "name": "Bit",
-      "previousLabel": "Worth Trying",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwm2lwh038nvn4dexrj3he3",
-      "type": "removed",
-      "url": "https://github.com/teambit/bit"
-    },
-    {
-      "changedAt": "2026-12-07",
-      "name": "schedule-x",
-      "previousLabel": "Worth Trying",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwm26jb031ovn4dqwkn6frh",
-      "type": "removed",
-      "url": "https://github.com/schedule-x/schedule-x"
-    },
-    {
-      "changedAt": "2026-12-07",
-      "name": "tsParticles",
-      "previousLabel": "Worth Trying",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwm2931032vvn4d9n5knlw6",
-      "type": "removed",
-      "url": "https://github.com/matteobruni/tsparticles"
-    },
-    {
-      "changedAt": "2026-12-07",
-      "name": "Vest",
-      "previousLabel": "Worth Trying",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwknh9h01bn1p4tq05njnh3",
-      "type": "removed",
-      "url": "https://github.com/ealush/vest"
-    },
-    {
-      "changedAt": "2026-12-07",
-      "name": "askbudi/roundtable",
+      "changedAt": "2026-12-13",
+      "name": "gorse",
       "previousLabel": "AI Candidate",
       "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwklnoj00i81p4twwyc2vrw",
+      "toolId": "cmnwknliq01dk1p4t97i5v2rp",
       "type": "removed",
-      "url": "https://github.com/askbudi/roundtable"
+      "url": "https://github.com/zhenghaoz/gorse"
     },
     {
-      "changedAt": "2026-12-07",
-      "name": "Dash",
+      "changedAt": "2026-12-13",
+      "name": "spfunctions/simplefunctions-cli",
       "previousLabel": "AI Candidate",
       "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwkpszl02da1p4th7qoredg",
+      "toolId": "cmnwklvam00lm1p4to9e1rccd",
       "type": "removed",
-      "url": "https://kapeli.com/dash"
+      "url": "https://github.com/spfunctions/simplefunctions-cli"
     },
     {
-      "changedAt": "2026-12-07",
-      "name": "MyIP",
+      "changedAt": "2026-12-13",
+      "name": "uk-company-number",
       "previousLabel": "AI Candidate",
       "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwm1i1d02rbvn4dz1jybuup",
+      "toolId": "5a9effd0-24d7-4d37-b297-b0053141d414",
       "type": "removed",
-      "url": "https://github.com/jason5ng32/myip"
+      "url": "https://github.com/borschai/uk-company-number"
+    },
+    {
+      "changedAt": "2026-12-13",
+      "name": "uk-sic-codes",
+      "previousLabel": "AI Candidate",
+      "reason": "No longer present in the current public recommendation set.",
+      "toolId": "40fe07b2-e791-419a-8bce-caa738bf79a3",
+      "type": "removed",
+      "url": "https://github.com/borschai/uk-sic-codes"
     }
   ],
-  "commitSha": "b2a37a0dd18c",
-  "generatedAt": "2026-12-12T10:00:16.913Z",
+  "commitSha": "84aa56e285bc",
+  "generatedAt": "2026-12-13T08:30:27.405Z",
   "recommendations": [
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -3766,50 +3721,6 @@
       ],
       "summary": "graph-based computational library like Theano for Go that provides primitives for building various machine learning and neural network algorithms.",
       "url": "https://github.com/gorgonia/gorgonia"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "ai-ml",
-      "id": "cmnwknliq01dk1p4t97i5v2rp",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "gorse",
-      "rationale": "Pure Go, sin Python overhead",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "Pure Go, sin Python overhead",
-        "reviewedAt": "2026-04-13",
-        "status": "AI Candidate"
-      },
-      "slug": "zhenghaoz-gorse",
-      "sourceSignal": "Found in 2 active sources: josephmisiti/awesome-machine-learning, avelino/awesome-go",
-      "sourceTraces": [
-        {
-          "itemCategory": "Go",
-          "itemName": "gorse",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 96,
-          "sourceRepo": "josephmisiti/awesome-machine-learning",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-machine-learning",
-          "sourceUrl": "https://github.com/josephmisiti/awesome-machine-learning"
-        },
-        {
-          "itemCategory": "Machine Learning",
-          "itemName": "gorse",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 100,
-          "sourceRepo": "avelino/awesome-go",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-go",
-          "sourceUrl": "https://github.com/avelino/awesome-go"
-        }
-      ],
-      "summary": "An offline recommender system backend based on collaborative filtering written in Go.",
-      "url": "https://github.com/zhenghaoz/gorse"
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
@@ -7641,50 +7552,6 @@
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "ai-ml",
-      "id": "cmnwklvam00lm1p4to9e1rccd",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "spfunctions/simplefunctions-cli",
-      "rationale": "Output estructurado y calibrado para LLMs",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "Output estructurado y calibrado para LLMs",
-        "reviewedAt": "2026-04-13",
-        "status": "AI Candidate"
-      },
-      "slug": "spfunctions-simplefunctions-cli",
-      "sourceSignal": "Found in 2 active sources: wilsonfreitas/awesome-quant, punkpeye/awesome-mcp-servers",
-      "sourceTraces": [
-        {
-          "itemCategory": "Prediction Markets",
-          "itemName": "SimpleFunctions",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 100,
-          "sourceRepo": "wilsonfreitas/awesome-quant",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-quant",
-          "sourceUrl": "https://github.com/wilsonfreitas/awesome-quant"
-        },
-        {
-          "itemCategory": "Server Implementations",
-          "itemName": "spfunctions/simplefunctions-cli",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 97,
-          "sourceRepo": "punkpeye/awesome-mcp-servers",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-mcp-servers",
-          "sourceUrl": "https://github.com/punkpeye/awesome-mcp-servers"
-        }
-      ],
-      "summary": "📇 ☁️ Calibrated world model for AI agents from 9,700+ prediction markets. 16 MCP tools covering real-time world state, market search, thesis management, edge detection, and content enrichment across Kalshi and...",
-      "url": "https://github.com/spfunctions/simplefunctions-cli"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
       "domain": "tooling",
       "id": "cmnwkp3kh021t1p4t2kaonug7",
       "label": "AI Candidate",
@@ -8254,94 +8121,6 @@
       ],
       "summary": "🏎️ 🏠 Kubernetes bulk port forwarding with service discovery, /etc/hosts management, traffic monitoring, and pod log streaming",
       "url": "https://github.com/txn2/kubefwd"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "other",
-      "id": "5a9effd0-24d7-4d37-b297-b0053141d414",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "uk-company-number",
-      "rationale": "Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI",
-        "reviewedAt": "2026-06-23",
-        "status": "AI Candidate"
-      },
-      "slug": "borschai-uk-company-number",
-      "sourceSignal": "Found in 2 active sources: wilsonfreitas/awesome-quant, jivoi/awesome-osint",
-      "sourceTraces": [
-        {
-          "itemCategory": "Market Data & Data Sources",
-          "itemName": "uk-company-number",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 100,
-          "sourceRepo": "wilsonfreitas/awesome-quant",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-quant",
-          "sourceUrl": "https://github.com/wilsonfreitas/awesome-quant"
-        },
-        {
-          "itemCategory": "↑ Company Research",
-          "itemName": "uk-company-number",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 91,
-          "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-osint",
-          "sourceUrl": "https://github.com/jivoi/awesome-osint"
-        }
-      ],
-      "summary": "Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI",
-      "url": "https://github.com/borschai/uk-company-number"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "other",
-      "id": "40fe07b2-e791-419a-8bce-caa738bf79a3",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "uk-sic-codes",
-      "rationale": "Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI",
-        "reviewedAt": "2026-06-23",
-        "status": "AI Candidate"
-      },
-      "slug": "borschai-uk-sic-codes",
-      "sourceSignal": "Found in 2 active sources: wilsonfreitas/awesome-quant, jivoi/awesome-osint",
-      "sourceTraces": [
-        {
-          "itemCategory": "Market Data & Data Sources",
-          "itemName": "uk-sic-codes",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 100,
-          "sourceRepo": "wilsonfreitas/awesome-quant",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-quant",
-          "sourceUrl": "https://github.com/wilsonfreitas/awesome-quant"
-        },
-        {
-          "itemCategory": "↑ Company Research",
-          "itemName": "uk-sic-codes",
-          "observedAt": "2026-11-30",
-          "sourceQuality": 91,
-          "sourceRepo": "jivoi/awesome-osint",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-osint",
-          "sourceUrl": "https://github.com/jivoi/awesome-osint"
-        }
-      ],
-      "summary": "Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI",
-      "url": "https://github.com/borschai/uk-sic-codes"
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
@@ -9462,16 +9241,16 @@
     "cmnwkksix004a1p4ts95hlr2z"
   ],
   "summary": {
-    "aiCandidates": 187,
-    "graveyard": 0,
+    "aiCandidates": 183,
+    "graveyard": 5,
     "humanPicks": 5,
     "needsReview": 0,
     "popularStandards": 1,
-    "publicRecommendations": 207,
+    "publicRecommendations": 203,
     "sources": 20
   },
   "validation": {
-    "checkedAt": "2026-12-12T10:00:16.913Z",
+    "checkedAt": "2026-12-13T08:30:27.405Z",
     "status": "pass",
     "warnings": []
   }

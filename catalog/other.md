@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-12 · Tool entries: 7
+Generated: 2026-12-13 · Tool entries: 5
 
 ### <a id="nautilustrader-nautechsystems-nautilus-trader"></a>[nautilustrader](https://github.com/nautechsystems/nautilus_trader)
 
@@ -86,39 +86,5 @@ Generated: 2026-12-12 · Tool entries: 7
 
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 - [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
-
----
-
-### <a id="uk-company-number-borschai-uk-company-number"></a>[uk-company-number](https://github.com/borschai/uk-company-number)
-
-**Label:** AI Candidate · **Domain:** Other · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, jivoi/awesome-osint
-
-**Summary:** Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI
-
-**Why it is here:** Python Validate, format, and identify UK Companies House company numbers. Supports all 27 prefixes. PyPI
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · BENCH · quality 91 · observed 2026-11-30
-
----
-
-### <a id="uk-sic-codes-borschai-uk-sic-codes"></a>[uk-sic-codes](https://github.com/borschai/uk-sic-codes)
-
-**Label:** AI Candidate · **Domain:** Other · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, jivoi/awesome-osint
-
-**Summary:** Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI
-
-**Why it is here:** Python UK SIC 2007 industry classification code lookup, search, and validation. 731 codes, 21 sections. PyPI
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · BENCH · quality 91 · observed 2026-11-30
 
 ---

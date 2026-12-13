@@ -2,7 +2,7 @@
 
 <p><sub>← [Voltar ao main](../README.pt-BR.md)</sub></p>
 
-**6 Revisado por humano · 0 Padrões populares · 70 Candidatos de IA · 0 Estado Needs Review**
+**6 Revisado por humano · 0 Padrões populares · 68 Candidatos de IA · 0 Estado Needs Review**
 
 Catálogo consultável: [TOOLS.md](../TOOLS.md) · Snapshot de evidências: [data/latest.json](../data/latest.json)
 
@@ -385,7 +385,7 @@ Detectron2 is Facebook AI Research's next generation library that provides state
 
 ---
 
-_Showing 20 of 70. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+_Showing 20 of 68. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

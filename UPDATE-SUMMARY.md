@@ -2,37 +2,29 @@
 
 ## Latest Sync
 
-- Date: 2026-12-12
-- Previous public commit: b2a37a0dd18c
+- Date: 2026-12-13
+- Previous public commit: 84aa56e285bc
 - Evidence: [data/latest.json](data/latest.json)
 
 ## Current Snapshot
 
 - Human Picks: 5
-- AI Candidates: 187
+- AI Candidates: 183
 - Popular Standards: 1
 - Needs Review: 0
 - Active Sources: 20
-- Public Recommendations: 207
-- Graveyard tools: 0
+- Public Recommendations: 203
+- Graveyard tools: 5
 - Open issues: 4
 
 ## Catalog changes
 
-### Newly Reviewed
-
-- [dagger/container-use](https://github.com/dagger/container-use) (AI Candidate) — Aislamiento real sin conflictos between agents (2026-12-07)
-
 ### Removed
 
-- [swiper](https://github.com/nolimits4web/swiper) (Human Pick) — No longer present in the current public recommendation set. (2026-12-07)
-- [Bit](https://github.com/teambit/bit) (Worth Trying) — No longer present in the current public recommendation set. (2026-12-07)
-- [schedule-x](https://github.com/schedule-x/schedule-x) (Worth Trying) — No longer present in the current public recommendation set. (2026-12-07)
-- [tsParticles](https://github.com/matteobruni/tsparticles) (Worth Trying) — No longer present in the current public recommendation set. (2026-12-07)
-- [Vest](https://github.com/ealush/vest) (Worth Trying) — No longer present in the current public recommendation set. (2026-12-07)
-- [askbudi/roundtable](https://github.com/askbudi/roundtable) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-07)
-- [Dash](https://kapeli.com/dash) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-07)
-- [MyIP](https://github.com/jason5ng32/myip) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-07)
+- [gorse](https://github.com/zhenghaoz/gorse) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- [spfunctions/simplefunctions-cli](https://github.com/spfunctions/simplefunctions-cli) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- [uk-company-number](https://github.com/borschai/uk-company-number) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- [uk-sic-codes](https://github.com/borschai/uk-sic-codes) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
 
 ## Guides and examples
 

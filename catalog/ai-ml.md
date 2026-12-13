@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-12 · Tool entries: 76
+Generated: 2026-12-13 · Tool entries: 74
 
 ### <a id="bayeswitnesses-m2cgen-bayeswitnesses-m2cgen"></a>[BayesWitnesses/m2cgen](https://github.com/bayeswitnesses/m2cgen)
 
@@ -599,23 +599,6 @@ Generated: 2026-12-12 · Tool entries: 76
 
 ---
 
-### <a id="gorse-zhenghaoz-gorse"></a>[gorse](https://github.com/zhenghaoz/gorse)
-
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: josephmisiti/awesome-machine-learning, avelino/awesome-go
-
-**Summary:** An offline recommender system backend based on collaborative filtering written in Go.
-
-**Why it is here:** Pure Go, sin Python overhead
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
-
----
-
 ### <a id="gymnasium-farama-foundation-gymnasium"></a>[Gymnasium](https://github.com/farama-foundation/gymnasium)
 
 **Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
@@ -1123,23 +1106,6 @@ Generated: 2026-12-12 · Tool entries: 76
 
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 - [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
-
----
-
-### <a id="spfunctions-simplefunctions-cli-spfunctions-simplefunctions-cli"></a>[spfunctions/simplefunctions-cli](https://github.com/spfunctions/simplefunctions-cli)
-
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, punkpeye/awesome-mcp-servers
-
-**Summary:** 📇 ☁️ Calibrated world model for AI agents from 9,700+ prediction markets. 16 MCP tools covering real-time world state, market search, thesis management, edge detection, and content enrichment across Kalshi and...
-
-**Why it is here:** Output estructurado y calibrado para LLMs
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · ROSTER · quality 97 · observed 2026-12-07
 
 ---
 

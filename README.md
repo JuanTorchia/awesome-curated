@@ -8,7 +8,7 @@ Read in other languages: **🇬🇧 English** · [🇪🇸 Español](README.es.m
 
 [![Human Picks](https://img.shields.io/badge/Human_Picks-5-gold?style=for-the-badge)](#human-reviewed-picks)
 [![Sources](https://img.shields.io/badge/Sources-20-purple?style=for-the-badge)](SOURCES.md)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-12-green?style=for-the-badge)](UPDATE-SUMMARY.md)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-13-green?style=for-the-badge)](UPDATE-SUMMARY.md)
 [![Evidence](https://img.shields.io/badge/Evidence-public_snapshot-blue?style=for-the-badge)](data/latest.json)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -32,7 +32,7 @@ Found an example useful? Star the [repo](https://github.com/JuanTorchia/awesome-
 
 ### Trust snapshot
 
-- **Latest generated update**: 2026-12-12
+- **Latest generated update**: 2026-12-13
 - **active sources**: 20
 - **Human Picks**: 5
 - **Methodology**: [METHODOLOGY.md](METHODOLOGY.md)
@@ -42,14 +42,14 @@ Found an example useful? Star the [repo](https://github.com/JuanTorchia/awesome-
 - **Inspectable catalog**: [TOOLS.md](TOOLS.md)
 - **Popular standards**: 1
 - **Needs Review label (trace recheck)**: 0
-- **AI Candidates awaiting human endorsement**: 187
+- **AI Candidates awaiting human endorsement**: 183
 - Candidates have not been endorsed by Juan. See the catalog and domain pages.
 
 ---
 
 ## 🗺️ Find your stack
 
-[🌐 **Web** · 7](domains/web.md) · [🤖 **AI & ML** · 76](domains/ai-ml.md) · [🛠️ **DevOps** · 10](domains/devops.md) · [📱 **Mobile** · 1](domains/mobile.md) · [💾 **Data & Databases** · 41](domains/data.md) · [🔐 **Security & Crypto** · 10](domains/security.md) · [⚡ **Performance** · 3](domains/performance.md) · [🧰 **Dev Tooling** · 42](domains/tooling.md) · [🎨 **Other** · 7](domains/other.md)
+[🌐 **Web** · 7](domains/web.md) · [🤖 **AI & ML** · 74](domains/ai-ml.md) · [🛠️ **DevOps** · 10](domains/devops.md) · [📱 **Mobile** · 1](domains/mobile.md) · [💾 **Data & Databases** · 41](domains/data.md) · [🔐 **Security & Crypto** · 10](domains/security.md) · [⚡ **Performance** · 3](domains/performance.md) · [🧰 **Dev Tooling** · 42](domains/tooling.md) · [🎨 **Other** · 5](domains/other.md)
 
 ---
 
@@ -155,11 +155,10 @@ Human-reviewed tools and the tasks they help with.
 
 ## Catalog changes
 
-- [dagger/container-use](https://github.com/dagger/container-use) — newly reviewed · AI Candidate: Aislamiento real sin conflictos between agents
-- [swiper](https://github.com/nolimits4web/swiper) — removed: No longer present in the current public recommendation set.
-- [Bit](https://github.com/teambit/bit) — removed: No longer present in the current public recommendation set.
-- [schedule-x](https://github.com/schedule-x/schedule-x) — removed: No longer present in the current public recommendation set.
-- [tsParticles](https://github.com/matteobruni/tsparticles) — removed: No longer present in the current public recommendation set.
+- [gorse](https://github.com/zhenghaoz/gorse) — removed: No longer present in the current public recommendation set.
+- [spfunctions/simplefunctions-cli](https://github.com/spfunctions/simplefunctions-cli) — removed: No longer present in the current public recommendation set.
+- [uk-company-number](https://github.com/borschai/uk-company-number) — removed: No longer present in the current public recommendation set.
+- [uk-sic-codes](https://github.com/borschai/uk-sic-codes) — removed: No longer present in the current public recommendation set.
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
@@ -185,7 +184,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
 | 👤 [**Aim**](https://github.com/aimhubio/aim) | A super-easy way to record, search and compare AI experiments. | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · Worth Trying |
 
-📖 73 more in [detail page →](domains/ai-ml.md) · Full evidence in [TOOLS.md](TOOLS.md)
+📖 71 more in [detail page →](domains/ai-ml.md) · Full evidence in [TOOLS.md](TOOLS.md)
 
 ### 🛠️ DevOps
 
@@ -253,7 +252,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | [**OpenLayers3**](https://openlayers.org) | A high-performance, feature-packed library for all your mapping needs. | Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript · AI Candidate |
 | [**QuantLib**](https://github.com/lballabio/quantlib) | The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance. | Found in 2 active sources: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp · AI Candidate |
 
-📖 4 more in [detail page →](domains/other.md) · Full evidence in [TOOLS.md](TOOLS.md)
+📖 2 more in [detail page →](domains/other.md) · Full evidence in [TOOLS.md](TOOLS.md)
 
 ---
 
@@ -284,7 +283,7 @@ More technical detail → [Blog series on juanchi.dev](https://juanchi.dev/blog/
 
 ## 📬 Newsletter
 
-Get the monthly digest with new tools entering the roster → [juanchi.dev/en/blog](https://juanchi.dev/en/blog)
+Get the monthly digest with new tools entering the roster → [juanchi.dev/newsletter](https://juanchi.dev/en/newsletter)
 
 ---
 
