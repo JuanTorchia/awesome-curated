@@ -2,7 +2,7 @@
 
 Browse a domain below for complete rationale, caveats and source traces. This index mirrors the current [data/latest.json](data/latest.json); entries retain their review labels.
 
-Generated: 2026-12-12 · Public recommendations: 208 · Tool entries: 198
+Generated: 2026-12-12 · Public recommendations: 207 · Tool entries: 197
 
 ## Browse by domain
 
@@ -17,7 +17,7 @@ Generated: 2026-12-12 · Public recommendations: 208 · Tool entries: 198
 | ⚡ Performance | 3 | [Open catalog](catalog/performance.md) |
 | 🧰 Dev Tooling | 42 | [Open catalog](catalog/tooling.md) |
 | 🎓 Learning | 0 | [Open catalog](catalog/learning.md) |
-| 🎨 Other | 8 | [Open catalog](catalog/other.md) |
+| 🎨 Other | 7 | [Open catalog](catalog/other.md) |
 
 ## Review Shortlist
 
@@ -266,7 +266,6 @@ Existing TOOLS.md anchors remain here and lead to each full evidence record.
 
 ### 🎨 Other
 
-- <a id="ai-job-displacement-tracker-noahaust2-ai-displacement-tracker"></a>[AI Job Displacement Tracker](catalog/other.md#ai-job-displacement-tracker-noahaust2-ai-displacement-tracker) · AI Candidate
 - <a id="nautilustrader-nautechsystems-nautilus-trader"></a>[nautilustrader](catalog/other.md#nautilustrader-nautechsystems-nautilus-trader) · AI Candidate
 - <a id="openlayers3-openlayers"></a>[OpenLayers3](catalog/other.md#openlayers3-openlayers) · AI Candidate
 - <a id="quantlib-lballabio-quantlib"></a>[QuantLib](catalog/other.md#quantlib-lballabio-quantlib) · AI Candidate

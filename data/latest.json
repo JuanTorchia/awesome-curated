@@ -1349,50 +1349,6 @@
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
-      "domain": "other",
-      "id": "a7ba6da4-5545-4210-8407-5e6818f41840",
-      "label": "AI Candidate",
-      "maintenance": {
-        "archived": false,
-        "graveyarded": false
-      },
-      "name": "AI Job Displacement Tracker",
-      "rationale": "Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13 countries, 13 sectors). Every entry...",
-      "review": {
-        "caveat": "Candidate still needs human review before endorsement.",
-        "notes": "Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13 countries, 13 sectors). Every entry...",
-        "reviewedAt": "2026-06-23",
-        "status": "AI Candidate"
-      },
-      "slug": "noahaust2-ai-displacement-tracker",
-      "sourceSignal": "Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience",
-      "sourceTraces": [
-        {
-          "itemCategory": "Privacy and Safety",
-          "itemName": "AI Job Displacement Tracker",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 89,
-          "sourceRepo": "EthicalML/awesome-production-machine-learning",
-          "sourceStatus": "BENCH",
-          "sourceTitle": "awesome-production-machine-learning",
-          "sourceUrl": "https://github.com/EthicalML/awesome-production-machine-learning"
-        },
-        {
-          "itemCategory": "Fun",
-          "itemName": "AI Displacement Tracker",
-          "observedAt": "2026-12-07",
-          "sourceQuality": 97,
-          "sourceRepo": "academic/awesome-datascience",
-          "sourceStatus": "ROSTER",
-          "sourceTitle": "awesome-datascience",
-          "sourceUrl": "https://github.com/academic/awesome-datascience"
-        }
-      ],
-      "summary": "Structured, source-backed dataset tracking 96 AI-attributed workforce reductions (457K workers affected, 13 countries, 13 sectors). Every entry includes source URLs, attribution tier, and job functions.",
-      "url": "https://github.com/noahaust2/ai-displacement-tracker"
-    },
-    {
-      "caveat": "Candidate still needs human review before endorsement.",
       "domain": "data",
       "id": "cmnwkkvvp005q1p4th9f1cosu",
       "label": "AI Candidate",
@@ -9506,12 +9462,12 @@
     "cmnwkksix004a1p4ts95hlr2z"
   ],
   "summary": {
-    "aiCandidates": 188,
+    "aiCandidates": 187,
     "graveyard": 0,
     "humanPicks": 5,
     "needsReview": 0,
     "popularStandards": 1,
-    "publicRecommendations": 208,
+    "publicRecommendations": 207,
     "sources": 20
   },
   "validation": {
