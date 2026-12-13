@@ -2,14 +2,14 @@
 
 Browse a domain below for complete rationale, caveats and source traces. This index mirrors the current [data/latest.json](data/latest.json); entries retain their review labels.
 
-Generated: 2026-12-13 · Public recommendations: 203 · Tool entries: 193
+Generated: 2026-12-13 · Public recommendations: 204 · Tool entries: 194
 
 ## Browse by domain
 
 | Domain | Tool entries | Full evidence |
 |---|---:|---|
 | 🌐 Web | 7 | [Open catalog](catalog/web.md) |
-| 🤖 AI & ML | 74 | [Open catalog](catalog/ai-ml.md) |
+| 🤖 AI & ML | 75 | [Open catalog](catalog/ai-ml.md) |
 | 🛠️ DevOps | 10 | [Open catalog](catalog/devops.md) |
 | 📱 Mobile | 1 | [Open catalog](catalog/mobile.md) |
 | 💾 Data & Databases | 41 | [Open catalog](catalog/data.md) |
@@ -27,6 +27,7 @@ Automated candidates for a future human review; these are not endorsements.
 |---|---|---|---|
 | [Deepchecks](catalog/ai-ml.md#deepchecks-deepchecks-deepchecks) | AI & ML | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning | Candidate still needs human review before endorsement. |
 | [Feature Engine](catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) | AI & ML | Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python | Candidate still needs human review before endorsement. |
+| [gorse](catalog/ai-ml.md#gorse-zhenghaoz-gorse) | AI & ML | Found in 3 active sources: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning | Candidate still needs human review before endorsement. |
 | [Cython](catalog/performance.md#cython-cython-cython) | Performance | Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python | Candidate still needs human review before endorsement. |
 | [DEAP](catalog/ai-ml.md#deap-deap-deap) | AI & ML | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning | Candidate still needs human review before endorsement. |
 | [Gymnasium](catalog/ai-ml.md#gymnasium-farama-foundation-gymnasium) | AI & ML | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning | Candidate still needs human review before endorsement. |
@@ -44,7 +45,6 @@ Automated candidates for a future human review; these are not endorsements.
 | [CML](catalog/ai-ml.md#cml-iterative-cml) | AI & ML | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning | Candidate still needs human review before endorsement. |
 | [mariocandela/beelzebub](catalog/security.md#mariocandela-beelzebub-mariocandela-beelzebub) | Security & Crypto | Found in 2 active sources: avelino/awesome-go, punkpeye/awesome-mcp-servers | Candidate still needs human review before endorsement. |
 | [juspay/neurolink](catalog/web.md#juspay-neurolink-juspay-neurolink) | Web | Found in 2 active sources: josephmisiti/awesome-machine-learning, punkpeye/awesome-mcp-servers | Candidate still needs human review before endorsement. |
-| [PyOD](catalog/ai-ml.md#pyod-yzhao062-pyod) | AI & ML | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning | Candidate still needs human review before endorsement. |
 
 ## Tool directory
 
@@ -72,6 +72,7 @@ Existing TOOLS.md anchors remain here and lead to each full evidence record.
 - <a id="catboost-catboost-catboost"></a>[CatBoost](catalog/ai-ml.md#catboost-catboost-catboost) · AI Candidate
 - <a id="deepchecks-deepchecks-deepchecks"></a>[Deepchecks](catalog/ai-ml.md#deepchecks-deepchecks-deepchecks) · AI Candidate
 - <a id="feature-engine-feature-engine-feature-engine"></a>[Feature Engine](catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) · AI Candidate
+- <a id="gorse-zhenghaoz-gorse"></a>[gorse](catalog/ai-ml.md#gorse-zhenghaoz-gorse) · AI Candidate
 - <a id="h2o-3-h2oai-h2o-3"></a>[H2O-3](catalog/ai-ml.md#h2o-3-h2oai-h2o-3) · AI Candidate
 - <a id="scikit-image-scikit-image-scikit-image"></a>[Scikit-Image](catalog/ai-ml.md#scikit-image-scikit-image-scikit-image) · AI Candidate
 - <a id="spacy-explosion-spacy"></a>[SpaCy](catalog/ai-ml.md#spacy-explosion-spacy) · AI Candidate

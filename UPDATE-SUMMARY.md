@@ -3,28 +3,25 @@
 ## Latest Sync
 
 - Date: 2026-12-13
-- Previous public commit: 89810da1ac99
+- Previous public commit: 19c9483dfcb4
 - Evidence: [data/latest.json](data/latest.json)
 
 ## Current Snapshot
 
 - Human Picks: 5
-- AI Candidates: 183
+- AI Candidates: 184
 - Popular Standards: 1
 - Needs Review: 0
 - Active Sources: 20
-- Public Recommendations: 203
-- Graveyard tools: 5
+- Public Recommendations: 204
+- Graveyard tools: 4
 - Open issues: 4
 
 ## Catalog changes
 
-### Removed
+### Newly Reviewed
 
-- gorse (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
-- spfunctions/simplefunctions-cli (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
-- uk-company-number (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
-- uk-sic-codes (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- [gorse](https://github.com/gorse-io/gorse) (AI Candidate) — Pure Go, sin Python overhead (2026-12-13)
 
 ## Guides and examples
 

@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-13 · Tool entries: 74
+Generated: 2026-12-13 · Tool entries: 75
 
 ### <a id="bayeswitnesses-m2cgen-bayeswitnesses-m2cgen"></a>[BayesWitnesses/m2cgen](https://github.com/bayeswitnesses/m2cgen)
 
@@ -184,6 +184,24 @@ Generated: 2026-12-13 · Tool entries: 74
 - [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 - [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
+
+---
+
+### <a id="gorse-zhenghaoz-gorse"></a>[gorse](https://github.com/gorse-io/gorse)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 3 active sources: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** An offline recommender system backend based on collaborative filtering written in Go.
+
+**Why it is here:** Pure Go, sin Python overhead
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
 
 ---
 

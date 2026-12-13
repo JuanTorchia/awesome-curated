@@ -2,7 +2,7 @@
 
 <p><sub>← [メインに戻る](../README.ja.md)</sub></p>
 
-**6 人間レビュー済み · 0 広く使われる標準ツール · 68 AI 候補 · 0 Needs Review 状態**
+**6 人間レビュー済み · 0 広く使われる標準ツール · 69 AI 候補 · 0 Needs Review 状態**
 
 確認できるカタログ: [TOOLS.md](../TOOLS.md) · 根拠のスナップショット: [data/latest.json](../data/latest.json)
 
@@ -158,6 +158,20 @@ Feature-engine is a Python library that contains several transformers to enginee
 **掲載理由:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
 
 **根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) · [data/latest.json](../data/latest.json)
+
+---
+
+### [gorse](https://github.com/gorse-io/gorse)
+
+![](https://img.shields.io/github/stars/gorse-io/gorse?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+An offline recommender system backend based on collaborative filtering written in Go.
+
+**掲載理由:** Pure Go, sin Python overhead
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#gorse-zhenghaoz-gorse) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -371,21 +385,7 @@ Machine Learning production server for TensorFlow, XGBoost and Cafe models writt
 
 ---
 
-### [Detectron2](https://github.com/facebookresearch/detectron2)
-
-![](https://img.shields.io/github/stars/facebookresearch/detectron2?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Detectron2 is Facebook AI Research's next generation library that provides state-of-the-art detection and segmentation algorithms.
-
-**掲載理由:** SOTA accuracy en coco/benchmarks
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#detectron2-facebookresearch-detectron2) · [data/latest.json](../data/latest.json)
-
----
-
-_Showing 20 of 68. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+_Showing 20 of 69. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

@@ -2,7 +2,7 @@
 
 <p><sub>← [Back to main](../README.md)</sub></p>
 
-**6 Human reviewed · 0 Popular standards · 68 AI candidates · 0 Needs Review**
+**6 Human reviewed · 0 Popular standards · 69 AI candidates · 0 Needs Review**
 
 Inspectable catalog: [TOOLS.md](../TOOLS.md) · Evidence snapshot: [data/latest.json](../data/latest.json)
 
@@ -158,6 +158,20 @@ Feature-engine is a Python library that contains several transformers to enginee
 **Why it is here:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
 
 **Evidence record:** [Full evidence](../catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) · [data/latest.json](../data/latest.json)
+
+---
+
+### [gorse](https://github.com/gorse-io/gorse)
+
+![](https://img.shields.io/github/stars/gorse-io/gorse?style=flat-square&label=⭐) · Found in 3 active sources: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+An offline recommender system backend based on collaborative filtering written in Go.
+
+**Why it is here:** Pure Go, sin Python overhead
+
+**Evidence record:** [Full evidence](../catalog/ai-ml.md#gorse-zhenghaoz-gorse) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -371,21 +385,7 @@ Machine Learning production server for TensorFlow, XGBoost and Cafe models writt
 
 ---
 
-### [Detectron2](https://github.com/facebookresearch/detectron2)
-
-![](https://img.shields.io/github/stars/facebookresearch/detectron2?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Detectron2 is Facebook AI Research's next generation library that provides state-of-the-art detection and segmentation algorithms.
-
-**Why it is here:** SOTA accuracy en coco/benchmarks
-
-**Evidence record:** [Full evidence](../catalog/ai-ml.md#detectron2-facebookresearch-detectron2) · [data/latest.json](../data/latest.json)
-
----
-
-_Showing 20 of 68. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+_Showing 20 of 69. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

@@ -42,14 +42,14 @@
 - **可查阅目录**: [TOOLS.md](TOOLS.md)
 - **常用标准工具**: 1
 - **Needs Review 状态（复核来源）**: 0
-- **等待人工认可的 AI Candidates**: 183
+- **等待人工认可的 AI Candidates**: 184
 - 候选工具尚未获得 Juan 的认可。请查看目录和领域页面。
 
 ---
 
 ## 🗺️ 找到你的技术栈
 
-[🌐 **Web** · 7](domains/web.zh-CN.md) · [🤖 **AI 与机器学习** · 74](domains/ai-ml.zh-CN.md) · [🛠️ **DevOps** · 10](domains/devops.zh-CN.md) · [📱 **移动端** · 1](domains/mobile.zh-CN.md) · [💾 **数据与数据库** · 41](domains/data.zh-CN.md) · [🔐 **安全与加密** · 10](domains/security.zh-CN.md) · [⚡ **性能** · 3](domains/performance.zh-CN.md) · [🧰 **开发工具** · 42](domains/tooling.zh-CN.md) · [🎨 **其他** · 5](domains/other.zh-CN.md)
+[🌐 **Web** · 7](domains/web.zh-CN.md) · [🤖 **AI 与机器学习** · 75](domains/ai-ml.zh-CN.md) · [🛠️ **DevOps** · 10](domains/devops.zh-CN.md) · [📱 **移动端** · 1](domains/mobile.zh-CN.md) · [💾 **数据与数据库** · 41](domains/data.zh-CN.md) · [🔐 **安全与加密** · 10](domains/security.zh-CN.md) · [⚡ **性能** · 3](domains/performance.zh-CN.md) · [🧰 **开发工具** · 42](domains/tooling.zh-CN.md) · [🎨 **其他** · 5](domains/other.zh-CN.md)
 
 ---
 
@@ -155,10 +155,7 @@
 
 ## 目录变更
 
-- gorse — removed: No longer present in the current public recommendation set.
-- spfunctions/simplefunctions-cli — removed: No longer present in the current public recommendation set.
-- uk-company-number — removed: No longer present in the current public recommendation set.
-- uk-sic-codes — removed: No longer present in the current public recommendation set.
+- [gorse](https://github.com/gorse-io/gorse) — newly reviewed · AI Candidate: Pure Go, sin Python overhead
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
@@ -184,7 +181,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
 | 👤 [**Aim**](https://github.com/aimhubio/aim) | A super-easy way to record, search and compare AI experiments. | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · Worth Trying |
 
-📖 更多 71 个见[详细页面 →](domains/ai-ml.zh-CN.md)
+📖 更多 72 个见[详细页面 →](domains/ai-ml.zh-CN.md)
 
 ### 🛠️ DevOps
 

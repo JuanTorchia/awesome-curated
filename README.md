@@ -42,14 +42,14 @@ Found an example useful? Star the [repo](https://github.com/JuanTorchia/awesome-
 - **Inspectable catalog**: [TOOLS.md](TOOLS.md)
 - **Popular standards**: 1
 - **Needs Review label (trace recheck)**: 0
-- **AI Candidates awaiting human endorsement**: 183
+- **AI Candidates awaiting human endorsement**: 184
 - Candidates have not been endorsed by Juan. See the catalog and domain pages.
 
 ---
 
 ## 🗺️ Find your stack
 
-[🌐 **Web** · 7](domains/web.md) · [🤖 **AI & ML** · 74](domains/ai-ml.md) · [🛠️ **DevOps** · 10](domains/devops.md) · [📱 **Mobile** · 1](domains/mobile.md) · [💾 **Data & Databases** · 41](domains/data.md) · [🔐 **Security & Crypto** · 10](domains/security.md) · [⚡ **Performance** · 3](domains/performance.md) · [🧰 **Dev Tooling** · 42](domains/tooling.md) · [🎨 **Other** · 5](domains/other.md)
+[🌐 **Web** · 7](domains/web.md) · [🤖 **AI & ML** · 75](domains/ai-ml.md) · [🛠️ **DevOps** · 10](domains/devops.md) · [📱 **Mobile** · 1](domains/mobile.md) · [💾 **Data & Databases** · 41](domains/data.md) · [🔐 **Security & Crypto** · 10](domains/security.md) · [⚡ **Performance** · 3](domains/performance.md) · [🧰 **Dev Tooling** · 42](domains/tooling.md) · [🎨 **Other** · 5](domains/other.md)
 
 ---
 
@@ -155,10 +155,7 @@ Human-reviewed tools and the tasks they help with.
 
 ## Catalog changes
 
-- gorse — removed: No longer present in the current public recommendation set.
-- spfunctions/simplefunctions-cli — removed: No longer present in the current public recommendation set.
-- uk-company-number — removed: No longer present in the current public recommendation set.
-- uk-sic-codes — removed: No longer present in the current public recommendation set.
+- [gorse](https://github.com/gorse-io/gorse) — newly reviewed · AI Candidate: Pure Go, sin Python overhead
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
@@ -184,7 +181,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
 | 👤 [**Aim**](https://github.com/aimhubio/aim) | A super-easy way to record, search and compare AI experiments. | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · Worth Trying |
 
-📖 71 more in [detail page →](domains/ai-ml.md) · Full evidence in [TOOLS.md](TOOLS.md)
+📖 72 more in [detail page →](domains/ai-ml.md) · Full evidence in [TOOLS.md](TOOLS.md)
 
 ### 🛠️ DevOps
 

@@ -42,14 +42,14 @@ Algum exemplo foi útil? Dê uma estrela no [repo](https://github.com/JuanTorchi
 - **Catálogo consultável**: [TOOLS.md](TOOLS.md)
 - **Padrões populares**: 1
 - **Estado Needs Review (rever referências)**: 0
-- **AI Candidates aguardando aprovação humana**: 183
+- **AI Candidates aguardando aprovação humana**: 184
 - Os candidatos não foram recomendados por Juan. Consulte o catálogo e as páginas por domínio.
 
 ---
 
 ## 🗺️ Encontre seu stack
 
-[🌐 **Web** · 7](domains/web.pt-BR.md) · [🤖 **IA e ML** · 74](domains/ai-ml.pt-BR.md) · [🛠️ **DevOps** · 10](domains/devops.pt-BR.md) · [📱 **Mobile** · 1](domains/mobile.pt-BR.md) · [💾 **Dados e Bancos** · 41](domains/data.pt-BR.md) · [🔐 **Segurança e Cripto** · 10](domains/security.pt-BR.md) · [⚡ **Performance** · 3](domains/performance.pt-BR.md) · [🧰 **Ferramentas Dev** · 42](domains/tooling.pt-BR.md) · [🎨 **Outros** · 5](domains/other.pt-BR.md)
+[🌐 **Web** · 7](domains/web.pt-BR.md) · [🤖 **IA e ML** · 75](domains/ai-ml.pt-BR.md) · [🛠️ **DevOps** · 10](domains/devops.pt-BR.md) · [📱 **Mobile** · 1](domains/mobile.pt-BR.md) · [💾 **Dados e Bancos** · 41](domains/data.pt-BR.md) · [🔐 **Segurança e Cripto** · 10](domains/security.pt-BR.md) · [⚡ **Performance** · 3](domains/performance.pt-BR.md) · [🧰 **Ferramentas Dev** · 42](domains/tooling.pt-BR.md) · [🎨 **Outros** · 5](domains/other.pt-BR.md)
 
 ---
 
@@ -155,10 +155,7 @@ Ferramentas revisadas por pessoas e as tarefas que ajudam a resolver.
 
 ## Alterações do catálogo
 
-- gorse — removed: No longer present in the current public recommendation set.
-- spfunctions/simplefunctions-cli — removed: No longer present in the current public recommendation set.
-- uk-company-number — removed: No longer present in the current public recommendation set.
-- uk-sic-codes — removed: No longer present in the current public recommendation set.
+- [gorse](https://github.com/gorse-io/gorse) — newly reviewed · AI Candidate: Pure Go, sin Python overhead
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
@@ -184,7 +181,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
 | 👤 [**Aim**](https://github.com/aimhubio/aim) | A super-easy way to record, search and compare AI experiments. | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · Worth Trying |
 
-📖 mais 71 na [página detalhada →](domains/ai-ml.pt-BR.md)
+📖 mais 72 na [página detalhada →](domains/ai-ml.pt-BR.md)
 
 ### 🛠️ DevOps
 

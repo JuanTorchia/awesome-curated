@@ -2,43 +2,16 @@
   "changes": [
     {
       "changedAt": "2026-12-13",
+      "currentLabel": "AI Candidate",
       "name": "gorse",
-      "previousLabel": "AI Candidate",
-      "reason": "No longer present in the current public recommendation set.",
+      "reason": "Pure Go, sin Python overhead",
       "toolId": "cmnwknliq01dk1p4t97i5v2rp",
-      "type": "removed",
-      "url": "https://github.com/zhenghaoz/gorse"
-    },
-    {
-      "changedAt": "2026-12-13",
-      "name": "spfunctions/simplefunctions-cli",
-      "previousLabel": "AI Candidate",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "cmnwklvam00lm1p4to9e1rccd",
-      "type": "removed",
-      "url": "https://github.com/spfunctions/simplefunctions-cli"
-    },
-    {
-      "changedAt": "2026-12-13",
-      "name": "uk-company-number",
-      "previousLabel": "AI Candidate",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "5a9effd0-24d7-4d37-b297-b0053141d414",
-      "type": "removed",
-      "url": "https://github.com/borschai/uk-company-number"
-    },
-    {
-      "changedAt": "2026-12-13",
-      "name": "uk-sic-codes",
-      "previousLabel": "AI Candidate",
-      "reason": "No longer present in the current public recommendation set.",
-      "toolId": "40fe07b2-e791-419a-8bce-caa738bf79a3",
-      "type": "removed",
-      "url": "https://github.com/borschai/uk-sic-codes"
+      "type": "newly reviewed",
+      "url": "https://github.com/gorse-io/gorse"
     }
   ],
-  "commitSha": "89810da1ac99",
-  "generatedAt": "2026-12-13T08:38:29.768Z",
+  "commitSha": "19c9483dfcb4",
+  "generatedAt": "2026-12-13T08:47:40.376Z",
   "recommendations": [
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -869,6 +842,60 @@
       ],
       "summary": "Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.",
       "url": "https://github.com/feature-engine/feature_engine"
+    },
+    {
+      "caveat": "Candidate still needs human review before endorsement.",
+      "domain": "ai-ml",
+      "id": "cmnwknliq01dk1p4t97i5v2rp",
+      "label": "AI Candidate",
+      "maintenance": {
+        "archived": false,
+        "graveyarded": false
+      },
+      "name": "gorse",
+      "rationale": "Pure Go, sin Python overhead",
+      "review": {
+        "caveat": "Candidate still needs human review before endorsement.",
+        "notes": "Pure Go, sin Python overhead",
+        "reviewedAt": "2026-12-13",
+        "status": "AI Candidate"
+      },
+      "slug": "zhenghaoz-gorse",
+      "sourceSignal": "Found in 3 active sources: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning",
+      "sourceTraces": [
+        {
+          "itemCategory": "Machine Learning",
+          "itemName": "gorse",
+          "observedAt": "2026-12-07",
+          "sourceQuality": 100,
+          "sourceRepo": "avelino/awesome-go",
+          "sourceStatus": "ROSTER",
+          "sourceTitle": "awesome-go",
+          "sourceUrl": "https://github.com/avelino/awesome-go"
+        },
+        {
+          "itemCategory": "Industry Strength Recommender System",
+          "itemName": "Gorse",
+          "observedAt": "2026-12-07",
+          "sourceQuality": 89,
+          "sourceRepo": "EthicalML/awesome-production-machine-learning",
+          "sourceStatus": "BENCH",
+          "sourceTitle": "awesome-production-machine-learning",
+          "sourceUrl": "https://github.com/EthicalML/awesome-production-machine-learning"
+        },
+        {
+          "itemCategory": "Go",
+          "itemName": "gorse",
+          "observedAt": "2026-12-07",
+          "sourceQuality": 96,
+          "sourceRepo": "josephmisiti/awesome-machine-learning",
+          "sourceStatus": "ROSTER",
+          "sourceTitle": "awesome-machine-learning",
+          "sourceUrl": "https://github.com/josephmisiti/awesome-machine-learning"
+        }
+      ],
+      "summary": "An offline recommender system backend based on collaborative filtering written in Go.",
+      "url": "https://github.com/gorse-io/gorse"
     },
     {
       "caveat": "Candidate still needs human review before endorsement.",
@@ -9241,16 +9268,16 @@
     "cmnwkksix004a1p4ts95hlr2z"
   ],
   "summary": {
-    "aiCandidates": 183,
-    "graveyard": 5,
+    "aiCandidates": 184,
+    "graveyard": 4,
     "humanPicks": 5,
     "needsReview": 0,
     "popularStandards": 1,
-    "publicRecommendations": 203,
+    "publicRecommendations": 204,
     "sources": 20
   },
   "validation": {
-    "checkedAt": "2026-12-13T08:38:29.768Z",
+    "checkedAt": "2026-12-13T08:47:40.376Z",
     "status": "pass",
     "warnings": []
   }

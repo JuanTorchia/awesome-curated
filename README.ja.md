@@ -42,14 +42,14 @@
 - **確認できるカタログ**: [TOOLS.md](TOOLS.md)
 - **広く使われる標準ツール**: 1
 - **Needs Review 状態（出典の再確認）**: 0
-- **人間の承認を待つ AI Candidates**: 183
+- **人間の承認を待つ AI Candidates**: 184
 - 候補は Juan の推薦ではありません。カタログとドメイン別ページを確認してください。
 
 ---
 
 ## 🗺️ あなたのスタックを見つける
 
-[🌐 **Web** · 7](domains/web.ja.md) · [🤖 **AI・機械学習** · 74](domains/ai-ml.ja.md) · [🛠️ **DevOps** · 10](domains/devops.ja.md) · [📱 **モバイル** · 1](domains/mobile.ja.md) · [💾 **データ・DB** · 41](domains/data.ja.md) · [🔐 **セキュリティ・暗号** · 10](domains/security.ja.md) · [⚡ **パフォーマンス** · 3](domains/performance.ja.md) · [🧰 **開発ツール** · 42](domains/tooling.ja.md) · [🎨 **その他** · 5](domains/other.ja.md)
+[🌐 **Web** · 7](domains/web.ja.md) · [🤖 **AI・機械学習** · 75](domains/ai-ml.ja.md) · [🛠️ **DevOps** · 10](domains/devops.ja.md) · [📱 **モバイル** · 1](domains/mobile.ja.md) · [💾 **データ・DB** · 41](domains/data.ja.md) · [🔐 **セキュリティ・暗号** · 10](domains/security.ja.md) · [⚡ **パフォーマンス** · 3](domains/performance.ja.md) · [🧰 **開発ツール** · 42](domains/tooling.ja.md) · [🎨 **その他** · 5](domains/other.ja.md)
 
 ---
 
@@ -155,10 +155,7 @@
 
 ## カタログの変更
 
-- gorse — removed: No longer present in the current public recommendation set.
-- spfunctions/simplefunctions-cli — removed: No longer present in the current public recommendation set.
-- uk-company-number — removed: No longer present in the current public recommendation set.
-- uk-sic-codes — removed: No longer present in the current public recommendation set.
+- [gorse](https://github.com/gorse-io/gorse) — newly reviewed · AI Candidate: Pure Go, sin Python overhead
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
@@ -184,7 +181,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
 | 👤 [**Aim**](https://github.com/aimhubio/aim) | A super-easy way to record, search and compare AI experiments. | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · Worth Trying |
 
-📖 他 71 件は[詳細ページ →](domains/ai-ml.ja.md)
+📖 他 72 件は[詳細ページ →](domains/ai-ml.ja.md)
 
 ### 🛠️ DevOps
 
