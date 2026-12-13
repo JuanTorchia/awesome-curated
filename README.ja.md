@@ -155,10 +155,10 @@
 
 ## カタログの変更
 
-- [gorse](https://github.com/zhenghaoz/gorse) — removed: No longer present in the current public recommendation set.
-- [spfunctions/simplefunctions-cli](https://github.com/spfunctions/simplefunctions-cli) — removed: No longer present in the current public recommendation set.
-- [uk-company-number](https://github.com/borschai/uk-company-number) — removed: No longer present in the current public recommendation set.
-- [uk-sic-codes](https://github.com/borschai/uk-sic-codes) — removed: No longer present in the current public recommendation set.
+- gorse — removed: No longer present in the current public recommendation set.
+- spfunctions/simplefunctions-cli — removed: No longer present in the current public recommendation set.
+- uk-company-number — removed: No longer present in the current public recommendation set.
+- uk-sic-codes — removed: No longer present in the current public recommendation set.
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 

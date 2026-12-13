@@ -37,8 +37,8 @@
       "url": "https://github.com/borschai/uk-sic-codes"
     }
   ],
-  "commitSha": "84aa56e285bc",
-  "generatedAt": "2026-12-13T08:30:27.405Z",
+  "commitSha": "89810da1ac99",
+  "generatedAt": "2026-12-13T08:38:29.768Z",
   "recommendations": [
     {
       "caveat": "Best fit for teams with a matching ML or data workflow.",
@@ -9250,7 +9250,7 @@
     "sources": 20
   },
   "validation": {
-    "checkedAt": "2026-12-13T08:30:27.405Z",
+    "checkedAt": "2026-12-13T08:38:29.768Z",
     "status": "pass",
     "warnings": []
   }

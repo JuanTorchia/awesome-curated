@@ -3,7 +3,7 @@
 ## Latest Sync
 
 - Date: 2026-12-13
-- Previous public commit: 84aa56e285bc
+- Previous public commit: 89810da1ac99
 - Evidence: [data/latest.json](data/latest.json)
 
 ## Current Snapshot
@@ -21,10 +21,10 @@
 
 ### Removed
 
-- [gorse](https://github.com/zhenghaoz/gorse) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
-- [spfunctions/simplefunctions-cli](https://github.com/spfunctions/simplefunctions-cli) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
-- [uk-company-number](https://github.com/borschai/uk-company-number) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
-- [uk-sic-codes](https://github.com/borschai/uk-sic-codes) (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- gorse (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- spfunctions/simplefunctions-cli (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- uk-company-number (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
+- uk-sic-codes (AI Candidate) — No longer present in the current public recommendation set. (2026-12-13)
 
 ## Guides and examples
 
