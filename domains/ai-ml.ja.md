@@ -2,7 +2,7 @@
 
 <p><sub>← [メインに戻る](../README.ja.md)</sub></p>
 
-**6 人間レビュー済み · 0 広く使われる標準ツール · 69 AI 候補 · 0 Needs Review 状態**
+**3 人間レビュー済み · 0 広く使われる標準ツール · 35 AI 候補 · 0 Needs Review 状態**
 
 確認できるカタログ: [TOOLS.md](../TOOLS.md) · 根拠のスナップショット: [data/latest.json](../data/latest.json)
 
@@ -14,7 +14,7 @@
 
 ### 👤 [BayesWitnesses/m2cgen](https://github.com/bayeswitnesses/m2cgen)
 
-![](https://img.shields.io/github/stars/bayeswitnesses/m2cgen?style=flat-square&label=⭐) · 🔥 **掲載元 5 件のアクティブなソース: sorrycc/awesome-javascript, rust-unofficial/awesome-rust, fffaraz/awesome-cpp +2 more**
+![](https://img.shields.io/github/stars/bayeswitnesses/m2cgen?style=flat-square&label=⭐) · 掲載元 4 件のアクティブなソース: rust-unofficial/awesome-rust, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
 
 **レビュー:** Human Pick · **注記 / レビュー:** 対応する ML やデータのワークフローを持つチーム向けです。
 
@@ -28,7 +28,7 @@ A CLI tool to transpile trained classic machine learning models into a native Ru
 
 ### 👤 [Netron](https://github.com/lutzroeder/netron)
 
-![](https://img.shields.io/github/stars/lutzroeder/netron?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
+![](https://img.shields.io/github/stars/lutzroeder/netron?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: academic/awesome-datascience, josephmisiti/awesome-machine-learning
 
 **レビュー:** Human Pick · **注記 / レビュー:** 対応する ML やデータのワークフローを持つチーム向けです。
 
@@ -39,20 +39,6 @@ Netron is a viewer for neural network, deep learning and machine learning models
 [再現できるサンプル](../GUIDE.md#netron)
 
 **根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#netron-lutzroeder-netron) · [data/latest.json](../data/latest.json)
-
----
-
-### 👤 [Aim](https://github.com/aimhubio/aim)
-
-![](https://img.shields.io/github/stars/aimhubio/aim?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-A super-easy way to record, search and compare AI experiments.
-
-**掲載理由:** Worth trying: open-source experiment tracking for AI work, especially if a team wants a lighter alternative to hosted-first tools.
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#aim-aimhubio-aim) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -70,54 +56,12 @@ Candle is a minimalist ML framework for Rust with a focus on performance (includ
 
 ---
 
-### 👤 [Chroma](https://github.com/chroma-core/chroma)
-
-![](https://img.shields.io/github/stars/chroma-core/chroma?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-Chroma is an open-source embedding database.
-
-**掲載理由:** Worth trying: approachable open-source embedding database for prototyping retrieval and agent memory workflows.
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#chroma-chroma-core-chroma) · [data/latest.json](../data/latest.json)
-
----
-
-### 👤 [Mem0](https://github.com/mem0ai/mem0)
-
-![](https://img.shields.io/github/stars/mem0ai/mem0?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
-
-Mem0 enhances AI assistants and agents with an intelligent memory layer, enabling personalized AI interactions.
-
-**掲載理由:** Worth trying: practical memory layer for AI assistants and agents, with enough cross-source signal to review beyond hype.
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#mem0-mem0ai-mem0) · [data/latest.json](../data/latest.json)
-
----
-
 
 ---
 
 ## AI 候補
 
 複数ソースの条件を満たす自動候補です。人間による推薦ではありません。
-
-### [XGBoost](https://github.com/dmlc/xgboost)
-
-![](https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=⭐) · 🔥 **掲載元 5 件のアクティブなソース: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more**
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
-
-**掲載理由:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#xgboost-dmlc-xgboost) · [data/latest.json](../data/latest.json)
-
----
 
 ### [CatBoost](https://github.com/catboost/catboost)
 
@@ -133,59 +77,17 @@ General purpose gradient boosting on decision trees library with categorical fea
 
 ---
 
-### [Deepchecks](https://github.com/deepchecks/deepchecks)
+### [XGBoost](https://github.com/dmlc/xgboost)
 
-![](https://img.shields.io/github/stars/deepchecks/deepchecks?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling you to test your data and models from research to production thoroughly.
-
-**掲載理由:** Cobertura integral: data checks, model validation, drift detection en un solo lugar
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#deepchecks-deepchecks-deepchecks) · [data/latest.json](../data/latest.json)
-
----
-
-### [Feature Engine](https://github.com/feature-engine/feature_engine)
-
-![](https://img.shields.io/github/stars/feature-engine/feature_engine?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+![](https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=⭐) · 掲載元 4 件のアクティブなソース: academic/awesome-datascience, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
 
 **レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
 
-Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
 
-**掲載理由:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+**掲載理由:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
 
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) · [data/latest.json](../data/latest.json)
-
----
-
-### [gorse](https://github.com/gorse-io/gorse)
-
-![](https://img.shields.io/github/stars/gorse-io/gorse?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-An offline recommender system backend based on collaborative filtering written in Go.
-
-**掲載理由:** Pure Go, sin Python overhead
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#gorse-zhenghaoz-gorse) · [data/latest.json](../data/latest.json)
-
----
-
-### [H2O-3](https://github.com/h2oai/h2o-3)
-
-![](https://img.shields.io/github/stars/h2oai/h2o-3?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Fast scalable Machine Learning platform for smarter applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked...
-
-**掲載理由:** AutoML robusto que compite con modelos manuales
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#h2o-3-h2oai-h2o-3) · [data/latest.json](../data/latest.json)
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#xgboost-dmlc-xgboost) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -203,48 +105,6 @@ A collection of algorithms for image processing in Python.
 
 ---
 
-### [SpaCy](https://github.com/explosion/spacy)
-
-![](https://img.shields.io/github/stars/explosion/spacy?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-spaCy is a library for advanced Natural Language Processing in Python and Cython.
-
-**掲載理由:** Modelos pre-entrenados optimizados y muy documentados
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#spacy-explosion-spacy) · [data/latest.json](../data/latest.json)
-
----
-
-### [Stable Baselines](https://github.com/dlr-rm/stable-baselines3)
-
-![](https://img.shields.io/github/stars/dlr-rm/stable-baselines3?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-A fork of OpenAI Baselines, implementations of reinforcement learning algorithms.
-
-**掲載理由:** APIs consistentes y bien testeadas
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#stable-baselines-dlr-rm-stable-baselines3) · [data/latest.json](../data/latest.json)
-
----
-
-### [Apache Spark](https://github.com/apache/spark)
-
-![](https://img.shields.io/github/stars/apache/spark?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Micro-batch processing for streams using the apache spark framework as a backend supporting stateful exactly-once semantics.
-
-**掲載理由:** Micro-batch processing for streams using the apache spark framework as a backend supporting stateful exactly-once semantics.
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#apache-spark-apache-spark) · [data/latest.json](../data/latest.json)
-
----
-
 ### [ashvardanian/NumKong](https://github.com/ashvardanian/numkong)
 
 ![](https://img.shields.io/github/stars/ashvardanian/numkong?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: rust-unofficial/awesome-rust, fffaraz/awesome-cpp
@@ -256,20 +116,6 @@ SIMD-accelerated vector distances and similarity functions for x86 AVX2 & AVX-51
 **掲載理由:** SIMD-accelerated vector distances and similarity functions for x86 AVX2 & AVX-512, and Arm NEON
 
 **根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#ashvardanian-numkong-ashvardanian-numkong) · [data/latest.json](../data/latest.json)
-
----
-
-### [Bread WandB Viewer](https://github.com/bread-technologies/bread_wandb_viewer_extension)
-
-![](https://img.shields.io/github/stars/bread-technologies/bread_wandb_viewer_extension?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI & preserving data privacy by being 100% offline.
-
-**掲載理由:** A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI &...
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#bread-wandb-viewer-bread-technologies-bread-wandb-viewer-extension) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -301,20 +147,6 @@ High-level utils for PyTorch DL & RL research. It was developed with a focus on 
 
 ---
 
-### [ClearML](https://github.com/clearml/clearml)
-
-![](https://img.shields.io/github/stars/clearml/clearml?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLOps/LLMOps solution.
-
-**掲載理由:** Cobertura end-to-end impresionante (raro en una tool)
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#clearml-clearml-clearml) · [data/latest.json](../data/latest.json)
-
----
-
 ### [CloudForest](https://github.com/ryanbressler/cloudforest)
 
 ![](https://img.shields.io/github/stars/ryanbressler/cloudforest?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: josephmisiti/awesome-machine-learning, avelino/awesome-go
@@ -329,17 +161,17 @@ Fast, flexible, multi-threaded ensembles of decision trees for machine learning 
 
 ---
 
-### [CML](https://github.com/iterative/cml)
+### [Cursor](https://cursor.com)
 
-![](https://img.shields.io/github/stars/iterative/cml?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+掲載元 2 件のアクティブなソース: jamesmurdza/awesome-ai-devtools, jaywcjlove/awesome-mac
 
 **レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
 
-A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like environments and automatically generate visual reports with metrics and...
+An IDE with chat, edit, generate and debug features. Forked from VSCodium, so the interface is similar to VS Code. Uses OpenAI.
 
-**掲載理由:** A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like...
+**掲載理由:** An IDE with chat, edit, generate and debug features. Forked from VSCodium, so the interface is similar to VS Code. Uses OpenAI.
 
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#cml-iterative-cml) · [data/latest.json](../data/latest.json)
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#cursor-cursor) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -357,35 +189,161 @@ A library for doing continuous integration with ML projects. Use GitHub Actions 
 
 ---
 
-### [DEAP](https://github.com/deap/deap)
+### [Deepchecks](https://github.com/deepchecks/deepchecks)
 
-![](https://img.shields.io/github/stars/deap/deap?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-A novel evolutionary computation framework for rapid prototyping and testing of ideas. It seeks to make algorithms explicit and data structures transparent. It works in perfect harmony with parallelisation mechanisms...
-
-**掲載理由:** A novel evolutionary computation framework for rapid prototyping and testing of ideas. It seeks to make algorithms explicit and data structures...
-
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#deap-deap-deap) · [data/latest.json](../data/latest.json)
-
----
-
-### [DeepDetect](https://github.com/jolibrain/deepdetect)
-
-![](https://img.shields.io/github/stars/jolibrain/deepdetect?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+![](https://img.shields.io/github/stars/deepchecks/deepchecks?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: academic/awesome-datascience, josephmisiti/awesome-machine-learning
 
 **レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
 
-Machine Learning production server for TensorFlow, XGBoost and Cafe models written in C++ and maintained by Jolibrain.
+Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling you to test your data and models from research to production thoroughly.
 
-**掲載理由:** Multi-framework support (TF, XGBoost, Caffe)
+**掲載理由:** Cobertura integral: data checks, model validation, drift detection en un solo lugar
 
-**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#deepdetect-jolibrain-deepdetect) · [data/latest.json](../data/latest.json)
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#deepchecks-deepchecks-deepchecks) · [data/latest.json](../data/latest.json)
 
 ---
 
-_Showing 20 of 69. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+### [Dlib](https://github.com/davisking/dlib)
+
+![](https://img.shields.io/github/stars/davisking/dlib?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: academic/awesome-datascience, fffaraz/awesome-cpp
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+zap: A toolkit for making real world machine learning and data analysis applications in C++. [Boost]
+
+**掲載理由:** Performance comparable a TensorFlow en operaciones complejas
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#dlib-davisking-dlib) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Feature Engine](https://github.com/feature-engine/feature_engine)
+
+![](https://img.shields.io/github/stars/feature-engine/feature_engine?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+
+**掲載理由:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) · [data/latest.json](../data/latest.json)
+
+---
+
+### [GoCV](https://github.com/hybridgroup/gocv)
+
+![](https://img.shields.io/github/stars/hybridgroup/gocv?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: josephmisiti/awesome-machine-learning, avelino/awesome-go
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Package for computer vision using OpenCV 4 and beyond.
+
+**掲載理由:** Performance cercano a C++ nativo sin overhead
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#gocv-hybridgroup-gocv) · [data/latest.json](../data/latest.json)
+
+---
+
+### [GoLearn](https://github.com/sjwhitworth/golearn)
+
+![](https://img.shields.io/github/stars/sjwhitworth/golearn?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: josephmisiti/awesome-machine-learning, avelino/awesome-go
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+General Machine Learning library for Go.
+
+**掲載理由:** General Machine Learning library for Go.
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#golearn-sjwhitworth-golearn) · [data/latest.json](../data/latest.json)
+
+---
+
+### [gorse](https://github.com/gorse-io/gorse)
+
+![](https://img.shields.io/github/stars/gorse-io/gorse?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: avelino/awesome-go, josephmisiti/awesome-machine-learning
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+An offline recommender system backend based on collaborative filtering written in Go.
+
+**掲載理由:** Pure Go, sin Python overhead
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#gorse-zhenghaoz-gorse) · [data/latest.json](../data/latest.json)
+
+---
+
+### [H2O-3](https://github.com/h2oai/h2o-3)
+
+![](https://img.shields.io/github/stars/h2oai/h2o-3?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Fast scalable Machine Learning platform for smarter applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked...
+
+**掲載理由:** AutoML robusto que compite con modelos manuales
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#h2o-3-h2oai-h2o-3) · [data/latest.json](../data/latest.json)
+
+---
+
+### [huggingface/tokenizers](https://github.com/huggingface/tokenizers)
+
+![](https://img.shields.io/github/stars/huggingface/tokenizers?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: rust-unofficial/awesome-rust, josephmisiti/awesome-machine-learning
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Hugging Face's tokenizers for modern NLP pipelines (original implementation) with bindings for Python.
+
+**掲載理由:** Performance extremo, manejo eficiente de vocabularios grandes
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#huggingface-tokenizers-huggingface-tokenizers) · [data/latest.json](../data/latest.json)
+
+---
+
+### [kagan-sh/kagan](https://github.com/kagan-sh/kagan)
+
+![](https://img.shields.io/github/stars/kagan-sh/kagan?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: jamesmurdza/awesome-ai-devtools, punkpeye/awesome-mcp-servers
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+🐍 🏠 🍎 🪟 🐧 AI-powered Kanban TUI and MCP server for autonomous development workflows. Orchestrates 14 coding agents across task tracking, isolated git worktrees, review, and merge.
+
+**掲載理由:** 🐍 🏠 🍎 🪟 🐧 AI-powered Kanban TUI and MCP server for autonomous development workflows. Orchestrates 14 coding agents across task tracking,...
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#kagan-sh-kagan-kagan-sh-kagan) · [data/latest.json](../data/latest.json)
+
+---
+
+### [linfa](https://github.com/rust-ml/linfa)
+
+![](https://img.shields.io/github/stars/rust-ml/linfa?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: rust-unofficial/awesome-rust, josephmisiti/awesome-machine-learning
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+a comprehensive toolkit to build Machine Learning applications with Rust
+
+**掲載理由:** Type-safe, zero-cost abstractions
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#linfa-rust-ml-linfa) · [data/latest.json](../data/latest.json)
+
+---
+
+### [MCP Memory Service](https://github.com/doobidoo/mcp-memory-service)
+
+![](https://img.shields.io/github/stars/doobidoo/mcp-memory-service?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: josephmisiti/awesome-machine-learning, punkpeye/awesome-mcp-servers
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Universal memory service with semantic search, autonomous consolidation, and multi-client support for AI applications.
+
+**掲載理由:** Universal memory service with semantic search, autonomous consolidation, and multi-client support for AI applications.
+
+**根拠の記録:** [根拠の詳細](../catalog/ai-ml.md#mcp-memory-service-doobidoo-mcp-memory-service) · [data/latest.json](../data/latest.json)
+
+---
+
+_Showing 20 of 35. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

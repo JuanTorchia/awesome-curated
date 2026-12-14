@@ -33,6 +33,20 @@ Suite of continuous benchmarking tools designed to catch performance regressions
 
 Candidatos automatizados com cobertura suficiente entre fontes; ainda sem recomendação humana.
 
+### [CodeFlash.AI](https://codeflash.ai)
+
+Encontrada em 2 fontes ativas: jamesmurdza/awesome-ai-devtools, josephmisiti/awesome-machine-learning
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time.
+
+**Por que foi incluída:** CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time.
+
+**Registro de evidências:** [Evidência completa](../catalog/performance.md#codeflash-ai-codeflash) · [data/latest.json](../data/latest.json)
+
+---
+
 ### [Cython](https://github.com/cython/cython)
 
 ![](https://img.shields.io/github/stars/cython/cython?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: fffaraz/awesome-cpp, vinta/awesome-python
@@ -44,20 +58,6 @@ Cython is an optimising static compiler for both the Python programming language
 **Por que foi incluída:** Cython is an optimising static compiler for both the Python programming language and the extended Cython programming language (based on Pyrex). It...
 
 **Registro de evidências:** [Evidência completa](../catalog/performance.md#cython-cython-cython) · [data/latest.json](../data/latest.json)
-
----
-
-### [Numba](https://github.com/numba/numba)
-
-![](https://img.shields.io/github/stars/numba/numba?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-A compiler for Python array and numerical functions.
-
-**Por que foi incluída:** A compiler for Python array and numerical functions.
-
-**Registro de evidências:** [Evidência completa](../catalog/performance.md#numba-numba-numba) · [data/latest.json](../data/latest.json)
 
 ---
 

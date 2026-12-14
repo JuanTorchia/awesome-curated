@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-13 · Tool entries: 5
+Generated: 2026-12-14 · Tool entries: 4
 
 ### <a id="nautilustrader-nautechsystems-nautilus-trader"></a>[nautilustrader](https://github.com/nautechsystems/nautilus_trader)
 
@@ -16,25 +16,8 @@ Generated: 2026-12-13 · Tool entries: 5
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-07
-
----
-
-### <a id="openlayers3-openlayers"></a>[OpenLayers3](https://openlayers.org)
-
-**Label:** AI Candidate · **Domain:** Other · **Signal:** Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript
-
-**Summary:** A high-performance, feature-packed library for all your mapping needs.
-
-**Why it is here:** Performance en datasets geoespaciales grandes
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · BENCH · quality 91 · observed 2026-11-30
-- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 86 · observed 2026-12-07
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
 
 ---
 
@@ -50,8 +33,8 @@ Generated: 2026-12-13 · Tool entries: 5
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-07
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 96 · observed 2026-12-07
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
 
 ---
 
@@ -67,8 +50,8 @@ Generated: 2026-12-13 · Tool entries: 5
 
 **Source traces:**
 
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · BENCH · quality 91 · observed 2026-11-30
-- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-07
+- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-12-14
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-14
 
 ---
 
@@ -84,7 +67,7 @@ Generated: 2026-12-13 · Tool entries: 5
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 96 · observed 2026-12-07
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
 
 ---

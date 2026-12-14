@@ -2,7 +2,7 @@
 
 <p><sub>← [Back to main](../README.md)</sub></p>
 
-**0 Human reviewed · 0 Popular standards · 41 AI candidates · 0 Needs Review**
+**0 Human reviewed · 0 Popular standards · 21 AI candidates · 0 Needs Review**
 
 Inspectable catalog: [TOOLS.md](../TOOLS.md) · Evidence snapshot: [data/latest.json](../data/latest.json)
 
@@ -15,34 +15,6 @@ Inspectable catalog: [TOOLS.md](../TOOLS.md) · Evidence snapshot: [data/latest.
 
 Automated candidates with enough source signal; these are not human endorsements yet.
 
-### [gradio](https://github.com/gradio-app/gradio)
-
-![](https://img.shields.io/github/stars/gradio-app/gradio?style=flat-square&label=⭐) · Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Quickly create and share demos of models by only writing Python. Debug models interactively in your browser, get feedback from collaborators, and generate public links without deploying anything.
-
-**Why it is here:** Simplicidad extrema para demos (write-once approach)
-
-**Evidence record:** [Full evidence](../catalog/data.md#gradio-gradio-app-gradio) · [data/latest.json](../data/latest.json)
-
----
-
-### [Streamlit](https://github.com/streamlit/streamlit)
-
-![](https://img.shields.io/github/stars/streamlit/streamlit?style=flat-square&label=⭐) · Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Streamlit lets you create apps for your machine learning projects with deceptively simple Python scripts. It supports hot-reloading, so your app updates live as you edit and save your file.
-
-**Why it is here:** Deployable en minutos, zero JavaScript requerido
-
-**Evidence record:** [Full evidence](../catalog/data.md#streamlit-streamlit-streamlit) · [data/latest.json](../data/latest.json)
-
----
-
 ### [ajitpratap0/GoSQLX](https://github.com/ajitpratap0/gosqlx)
 
 ![](https://img.shields.io/github/stars/ajitpratap0/gosqlx?style=flat-square&label=⭐) · Found in 2 active sources: avelino/awesome-go, punkpeye/awesome-mcp-servers
@@ -54,48 +26,6 @@ Streamlit lets you create apps for your machine learning projects with deceptive
 **Why it is here:** 🏎️ ☁️ 🏠 7 SQL tools (validate, format, parse, lint, security scan, metadata extraction, full analysis) over Streamable HTTP. Public remote...
 
 **Evidence record:** [Full evidence](../catalog/data.md#ajitpratap0-gosqlx-ajitpratap0-gosqlx) · [data/latest.json](../data/latest.json)
-
----
-
-### [Apache Airflow](https://github.com/apache/airflow)
-
-![](https://img.shields.io/github/stars/apache/airflow?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Data Pipeline framework built in Python, including scheduler, DAG definition and a UI for visualisation.
-
-**Why it is here:** Data Pipeline framework built in Python, including scheduler, DAG definition and a UI for visualisation.
-
-**Evidence record:** [Full evidence](../catalog/data.md#apache-airflow-apache-airflow) · [data/latest.json](../data/latest.json)
-
----
-
-### [Apache ECharts](https://github.com/apache/echarts)
-
-![](https://img.shields.io/github/stars/apache/echarts?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, sorrycc/awesome-javascript
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Apache ECharts is a powerful, interactive charting and data visualization library for browser.
-
-**Why it is here:** Rendering performante incluso con datasets grandes
-
-**Evidence record:** [Full evidence](../catalog/data.md#apache-echarts-apache-echarts) · [data/latest.json](../data/latest.json)
-
----
-
-### [Bread Dataset Viewer](https://github.com/bread-technologies/mle_vscode_extension)
-
-![](https://img.shields.io/github/stars/bread-technologies/mle_vscode_extension?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-A VS Code extension for viewing and exploring large machine learning datasets (CSV, JSON, Parquet, etc.) directly within the editor without VS Code crashing in a clean UI.
-
-**Why it is here:** A VS Code extension for viewing and exploring large machine learning datasets (CSV, JSON, Parquet, etc.) directly within the editor without VS...
-
-**Evidence record:** [Full evidence](../catalog/data.md#bread-dataset-viewer-bread-technologies-mle-vscode-extension) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -113,20 +43,6 @@ customizable library based on D3.js for easy chart drawing.
 
 ---
 
-### [cleanlab](https://github.com/cleanlab/cleanlab)
-
-![](https://img.shields.io/github/stars/cleanlab/cleanlab?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Python library for data-centric AI. Can automatically: find mislabeled data, detect outliers, estimate consensus + annotator-quality for multi-annotator datasets, suggest which data is best to (re)label next.
-
-**Why it is here:** Python library for data-centric AI. Can automatically: find mislabeled data, detect outliers, estimate consensus + annotator-quality for...
-
-**Evidence record:** [Full evidence](../catalog/data.md#cleanlab-cleanlab-cleanlab) · [data/latest.json](../data/latest.json)
-
----
-
 ### [csvkit](https://github.com/wireservice/csvkit)
 
 ![](https://img.shields.io/github/stars/wireservice/csvkit?style=flat-square&label=⭐) · Found in 2 active sources: jivoi/awesome-osint, vinta/awesome-python
@@ -138,48 +54,6 @@ Utilities for converting to and working with CSV.
 **Why it is here:** Utilidades CLI especializadas que evitan escribir scripts Python
 
 **Evidence record:** [Full evidence](../catalog/data.md#csvkit-wireservice-csvkit) · [data/latest.json](../data/latest.json)
-
----
-
-### [CuML](https://github.com/rapidsai/cuml)
-
-![](https://img.shields.io/github/stars/rapidsai/cuml?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-cuML is a suite of libraries that implement machine learning algorithms and mathematical primitives functions that share compatible APIs with other RAPIDS projects.
-
-**Why it is here:** APIs familiares tipo scikit-learn
-
-**Evidence record:** [Full evidence](../catalog/data.md#cuml-rapidsai-cuml) · [data/latest.json](../data/latest.json)
-
----
-
-### [Dagster](https://github.com/dagster-io/dagster)
-
-![](https://img.shields.io/github/stars/dagster-io/dagster?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-A data orchestrator for machine learning, analytics, and ETL.
-
-**Why it is here:** Dagit UI moderna y debugging con linaje claro
-
-**Evidence record:** [Full evidence](../catalog/data.md#dagster-dagster-io-dagster) · [data/latest.json](../data/latest.json)
-
----
-
-### [Dask](https://github.com/dask/dask)
-
-![](https://img.shields.io/github/stars/dask/dask?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Distributed parallel processing framework for Pandas and NumPy computations.
-
-**Why it is here:** Distributed parallel processing framework for Pandas and NumPy computations.
-
-**Evidence record:** [Full evidence](../catalog/data.md#dask-dask-dask) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -211,34 +85,6 @@ library for working with tabular data in Julia.
 
 ---
 
-### [Deepnote](https://github.com/deepnote/deepnote)
-
-![](https://img.shields.io/github/stars/deepnote/deepnote?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Deepnote is a drop-in replacement for Jupyter with an AI-first design, sleek UI, new blocks, and native data integrations. Use Python, R, and SQL locally in your favorite IDE, then scale to Deepnote cloud for...
-
-**Why it is here:** Deepnote is a drop-in replacement for Jupyter with an AI-first design, sleek UI, new blocks, and native data integrations. Use Python, R, and SQL...
-
-**Evidence record:** [Full evidence](../catalog/data.md#deepnote-deepnote-deepnote) · [data/latest.json](../data/latest.json)
-
----
-
-### [Dolt](https://github.com/dolthub/dolt)
-
-![](https://img.shields.io/github/stars/dolthub/dolt?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, avelino/awesome-go
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository.
-
-**Why it is here:** Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository.
-
-**Evidence record:** [Full evidence](../catalog/data.md#dolt-dolthub-dolt) · [data/latest.json](../data/latest.json)
-
----
-
 ### [edgartools](https://github.com/dgunning/edgartools)
 
 ![](https://img.shields.io/github/stars/dgunning/edgartools?style=flat-square&label=⭐) · Found in 2 active sources: wilsonfreitas/awesome-quant, vinta/awesome-python
@@ -250,20 +96,6 @@ Python AI-native SEC EDGAR library with XBRL financials, clean text extraction, 
 **Why it is here:** Python AI-native SEC EDGAR library with XBRL financials, clean text extraction, 17+ typed forms, and pandas DataFrames.
 
 **Evidence record:** [Full evidence](../catalog/data.md#edgartools-dgunning-edgartools) · [data/latest.json](../data/latest.json)
-
----
-
-### [etcd](https://github.com/etcd-io/etcd)
-
-![](https://img.shields.io/github/stars/etcd-io/etcd?style=flat-square&label=⭐) · Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Distributed reliable key-value store for the most critical data of a distributed system by etcd-io (former part of CoreOS).
-
-**Why it is here:** Raft consensus battle-tested en Kubernetes
-
-**Evidence record:** [Full evidence](../catalog/data.md#etcd-etcd-io-etcd) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -295,7 +127,175 @@ A data visualization package based on the grammar of graphics.
 
 ---
 
-_Showing 20 of 41. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+### [gradio](https://github.com/gradio-app/gradio)
+
+![](https://img.shields.io/github/stars/gradio-app/gradio?style=flat-square&label=⭐) · Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Quickly create and share demos of models by only writing Python. Debug models interactively in your browser, get feedback from collaborators, and generate public links without deploying anything.
+
+**Why it is here:** Simplicidad extrema para demos (write-once approach)
+
+**Evidence record:** [Full evidence](../catalog/data.md#gradio-gradio-app-gradio) · [data/latest.json](../data/latest.json)
+
+---
+
+### [numpy](https://numpy.org)
+
+Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Python NumPy is the fundamental package for scientific computing with Python. GitHub
+
+**Why it is here:** Python NumPy is the fundamental package for scientific computing with Python. GitHub
+
+**Evidence record:** [Full evidence](../catalog/data.md#numpy-numpy) · [data/latest.json](../data/latest.json)
+
+---
+
+### [pandas](https://pandas.pydata.org)
+
+Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Python pandas is an open source, BSD-licensed library providing high-performance, easy-to-use data structures and data analysis tools for the Python programming language. GitHub
+
+**Why it is here:** API intuitiva, comunidad gigante
+
+**Evidence record:** [Full evidence](../catalog/data.md#pandas-pandas) · [data/latest.json](../data/latest.json)
+
+---
+
+### [pathwaycom/pathway](https://github.com/pathwaycom/pathway)
+
+![](https://img.shields.io/github/stars/pathwaycom/pathway?style=flat-square&label=⭐) · Found in 2 active sources: rust-unofficial/awesome-rust, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Performant open-source Python ETL framework with Rust runtime, supporting 300+ data sources.
+
+**Why it is here:** Runtime Rust = performance y memory efficiency
+
+**Evidence record:** [Full evidence](../catalog/data.md#pathwaycom-pathway-pathwaycom-pathway) · [data/latest.json](../data/latest.json)
+
+---
+
+### [pola-rs/polars](https://github.com/pola-rs/polars)
+
+![](https://img.shields.io/github/stars/pola-rs/polars?style=flat-square&label=⭐) · Found in 2 active sources: rust-unofficial/awesome-rust, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Fast feature complete DataFrame library
+
+**Why it is here:** Lazy evaluation y query optimization integrados
+
+**Evidence record:** [Full evidence](../catalog/data.md#pola-rs-polars-pola-rs-polars) · [data/latest.json](../data/latest.json)
+
+---
+
+### [PyBroker](https://github.com/edtechre/pybroker)
+
+![](https://img.shields.io/github/stars/edtechre/pybroker?style=flat-square&label=⭐) · Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Python Algorithmic Trading with Machine Learning.
+
+**Why it is here:** ML pipeline integrado para features
+
+**Evidence record:** [Full evidence](../catalog/data.md#pybroker-edtechre-pybroker) · [data/latest.json](../data/latest.json)
+
+---
+
+### [pyqtgraph](https://github.com/pyqtgraph/pyqtgraph)
+
+![](https://img.shields.io/github/stars/pyqtgraph/pyqtgraph?style=flat-square&label=⭐) · Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Interactive and realtime 2D/3D/Image plotting and science/engineering widgets.
+
+**Why it is here:** Performance superior a Matplotlib en datasets grandes/updates frecuentes
+
+**Evidence record:** [Full evidence](../catalog/data.md#pyqtgraph-pyqtgraph-pyqtgraph) · [data/latest.json](../data/latest.json)
+
+---
+
+### [scipy](https://scipy.org)
+
+Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Python SciPy (pronounced “Sigh Pie”) is a Python-based ecosystem of for mathematics, science, and engineering. GitHub
+
+**Why it is here:** API estable, documentation exhaustiva, comunidad gigante
+
+**Evidence record:** [Full evidence](../catalog/data.md#scipy-scipy) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Seaborn](https://seaborn.pydata.org)
+
+Found in 2 active sources: academic/awesome-datascience, josephmisiti/awesome-machine-learning
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+A python visualization library based on matplotlib.
+
+**Why it is here:** A python visualization library based on matplotlib.
+
+**Evidence record:** [Full evidence](../catalog/data.md#seaborn-seaborn) · [data/latest.json](../data/latest.json)
+
+---
+
+### [statsmodels](https://github.com/statsmodels/statsmodels)
+
+![](https://img.shields.io/github/stars/statsmodels/statsmodels?style=flat-square&label=⭐) · Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Statistical modelling and econometrics in Python.
+
+**Why it is here:** Statistical modelling and econometrics in Python.
+
+**Evidence record:** [Full evidence](../catalog/data.md#statsmodels-statsmodels-statsmodels) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Streamlit](https://github.com/streamlit/streamlit)
+
+![](https://img.shields.io/github/stars/streamlit/streamlit?style=flat-square&label=⭐) · Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Streamlit lets you create apps for your machine learning projects with deceptively simple Python scripts. It supports hot-reloading, so your app updates live as you edit and save your file.
+
+**Why it is here:** Deployable en minutos, zero JavaScript requerido
+
+**Evidence record:** [Full evidence](../catalog/data.md#streamlit-streamlit-streamlit) · [data/latest.json](../data/latest.json)
+
+---
+
+### [vispy](https://github.com/vispy/vispy)
+
+![](https://img.shields.io/github/stars/vispy/vispy?style=flat-square&label=⭐) · Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+GPU-based high-performance interactive OpenGL 2D/3D data visualization library.
+
+**Why it is here:** Rendimiento GPU nativo, maneja millones de puntos
+
+**Evidence record:** [Full evidence](../catalog/data.md#vispy-vispy-vispy) · [data/latest.json](../data/latest.json)
+
+---
+
+_Showing 20 of 21. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

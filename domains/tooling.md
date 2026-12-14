@@ -2,7 +2,7 @@
 
 <p><sub>← [Back to main](../README.md)</sub></p>
 
-**1 Human reviewed · 1 Popular standards · 40 AI candidates · 0 Needs Review**
+**2 Human reviewed · 1 Popular standards · 33 AI candidates · 0 Needs Review**
 
 Inspectable catalog: [TOOLS.md](../TOOLS.md) · Evidence snapshot: [data/latest.json](../data/latest.json)
 
@@ -26,6 +26,20 @@ Cross-platform application to monitor your network traffic with ease
 
 ---
 
+### 👤 [intelli-shell](https://github.com/lasantosr/intelli-shell)
+
+![](https://img.shields.io/github/stars/lasantosr/intelli-shell?style=flat-square&label=⭐) · Found in 2 active sources: jamesmurdza/awesome-ai-devtools, rust-unofficial/awesome-rust
+
+**Review:** Worth Trying · **Caveat / review:** Cross-source coverage is limited.
+
+Bookmark commands with placeholders and search or autocomplete at any time
+
+**Why it is here:** Worth trying: focused command bookmark/search workflow for terminal-heavy developers; useful without pretending to be a broad platform.
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#intelli-shell-lasantosr-intelli-shell) · [data/latest.json](../data/latest.json)
+
+---
+
 
 ---
 
@@ -35,7 +49,7 @@ Useful standards included as reference, not necessarily emerging discoveries.
 
 ### [Pytorch](https://github.com/pytorch/pytorch)
 
-![](https://img.shields.io/github/stars/pytorch/pytorch?style=flat-square&label=⭐) · 🔥 **Found in 5 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more**
+![](https://img.shields.io/github/stars/pytorch/pytorch?style=flat-square&label=⭐) · Found in 4 active sources: academic/awesome-datascience, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
 
 **Review:** Popular Standard · **Caveat / review:** Useful standard, but not a discovery or emerging pick.
 
@@ -53,48 +67,6 @@ PyTorch is an open source machine learning library based on the Torch library, u
 ## AI candidates
 
 Automated candidates with enough source signal; these are not human endorsements yet.
-
-### [Bokeh](https://github.com/bokeh/bokeh)
-
-![](https://img.shields.io/github/stars/bokeh/bokeh?style=flat-square&label=⭐) · Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
-
-**Why it is here:** Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
-
-**Evidence record:** [Full evidence](../catalog/tooling.md#bokeh-bokeh-bokeh) · [data/latest.json](../data/latest.json)
-
----
-
-### [LightGBM](https://github.com/microsoft/lightgbm)
-
-![](https://img.shields.io/github/stars/microsoft/lightgbm?style=flat-square&label=⭐) · Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks.
-
-**Why it is here:** Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for...
-
-**Evidence record:** [Full evidence](../catalog/tooling.md#lightgbm-microsoft-lightgbm) · [data/latest.json](../data/latest.json)
-
----
-
-### [Transformers](https://github.com/huggingface/transformers)
-
-![](https://img.shields.io/github/stars/huggingface/transformers?style=flat-square&label=⭐) · Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Huggingface's library of state-of-the-art pretrained models for Natural Language Processing (NLP).
-
-**Why it is here:** Modelos preentrenados para 100+ tareas
-
-**Evidence record:** [Full evidence](../catalog/tooling.md#transformers-huggingface-transformers) · [data/latest.json](../data/latest.json)
-
----
 
 ### [ashvardanian/stringzilla](https://github.com/ashvardanian/stringzilla)
 
@@ -138,6 +110,20 @@ Open source password management tool for Mac OS, iOS and browsers. (https://gith
 
 ---
 
+### [Bokeh](https://github.com/bokeh/bokeh)
+
+![](https://img.shields.io/github/stars/bokeh/bokeh?style=flat-square&label=⭐) · Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
+
+**Why it is here:** Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#bokeh-bokeh-bokeh) · [data/latest.json](../data/latest.json)
+
+---
+
 ### [CCV](https://github.com/liuliu/ccv)
 
 ![](https://img.shields.io/github/stars/liuliu/ccv?style=flat-square&label=⭐) · Found in 2 active sources: fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning
@@ -166,59 +152,17 @@ Powerful C and C++ IDE. (Free for Students)
 
 ---
 
-### [Colossal-AI](https://github.com/hpcaitech/colossalai)
+### [GitButler](https://gitbutler.com)
 
-![](https://img.shields.io/github/stars/hpcaitech/colossalai?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-A unified deep learning system for big model era, which helps users to efficiently and quickly deploy large AI model training and inference.
-
-**Why it is here:** Optimizaciones specific para big models (tensor/pipeline parallelism)
-
-**Evidence record:** [Full evidence](../catalog/tooling.md#colossal-ai-hpcaitech-colossalai) · [data/latest.json](../data/latest.json)
-
----
-
-### [DVC](https://github.com/iterative/dvc)
-
-![](https://img.shields.io/github/stars/iterative/dvc?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+Found in 2 active sources: jamesmurdza/awesome-ai-devtools, jaywcjlove/awesome-mac
 
 **Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
 
-Data Science Version Control is an open-source version control system for machine learning projects with pipelines support. It makes ML projects reproducible and shareable.
+Change management with parallel and stacked branches, unlimited undo, agent integrations. (https://github.com/gitbutlerapp/gitbutler)
 
-**Why it is here:** Pipelines reproducibles con dag tracking
+**Why it is here:** Agent integrations reducen manual rebasing
 
-**Evidence record:** [Full evidence](../catalog/tooling.md#dvc-iterative-dvc) · [data/latest.json](../data/latest.json)
-
----
-
-### [einops](https://github.com/arogozhnikov/einops)
-
-![](https://img.shields.io/github/stars/arogozhnikov/einops?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Flexible and powerful tensor operations for readable and reliable code.
-
-**Why it is here:** Sintaxis Einstein-notation super legible y correcta
-
-**Evidence record:** [Full evidence](../catalog/tooling.md#einops-arogozhnikov-einops) · [data/latest.json](../data/latest.json)
-
----
-
-### [Gebug](https://github.com/moshebe/gebug)
-
-![](https://img.shields.io/github/stars/moshebe/gebug?style=flat-square&label=⭐) · Found in 2 active sources: veggiemonk/awesome-docker, avelino/awesome-go
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-A tool that makes debugging of Dockerized Go applications super easy by enabling Debugger and Hot-Reload features, seamlessly.
-
-**Why it is here:** hot-reload sin restart manual
-
-**Evidence record:** [Full evidence](../catalog/tooling.md#gebug-moshebe-gebug) · [data/latest.json](../data/latest.json)
+**Evidence record:** [Full evidence](../catalog/tooling.md#gitbutler-gitbutler) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -306,20 +250,6 @@ Powerful IDE for JVM languages. (Free for Students)
 
 ---
 
-### [Jupyter Notebooks](https://github.com/jupyter/notebook)
-
-![](https://img.shields.io/github/stars/jupyter/notebook?style=flat-square&label=⭐) · Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Web interface python sandbox environments for reproducible development
-
-**Why it is here:** Web interface python sandbox environments for reproducible development
-
-**Evidence record:** [Full evidence](../catalog/tooling.md#jupyter-notebooks-jupyter-notebook) · [data/latest.json](../data/latest.json)
-
----
-
 ### [Kaldi](https://github.com/kaldi-asr/kaldi)
 
 ![](https://img.shields.io/github/stars/kaldi-asr/kaldi?style=flat-square&label=⭐) · Found in 2 active sources: fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning
@@ -334,7 +264,91 @@ Kaldi is a toolkit for speech recognition written in C++ and licensed under the 
 
 ---
 
-_Showing 20 of 40. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+### [kreuzberg](https://github.com/kreuzberg-dev/kreuzberg)
+
+![](https://img.shields.io/github/stars/kreuzberg-dev/kreuzberg?style=flat-square&label=⭐) · Found in 2 active sources: rust-unofficial/awesome-rust, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+High-performance document extraction library with a Rust core, supporting 62+ formats including PDF, Office, images with OCR, HTML, email, and archives.
+
+**Why it is here:** High-performance document extraction library with a Rust core, supporting 62+ formats including PDF, Office, images with OCR, HTML, email, and...
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#kreuzberg-kreuzberg-dev-kreuzberg) · [data/latest.json](../data/latest.json)
+
+---
+
+### [LightGBM](https://github.com/microsoft/lightgbm)
+
+![](https://img.shields.io/github/stars/microsoft/lightgbm?style=flat-square&label=⭐) · Found in 2 active sources: academic/awesome-datascience, josephmisiti/awesome-machine-learning
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks.
+
+**Why it is here:** Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for...
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#lightgbm-microsoft-lightgbm) · [data/latest.json](../data/latest.json)
+
+---
+
+### [MicroPython](https://github.com/micropython/micropython)
+
+![](https://img.shields.io/github/stars/micropython/micropython?style=flat-square&label=⭐) · Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Aims to put an implementation of Python 3.x on a microcontroller. [MIT]
+
+**Why it is here:** Aims to put an implementation of Python 3.x on a microcontroller. [MIT]
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#micropython-micropython-micropython) · [data/latest.json](../data/latest.json)
+
+---
+
+### [microsoft/markitdown](https://github.com/microsoft/markitdown)
+
+![](https://img.shields.io/github/stars/microsoft/markitdown?style=flat-square&label=⭐) · Found in 2 active sources: vinta/awesome-python, punkpeye/awesome-mcp-servers
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+🎖️ 🐍 🏠 MCP tool access to MarkItDown -- a library that converts many file formats (local or remote) to Markdown for LLM consumption.
+
+**Why it is here:** 🎖️ 🐍 🏠 MCP tool access to MarkItDown -- a library that converts many file formats (local or remote) to Markdown for LLM consumption.
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#microsoft-markitdown-microsoft-markitdown) · [data/latest.json](../data/latest.json)
+
+---
+
+### [nuklear](https://github.com/immediate-mode-ui/nuklear)
+
+![](https://img.shields.io/github/stars/immediate-mode-ui/nuklear?style=flat-square&label=⭐) · Found in 2 active sources: rust-unofficial/awesome-rust, fffaraz/awesome-cpp
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+A single-header ANSI C gui library. [PublicDomain]
+
+**Why it is here:** A single-header ANSI C gui library. [PublicDomain]
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#nuklear-immediate-mode-ui-nuklear) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Obsidian](https://obsidian.md)
+
+Found in 2 active sources: jivoi/awesome-osint, jaywcjlove/awesome-mac
+
+**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
+
+Obsidian is a powerful knowledge base on top of a local folder of plain text Markdown files.
+
+**Why it is here:** Plugin ecosystem robusto para extender funcionalidad
+
+**Evidence record:** [Full evidence](../catalog/tooling.md#obsidian-obsidian) · [data/latest.json](../data/latest.json)
+
+---
+
+_Showing 20 of 33. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

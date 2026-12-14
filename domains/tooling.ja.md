@@ -2,7 +2,7 @@
 
 <p><sub>← [メインに戻る](../README.ja.md)</sub></p>
 
-**1 人間レビュー済み · 1 広く使われる標準ツール · 40 AI 候補 · 0 Needs Review 状態**
+**2 人間レビュー済み · 1 広く使われる標準ツール · 33 AI 候補 · 0 Needs Review 状態**
 
 確認できるカタログ: [TOOLS.md](../TOOLS.md) · 根拠のスナップショット: [data/latest.json](../data/latest.json)
 
@@ -26,6 +26,20 @@ Cross-platform application to monitor your network traffic with ease
 
 ---
 
+### 👤 [intelli-shell](https://github.com/lasantosr/intelli-shell)
+
+![](https://img.shields.io/github/stars/lasantosr/intelli-shell?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: jamesmurdza/awesome-ai-devtools, rust-unofficial/awesome-rust
+
+**レビュー:** Worth Trying · **注記 / レビュー:** 複数ソースによる掲載の範囲は限定的です。
+
+Bookmark commands with placeholders and search or autocomplete at any time
+
+**掲載理由:** Worth trying: focused command bookmark/search workflow for terminal-heavy developers; useful without pretending to be a broad platform.
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#intelli-shell-lasantosr-intelli-shell) · [data/latest.json](../data/latest.json)
+
+---
+
 
 ---
 
@@ -35,7 +49,7 @@ Cross-platform application to monitor your network traffic with ease
 
 ### [Pytorch](https://github.com/pytorch/pytorch)
 
-![](https://img.shields.io/github/stars/pytorch/pytorch?style=flat-square&label=⭐) · 🔥 **掲載元 5 件のアクティブなソース: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more**
+![](https://img.shields.io/github/stars/pytorch/pytorch?style=flat-square&label=⭐) · 掲載元 4 件のアクティブなソース: academic/awesome-datascience, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
 
 **レビュー:** Popular Standard · **注記 / レビュー:** 有用な標準ツールであり、新発見や新興ツールとしての推薦ではありません。
 
@@ -53,48 +67,6 @@ PyTorch is an open source machine learning library based on the Torch library, u
 ## AI 候補
 
 複数ソースの条件を満たす自動候補です。人間による推薦ではありません。
-
-### [Bokeh](https://github.com/bokeh/bokeh)
-
-![](https://img.shields.io/github/stars/bokeh/bokeh?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
-
-**掲載理由:** Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
-
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#bokeh-bokeh-bokeh) · [data/latest.json](../data/latest.json)
-
----
-
-### [LightGBM](https://github.com/microsoft/lightgbm)
-
-![](https://img.shields.io/github/stars/microsoft/lightgbm?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks.
-
-**掲載理由:** Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for...
-
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#lightgbm-microsoft-lightgbm) · [data/latest.json](../data/latest.json)
-
----
-
-### [Transformers](https://github.com/huggingface/transformers)
-
-![](https://img.shields.io/github/stars/huggingface/transformers?style=flat-square&label=⭐) · 掲載元 3 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Huggingface's library of state-of-the-art pretrained models for Natural Language Processing (NLP).
-
-**掲載理由:** Modelos preentrenados para 100+ tareas
-
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#transformers-huggingface-transformers) · [data/latest.json](../data/latest.json)
-
----
 
 ### [ashvardanian/stringzilla](https://github.com/ashvardanian/stringzilla)
 
@@ -138,6 +110,20 @@ Open source password management tool for Mac OS, iOS and browsers. (https://gith
 
 ---
 
+### [Bokeh](https://github.com/bokeh/bokeh)
+
+![](https://img.shields.io/github/stars/bokeh/bokeh?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
+
+**掲載理由:** Bokeh is an interactive visualization library for Python that enables beautiful and meaningful visual presentation of data in modern web browsers.
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#bokeh-bokeh-bokeh) · [data/latest.json](../data/latest.json)
+
+---
+
 ### [CCV](https://github.com/liuliu/ccv)
 
 ![](https://img.shields.io/github/stars/liuliu/ccv?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning
@@ -166,59 +152,17 @@ Powerful C and C++ IDE. (Free for Students)
 
 ---
 
-### [Colossal-AI](https://github.com/hpcaitech/colossalai)
+### [GitButler](https://gitbutler.com)
 
-![](https://img.shields.io/github/stars/hpcaitech/colossalai?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-A unified deep learning system for big model era, which helps users to efficiently and quickly deploy large AI model training and inference.
-
-**掲載理由:** Optimizaciones specific para big models (tensor/pipeline parallelism)
-
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#colossal-ai-hpcaitech-colossalai) · [data/latest.json](../data/latest.json)
-
----
-
-### [DVC](https://github.com/iterative/dvc)
-
-![](https://img.shields.io/github/stars/iterative/dvc?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+掲載元 2 件のアクティブなソース: jamesmurdza/awesome-ai-devtools, jaywcjlove/awesome-mac
 
 **レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
 
-Data Science Version Control is an open-source version control system for machine learning projects with pipelines support. It makes ML projects reproducible and shareable.
+Change management with parallel and stacked branches, unlimited undo, agent integrations. (https://github.com/gitbutlerapp/gitbutler)
 
-**掲載理由:** Pipelines reproducibles con dag tracking
+**掲載理由:** Agent integrations reducen manual rebasing
 
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#dvc-iterative-dvc) · [data/latest.json](../data/latest.json)
-
----
-
-### [einops](https://github.com/arogozhnikov/einops)
-
-![](https://img.shields.io/github/stars/arogozhnikov/einops?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Flexible and powerful tensor operations for readable and reliable code.
-
-**掲載理由:** Sintaxis Einstein-notation super legible y correcta
-
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#einops-arogozhnikov-einops) · [data/latest.json](../data/latest.json)
-
----
-
-### [Gebug](https://github.com/moshebe/gebug)
-
-![](https://img.shields.io/github/stars/moshebe/gebug?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: veggiemonk/awesome-docker, avelino/awesome-go
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-A tool that makes debugging of Dockerized Go applications super easy by enabling Debugger and Hot-Reload features, seamlessly.
-
-**掲載理由:** hot-reload sin restart manual
-
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#gebug-moshebe-gebug) · [data/latest.json](../data/latest.json)
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#gitbutler-gitbutler) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -306,20 +250,6 @@ Powerful IDE for JVM languages. (Free for Students)
 
 ---
 
-### [Jupyter Notebooks](https://github.com/jupyter/notebook)
-
-![](https://img.shields.io/github/stars/jupyter/notebook?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Web interface python sandbox environments for reproducible development
-
-**掲載理由:** Web interface python sandbox environments for reproducible development
-
-**根拠の記録:** [根拠の詳細](../catalog/tooling.md#jupyter-notebooks-jupyter-notebook) · [data/latest.json](../data/latest.json)
-
----
-
 ### [Kaldi](https://github.com/kaldi-asr/kaldi)
 
 ![](https://img.shields.io/github/stars/kaldi-asr/kaldi?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning
@@ -334,7 +264,91 @@ Kaldi is a toolkit for speech recognition written in C++ and licensed under the 
 
 ---
 
-_Showing 20 of 40. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+### [kreuzberg](https://github.com/kreuzberg-dev/kreuzberg)
+
+![](https://img.shields.io/github/stars/kreuzberg-dev/kreuzberg?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: rust-unofficial/awesome-rust, vinta/awesome-python
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+High-performance document extraction library with a Rust core, supporting 62+ formats including PDF, Office, images with OCR, HTML, email, and archives.
+
+**掲載理由:** High-performance document extraction library with a Rust core, supporting 62+ formats including PDF, Office, images with OCR, HTML, email, and...
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#kreuzberg-kreuzberg-dev-kreuzberg) · [data/latest.json](../data/latest.json)
+
+---
+
+### [LightGBM](https://github.com/microsoft/lightgbm)
+
+![](https://img.shields.io/github/stars/microsoft/lightgbm?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: academic/awesome-datascience, josephmisiti/awesome-machine-learning
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for ranking, classification and many other machine learning tasks.
+
+**掲載理由:** Microsoft's fast, distributed, high performance gradient boosting (GBDT, GBRT, GBM or MART) framework based on decision tree algorithms, used for...
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#lightgbm-microsoft-lightgbm) · [data/latest.json](../data/latest.json)
+
+---
+
+### [MicroPython](https://github.com/micropython/micropython)
+
+![](https://img.shields.io/github/stars/micropython/micropython?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: fffaraz/awesome-cpp, vinta/awesome-python
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Aims to put an implementation of Python 3.x on a microcontroller. [MIT]
+
+**掲載理由:** Aims to put an implementation of Python 3.x on a microcontroller. [MIT]
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#micropython-micropython-micropython) · [data/latest.json](../data/latest.json)
+
+---
+
+### [microsoft/markitdown](https://github.com/microsoft/markitdown)
+
+![](https://img.shields.io/github/stars/microsoft/markitdown?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: vinta/awesome-python, punkpeye/awesome-mcp-servers
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+🎖️ 🐍 🏠 MCP tool access to MarkItDown -- a library that converts many file formats (local or remote) to Markdown for LLM consumption.
+
+**掲載理由:** 🎖️ 🐍 🏠 MCP tool access to MarkItDown -- a library that converts many file formats (local or remote) to Markdown for LLM consumption.
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#microsoft-markitdown-microsoft-markitdown) · [data/latest.json](../data/latest.json)
+
+---
+
+### [nuklear](https://github.com/immediate-mode-ui/nuklear)
+
+![](https://img.shields.io/github/stars/immediate-mode-ui/nuklear?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: rust-unofficial/awesome-rust, fffaraz/awesome-cpp
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+A single-header ANSI C gui library. [PublicDomain]
+
+**掲載理由:** A single-header ANSI C gui library. [PublicDomain]
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#nuklear-immediate-mode-ui-nuklear) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Obsidian](https://obsidian.md)
+
+掲載元 2 件のアクティブなソース: jivoi/awesome-osint, jaywcjlove/awesome-mac
+
+**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
+
+Obsidian is a powerful knowledge base on top of a local folder of plain text Markdown files.
+
+**掲載理由:** Plugin ecosystem robusto para extender funcionalidad
+
+**根拠の記録:** [根拠の詳細](../catalog/tooling.md#obsidian-obsidian) · [data/latest.json](../data/latest.json)
+
+---
+
+_Showing 20 of 33. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

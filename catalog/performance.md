@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-13 · Tool entries: 3
+Generated: 2026-12-14 · Tool entries: 3
 
 ### <a id="bencher-bencher"></a>[Bencher](https://bencher.dev)
 
@@ -16,8 +16,25 @@ Generated: 2026-12-13 · Tool entries: 3
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 96 · observed 2026-12-07
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-07
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
+
+---
+
+### <a id="codeflash-ai-codeflash"></a>[CodeFlash.AI](https://codeflash.ai)
+
+**Label:** AI Candidate · **Domain:** Performance · **Signal:** Found in 2 active sources: jamesmurdza/awesome-ai-devtools, josephmisiti/awesome-machine-learning
+
+**Summary:** CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time.
+
+**Why it is here:** CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
 
 ---
 
@@ -33,24 +50,7 @@ Generated: 2026-12-13 · Tool entries: 3
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 96 · observed 2026-12-07
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
-
----
-
-### <a id="numba-numba-numba"></a>[Numba](https://github.com/numba/numba)
-
-**Label:** AI Candidate · **Domain:** Performance · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
-
-**Summary:** A compiler for Python array and numerical functions.
-
-**Why it is here:** A compiler for Python array and numerical functions.
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · BENCH · quality 89 · observed 2026-12-07
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · ROSTER · quality 91 · observed 2026-12-07
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
 
 ---
