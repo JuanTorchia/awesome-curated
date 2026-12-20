@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-14 · Tool entries: 4
+Generated: 2026-12-20 · Tool entries: 4
 
 ### <a id="nautilustrader-nautechsystems-nautilus-trader"></a>[nautilustrader](https://github.com/nautechsystems/nautilus_trader)
 

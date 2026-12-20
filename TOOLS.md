@@ -2,7 +2,7 @@
 
 Browse a domain below for complete rationale, caveats and source traces. This index mirrors the current [data/latest.json](data/latest.json); entries retain their review labels.
 
-Generated: 2026-12-14 · Public recommendations: 126 · Tool entries: 118
+Generated: 2026-12-20 · Public recommendations: 126 · Tool entries: 118
 
 ## Browse by domain
 

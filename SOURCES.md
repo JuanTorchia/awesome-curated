@@ -1,6 +1,6 @@
 # Awesome Curated Sources
 
-Generated: 2026-12-14
+Generated: 2026-12-20
 
 Source count: 20
 
