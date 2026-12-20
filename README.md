@@ -232,6 +232,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | 👤 [**Sniffnet**](https://github.com/gyulyvgc/sniffnet) | Cross-platform application to monitor your network traffic with ease | Found in 2 active sources: rust-unofficial/awesome-rust, jaywcjlove/awesome-mac · Human Pick |
 | 👤 [**intelli-shell**](https://github.com/lasantosr/intelli-shell) | Bookmark commands with placeholders and search or autocomplete at any time | Found in 2 active sources: jamesmurdza/awesome-ai-devtools, rust-unofficial/awesome-rust · Worth Trying |
 | [**Pytorch**](https://github.com/pytorch/pytorch) | PyTorch is an open source machine learning library based on the Torch library, used for applications such as... | Found in 4 active sources: academic/awesome-datascience, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more · Popular Standard |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 📖 33 more in [detail page →](domains/tooling.md) · Full evidence in [TOOLS.md](TOOLS.md)
 
