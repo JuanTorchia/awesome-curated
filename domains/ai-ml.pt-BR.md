@@ -2,7 +2,7 @@
 
 <p><sub>← [Voltar ao main](../README.pt-BR.md)</sub></p>
 
-**3 Revisado por humano · 0 Padrões populares · 35 Candidatos de IA · 0 Estado Needs Review**
+**6 Revisado por humano · 0 Padrões populares · 73 Candidatos de IA · 0 Estado Needs Review**
 
 Catálogo consultável: [TOOLS.md](../TOOLS.md) · Snapshot de evidências: [data/latest.json](../data/latest.json)
 
@@ -14,7 +14,7 @@ Ferramentas com avaliação humana e limites visíveis.
 
 ### 👤 [BayesWitnesses/m2cgen](https://github.com/bayeswitnesses/m2cgen)
 
-![](https://img.shields.io/github/stars/bayeswitnesses/m2cgen?style=flat-square&label=⭐) · Encontrada em 4 fontes ativas: rust-unofficial/awesome-rust, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
+![](https://img.shields.io/github/stars/bayeswitnesses/m2cgen?style=flat-square&label=⭐) · 🔥 **Encontrada em 5 fontes ativas: sorrycc/awesome-javascript, rust-unofficial/awesome-rust, fffaraz/awesome-cpp +2 more**
 
 **Revisão:** Human Pick · **Nota / revisão:** Mais adequada a equipes com um fluxo compatível de ML ou dados.
 
@@ -28,7 +28,7 @@ A CLI tool to transpile trained classic machine learning models into a native Ru
 
 ### 👤 [Netron](https://github.com/lutzroeder/netron)
 
-![](https://img.shields.io/github/stars/lutzroeder/netron?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: academic/awesome-datascience, josephmisiti/awesome-machine-learning
+![](https://img.shields.io/github/stars/lutzroeder/netron?style=flat-square&label=⭐) · Encontrada em 3 fontes ativas: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
 
 **Revisão:** Human Pick · **Nota / revisão:** Mais adequada a equipes com um fluxo compatível de ML ou dados.
 
@@ -39,6 +39,20 @@ Netron is a viewer for neural network, deep learning and machine learning models
 [Exemplo reproduzível](../GUIDE.md#netron)
 
 **Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#netron-lutzroeder-netron) · [data/latest.json](../data/latest.json)
+
+---
+
+### 👤 [Aim](https://github.com/aimhubio/aim)
+
+![](https://img.shields.io/github/stars/aimhubio/aim?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Revisão:** Worth Trying · **Nota / revisão:** A cobertura entre fontes é limitada.
+
+A super-easy way to record, search and compare AI experiments.
+
+**Por que foi incluída:** Worth trying: open-source experiment tracking for AI work, especially if a team wants a lighter alternative to hosted-first tools.
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#aim-aimhubio-aim) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -56,12 +70,54 @@ Candle is a minimalist ML framework for Rust with a focus on performance (includ
 
 ---
 
+### 👤 [Chroma](https://github.com/chroma-core/chroma)
+
+![](https://img.shields.io/github/stars/chroma-core/chroma?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Revisão:** Worth Trying · **Nota / revisão:** A cobertura entre fontes é limitada.
+
+Chroma is an open-source embedding database.
+
+**Por que foi incluída:** Worth trying: approachable open-source embedding database for prototyping retrieval and agent memory workflows.
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#chroma-chroma-core-chroma) · [data/latest.json](../data/latest.json)
+
+---
+
+### 👤 [Mem0](https://github.com/mem0ai/mem0)
+
+![](https://img.shields.io/github/stars/mem0ai/mem0?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Revisão:** Worth Trying · **Nota / revisão:** A cobertura entre fontes é limitada.
+
+Mem0 enhances AI assistants and agents with an intelligent memory layer, enabling personalized AI interactions.
+
+**Por que foi incluída:** Worth trying: practical memory layer for AI assistants and agents, with enough cross-source signal to review beyond hype.
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#mem0-mem0ai-mem0) · [data/latest.json](../data/latest.json)
+
+---
+
 
 ---
 
 ## Candidatos de IA
 
 Candidatos automatizados com cobertura suficiente entre fontes; ainda sem recomendação humana.
+
+### [XGBoost](https://github.com/dmlc/xgboost)
+
+![](https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=⭐) · 🔥 **Encontrada em 5 fontes ativas: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more**
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+
+**Por que foi incluída:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#xgboost-dmlc-xgboost) · [data/latest.json](../data/latest.json)
+
+---
 
 ### [CatBoost](https://github.com/catboost/catboost)
 
@@ -77,17 +133,59 @@ General purpose gradient boosting on decision trees library with categorical fea
 
 ---
 
-### [XGBoost](https://github.com/dmlc/xgboost)
+### [Deepchecks](https://github.com/deepchecks/deepchecks)
 
-![](https://img.shields.io/github/stars/dmlc/xgboost?style=flat-square&label=⭐) · Encontrada em 4 fontes ativas: academic/awesome-datascience, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
+![](https://img.shields.io/github/stars/deepchecks/deepchecks?style=flat-square&label=⭐) · Encontrada em 3 fontes ativas: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
 
 **Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
 
-XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling you to test your data and models from research to production thoroughly.
 
-**Por que foi incluída:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+**Por que foi incluída:** Cobertura integral: data checks, model validation, drift detection en un solo lugar
 
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#xgboost-dmlc-xgboost) · [data/latest.json](../data/latest.json)
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#deepchecks-deepchecks-deepchecks) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Feature Engine](https://github.com/feature-engine/feature_engine)
+
+![](https://img.shields.io/github/stars/feature-engine/feature_engine?style=flat-square&label=⭐) · Encontrada em 3 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+
+**Por que foi incluída:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) · [data/latest.json](../data/latest.json)
+
+---
+
+### [gorse](https://github.com/gorse-io/gorse)
+
+![](https://img.shields.io/github/stars/gorse-io/gorse?style=flat-square&label=⭐) · Encontrada em 3 fontes ativas: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+An offline recommender system backend based on collaborative filtering written in Go.
+
+**Por que foi incluída:** Pure Go, sin Python overhead
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#gorse-zhenghaoz-gorse) · [data/latest.json](../data/latest.json)
+
+---
+
+### [H2O-3](https://github.com/h2oai/h2o-3)
+
+![](https://img.shields.io/github/stars/h2oai/h2o-3?style=flat-square&label=⭐) · Encontrada em 3 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+Fast scalable Machine Learning platform for smarter applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked...
+
+**Por que foi incluída:** AutoML robusto que compite con modelos manuales
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#h2o-3-h2oai-h2o-3) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -105,6 +203,48 @@ A collection of algorithms for image processing in Python.
 
 ---
 
+### [SpaCy](https://github.com/explosion/spacy)
+
+![](https://img.shields.io/github/stars/explosion/spacy?style=flat-square&label=⭐) · Encontrada em 3 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+spaCy is a library for advanced Natural Language Processing in Python and Cython.
+
+**Por que foi incluída:** Modelos pre-entrenados optimizados y muy documentados
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#spacy-explosion-spacy) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Stable Baselines](https://github.com/dlr-rm/stable-baselines3)
+
+![](https://img.shields.io/github/stars/dlr-rm/stable-baselines3?style=flat-square&label=⭐) · Encontrada em 3 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+A fork of OpenAI Baselines, implementations of reinforcement learning algorithms.
+
+**Por que foi incluída:** APIs consistentes y bien testeadas
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#stable-baselines-dlr-rm-stable-baselines3) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Apache Spark](https://github.com/apache/spark)
+
+![](https://img.shields.io/github/stars/apache/spark?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+Micro-batch processing for streams using the apache spark framework as a backend supporting stateful exactly-once semantics.
+
+**Por que foi incluída:** Micro-batch processing for streams using the apache spark framework as a backend supporting stateful exactly-once semantics.
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#apache-spark-apache-spark) · [data/latest.json](../data/latest.json)
+
+---
+
 ### [ashvardanian/NumKong](https://github.com/ashvardanian/numkong)
 
 ![](https://img.shields.io/github/stars/ashvardanian/numkong?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: rust-unofficial/awesome-rust, fffaraz/awesome-cpp
@@ -116,6 +256,20 @@ SIMD-accelerated vector distances and similarity functions for x86 AVX2 & AVX-51
 **Por que foi incluída:** SIMD-accelerated vector distances and similarity functions for x86 AVX2 & AVX-512, and Arm NEON
 
 **Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#ashvardanian-numkong-ashvardanian-numkong) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Bread WandB Viewer](https://github.com/bread-technologies/bread_wandb_viewer_extension)
+
+![](https://img.shields.io/github/stars/bread-technologies/bread_wandb_viewer_extension?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI & preserving data privacy by being 100% offline.
+
+**Por que foi incluída:** A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI &...
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#bread-wandb-viewer-bread-technologies-bread-wandb-viewer-extension) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -147,6 +301,20 @@ High-level utils for PyTorch DL & RL research. It was developed with a focus on 
 
 ---
 
+### [ClearML](https://github.com/clearml/clearml)
+
+![](https://img.shields.io/github/stars/clearml/clearml?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLOps/LLMOps solution.
+
+**Por que foi incluída:** Cobertura end-to-end impresionante (raro en una tool)
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#clearml-clearml-clearml) · [data/latest.json](../data/latest.json)
+
+---
+
 ### [CloudForest](https://github.com/ryanbressler/cloudforest)
 
 ![](https://img.shields.io/github/stars/ryanbressler/cloudforest?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: josephmisiti/awesome-machine-learning, avelino/awesome-go
@@ -158,6 +326,20 @@ Fast, flexible, multi-threaded ensembles of decision trees for machine learning 
 **Por que foi incluída:** Performance nativo en Go
 
 **Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#cloudforest-ryanbressler-cloudforest) · [data/latest.json](../data/latest.json)
+
+---
+
+### [CML](https://github.com/iterative/cml)
+
+![](https://img.shields.io/github/stars/iterative/cml?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like environments and automatically generate visual reports with metrics and...
+
+**Por que foi incluída:** A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like...
+
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#cml-iterative-cml) · [data/latest.json](../data/latest.json)
 
 ---
 
@@ -189,161 +371,21 @@ An IDE with chat, edit, generate and debug features. Forked from VSCodium, so th
 
 ---
 
-### [Deepchecks](https://github.com/deepchecks/deepchecks)
+### [DEAP](https://github.com/deap/deap)
 
-![](https://img.shields.io/github/stars/deepchecks/deepchecks?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: academic/awesome-datascience, josephmisiti/awesome-machine-learning
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling you to test your data and models from research to production thoroughly.
-
-**Por que foi incluída:** Cobertura integral: data checks, model validation, drift detection en un solo lugar
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#deepchecks-deepchecks-deepchecks) · [data/latest.json](../data/latest.json)
-
----
-
-### [Dlib](https://github.com/davisking/dlib)
-
-![](https://img.shields.io/github/stars/davisking/dlib?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: academic/awesome-datascience, fffaraz/awesome-cpp
+![](https://img.shields.io/github/stars/deap/deap?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
 
 **Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
 
-zap: A toolkit for making real world machine learning and data analysis applications in C++. [Boost]
+A novel evolutionary computation framework for rapid prototyping and testing of ideas. It seeks to make algorithms explicit and data structures transparent. It works in perfect harmony with parallelisation mechanisms...
 
-**Por que foi incluída:** Performance comparable a TensorFlow en operaciones complejas
+**Por que foi incluída:** A novel evolutionary computation framework for rapid prototyping and testing of ideas. It seeks to make algorithms explicit and data structures...
 
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#dlib-davisking-dlib) · [data/latest.json](../data/latest.json)
-
----
-
-### [Feature Engine](https://github.com/feature-engine/feature_engine)
-
-![](https://img.shields.io/github/stars/feature-engine/feature_engine?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
-
-**Por que foi incluída:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#feature-engine-feature-engine-feature-engine) · [data/latest.json](../data/latest.json)
+**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#deap-deap-deap) · [data/latest.json](../data/latest.json)
 
 ---
 
-### [GoCV](https://github.com/hybridgroup/gocv)
-
-![](https://img.shields.io/github/stars/hybridgroup/gocv?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: josephmisiti/awesome-machine-learning, avelino/awesome-go
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-Package for computer vision using OpenCV 4 and beyond.
-
-**Por que foi incluída:** Performance cercano a C++ nativo sin overhead
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#gocv-hybridgroup-gocv) · [data/latest.json](../data/latest.json)
-
----
-
-### [GoLearn](https://github.com/sjwhitworth/golearn)
-
-![](https://img.shields.io/github/stars/sjwhitworth/golearn?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: josephmisiti/awesome-machine-learning, avelino/awesome-go
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-General Machine Learning library for Go.
-
-**Por que foi incluída:** General Machine Learning library for Go.
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#golearn-sjwhitworth-golearn) · [data/latest.json](../data/latest.json)
-
----
-
-### [gorse](https://github.com/gorse-io/gorse)
-
-![](https://img.shields.io/github/stars/gorse-io/gorse?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: avelino/awesome-go, josephmisiti/awesome-machine-learning
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-An offline recommender system backend based on collaborative filtering written in Go.
-
-**Por que foi incluída:** Pure Go, sin Python overhead
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#gorse-zhenghaoz-gorse) · [data/latest.json](../data/latest.json)
-
----
-
-### [H2O-3](https://github.com/h2oai/h2o-3)
-
-![](https://img.shields.io/github/stars/h2oai/h2o-3?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-Fast scalable Machine Learning platform for smarter applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked...
-
-**Por que foi incluída:** AutoML robusto que compite con modelos manuales
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#h2o-3-h2oai-h2o-3) · [data/latest.json](../data/latest.json)
-
----
-
-### [huggingface/tokenizers](https://github.com/huggingface/tokenizers)
-
-![](https://img.shields.io/github/stars/huggingface/tokenizers?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: rust-unofficial/awesome-rust, josephmisiti/awesome-machine-learning
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-Hugging Face's tokenizers for modern NLP pipelines (original implementation) with bindings for Python.
-
-**Por que foi incluída:** Performance extremo, manejo eficiente de vocabularios grandes
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#huggingface-tokenizers-huggingface-tokenizers) · [data/latest.json](../data/latest.json)
-
----
-
-### [kagan-sh/kagan](https://github.com/kagan-sh/kagan)
-
-![](https://img.shields.io/github/stars/kagan-sh/kagan?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: jamesmurdza/awesome-ai-devtools, punkpeye/awesome-mcp-servers
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-🐍 🏠 🍎 🪟 🐧 AI-powered Kanban TUI and MCP server for autonomous development workflows. Orchestrates 14 coding agents across task tracking, isolated git worktrees, review, and merge.
-
-**Por que foi incluída:** 🐍 🏠 🍎 🪟 🐧 AI-powered Kanban TUI and MCP server for autonomous development workflows. Orchestrates 14 coding agents across task tracking,...
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#kagan-sh-kagan-kagan-sh-kagan) · [data/latest.json](../data/latest.json)
-
----
-
-### [linfa](https://github.com/rust-ml/linfa)
-
-![](https://img.shields.io/github/stars/rust-ml/linfa?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: rust-unofficial/awesome-rust, josephmisiti/awesome-machine-learning
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-a comprehensive toolkit to build Machine Learning applications with Rust
-
-**Por que foi incluída:** Type-safe, zero-cost abstractions
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#linfa-rust-ml-linfa) · [data/latest.json](../data/latest.json)
-
----
-
-### [MCP Memory Service](https://github.com/doobidoo/mcp-memory-service)
-
-![](https://img.shields.io/github/stars/doobidoo/mcp-memory-service?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: josephmisiti/awesome-machine-learning, punkpeye/awesome-mcp-servers
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-Universal memory service with semantic search, autonomous consolidation, and multi-client support for AI applications.
-
-**Por que foi incluída:** Universal memory service with semantic search, autonomous consolidation, and multi-client support for AI applications.
-
-**Registro de evidências:** [Evidência completa](../catalog/ai-ml.md#mcp-memory-service-doobidoo-mcp-memory-service) · [data/latest.json](../data/latest.json)
-
----
-
-_Showing 20 of 35. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
+_Showing 20 of 73. See every entry in [TOOLS.md](../TOOLS.md) or [data/latest.json](../data/latest.json)._
 
 
 ---

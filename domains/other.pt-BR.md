@@ -2,7 +2,7 @@
 
 <p><sub>← [Voltar ao main](../README.pt-BR.md)</sub></p>
 
-**0 Revisado por humano · 0 Padrões populares · 4 Candidatos de IA · 0 Estado Needs Review**
+**0 Revisado por humano · 0 Padrões populares · 3 Candidatos de IA · 0 Estado Needs Review**
 
 Catálogo consultável: [TOOLS.md](../TOOLS.md) · Snapshot de evidências: [data/latest.json](../data/latest.json)
 
@@ -15,31 +15,17 @@ Catálogo consultável: [TOOLS.md](../TOOLS.md) · Snapshot de evidências: [dat
 
 Candidatos automatizados com cobertura suficiente entre fontes; ainda sem recomendação humana.
 
-### [nautilustrader](https://github.com/nautechsystems/nautilus_trader)
+### [OpenLayers3](https://openlayers.org)
 
-![](https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust
-
-**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
-
-Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**Por que foi incluída:** Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**Registro de evidências:** [Evidência completa](../catalog/other.md#nautilustrader-nautechsystems-nautilus-trader) · [data/latest.json](../data/latest.json)
-
----
-
-### [QuantLib](https://github.com/lballabio/quantlib)
-
-![](https://img.shields.io/github/stars/lballabio/quantlib?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp
+Encontrada em 2 fontes ativas: jivoi/awesome-osint, sorrycc/awesome-javascript
 
 **Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
 
-The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance.
+A high-performance, feature-packed library for all your mapping needs.
 
-**Por que foi incluída:** Comunidad activa en finanzas cuantitativa
+**Por que foi incluída:** Performance en datasets geoespaciales grandes
 
-**Registro de evidências:** [Evidência completa](../catalog/other.md#quantlib-lballabio-quantlib) · [data/latest.json](../data/latest.json)
+**Registro de evidências:** [Evidência completa](../catalog/other.md#openlayers3-openlayers) · [data/latest.json](../data/latest.json)
 
 ---
 

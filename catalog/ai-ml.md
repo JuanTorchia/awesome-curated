@@ -2,11 +2,11 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-20 · Tool entries: 38
+Generated: 2026-12-21 · Tool entries: 79
 
 ### <a id="bayeswitnesses-m2cgen-bayeswitnesses-m2cgen"></a>[BayesWitnesses/m2cgen](https://github.com/bayeswitnesses/m2cgen)
 
-**Label:** Human Pick · **Domain:** AI & ML · **Signal:** Found in 4 active sources: rust-unofficial/awesome-rust, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
+**Label:** Human Pick · **Domain:** AI & ML · **Signal:** Found in 5 active sources: sorrycc/awesome-javascript, rust-unofficial/awesome-rust, fffaraz/awesome-cpp +2 more
 
 **Summary:** A CLI tool to transpile trained classic machine learning models into a native Rust code with zero dependencies.
 
@@ -16,16 +16,17 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
+- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 92 · observed 2026-12-21
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
 ### <a id="netron-lutzroeder-netron"></a>[Netron](https://github.com/lutzroeder/netron)
 
-**Label:** Human Pick · **Domain:** AI & ML · **Signal:** Found in 2 active sources: academic/awesome-datascience, josephmisiti/awesome-machine-learning
+**Label:** Human Pick · **Domain:** AI & ML · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
 
 **Summary:** Netron is a viewer for neural network, deep learning and machine learning models.
 
@@ -37,8 +38,26 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="aim-aimhubio-aim"></a>[Aim](https://github.com/aimhubio/aim)
+
+**Label:** Worth Trying · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** A super-easy way to record, search and compare AI experiments.
+
+**Why it is here:** Worth trying: open-source experiment tracking for AI work, especially if a team wants a lighter alternative to hosted-first tools.
+
+**Caveat:** Cross-source coverage is limited.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -54,8 +73,62 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="chroma-chroma-core-chroma"></a>[Chroma](https://github.com/chroma-core/chroma)
+
+**Label:** Worth Trying · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Chroma is an open-source embedding database.
+
+**Why it is here:** Worth trying: approachable open-source embedding database for prototyping retrieval and agent memory workflows.
+
+**Caveat:** Cross-source coverage is limited.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="mem0-mem0ai-mem0"></a>[Mem0](https://github.com/mem0ai/mem0)
+
+**Label:** Worth Trying · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Mem0 enhances AI assistants and agents with an intelligent memory layer, enabling personalized AI interactions.
+
+**Why it is here:** Worth trying: practical memory layer for AI assistants and agents, with enough cross-source signal to review beyond hype.
+
+**Caveat:** Cross-source coverage is limited.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="xgboost-dmlc-xgboost"></a>[XGBoost](https://github.com/dmlc/xgboost)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 5 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more
+
+**Summary:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+
+**Why it is here:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -71,29 +144,82 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
-### <a id="xgboost-dmlc-xgboost"></a>[XGBoost](https://github.com/dmlc/xgboost)
+### <a id="deepchecks-deepchecks-deepchecks"></a>[Deepchecks](https://github.com/deepchecks/deepchecks)
 
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 4 active sources: academic/awesome-datascience, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning
 
-**Summary:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+**Summary:** Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling you to test your data and models from research to production thoroughly.
 
-**Why it is here:** XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable.
+**Why it is here:** Cobertura integral: data checks, model validation, drift detection en un solo lugar
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="feature-engine-feature-engine-feature-engine"></a>[Feature Engine](https://github.com/feature-engine/feature_engine)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Summary:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+
+**Why it is here:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="gorse-zhenghaoz-gorse"></a>[gorse](https://github.com/gorse-io/gorse)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 3 active sources: avelino/awesome-go, EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** An offline recommender system backend based on collaborative filtering written in Go.
+
+**Why it is here:** Pure Go, sin Python overhead
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="h2o-3-h2oai-h2o-3"></a>[H2O-3](https://github.com/h2oai/h2o-3)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Summary:** Fast scalable Machine Learning platform for smarter applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked...
+
+**Why it is here:** AutoML robusto que compite con modelos manuales
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -109,9 +235,62 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="spacy-explosion-spacy"></a>[SpaCy](https://github.com/explosion/spacy)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Summary:** spaCy is a library for advanced Natural Language Processing in Python and Cython.
+
+**Why it is here:** Modelos pre-entrenados optimizados y muy documentados
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="stable-baselines-dlr-rm-stable-baselines3"></a>[Stable Baselines](https://github.com/dlr-rm/stable-baselines3)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Summary:** A fork of OpenAI Baselines, implementations of reinforcement learning algorithms.
+
+**Why it is here:** APIs consistentes y bien testeadas
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="apache-spark-apache-spark"></a>[Apache Spark](https://github.com/apache/spark)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Micro-batch processing for streams using the apache spark framework as a backend supporting stateful exactly-once semantics.
+
+**Why it is here:** Micro-batch processing for streams using the apache spark framework as a backend supporting stateful exactly-once semantics.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -127,8 +306,25 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+
+---
+
+### <a id="bread-wandb-viewer-bread-technologies-bread-wandb-viewer-extension"></a>[Bread WandB Viewer](https://github.com/bread-technologies/bread_wandb_viewer_extension)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI & preserving data privacy by being 100% offline.
+
+**Why it is here:** A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI &...
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -144,8 +340,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -161,8 +357,25 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="clearml-clearml-clearml"></a>[ClearML](https://github.com/clearml/clearml)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLOps/LLMOps solution.
+
+**Why it is here:** Cobertura end-to-end impresionante (raro en una tool)
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -178,8 +391,25 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
+
+---
+
+### <a id="cml-iterative-cml"></a>[CML](https://github.com/iterative/cml)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like environments and automatically generate visual reports with metrics and...
+
+**Why it is here:** A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like...
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -195,8 +425,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-14
-- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-14
+- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-21
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
@@ -212,25 +442,76 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) · BENCH · quality 89 · observed 2026-12-14
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · ROSTER · quality 97 · observed 2026-12-14
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) · BENCH · quality 89 · observed 2026-12-21
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · BENCH · quality 93 · observed 2026-12-21
 
 ---
 
-### <a id="deepchecks-deepchecks-deepchecks"></a>[Deepchecks](https://github.com/deepchecks/deepchecks)
+### <a id="deap-deap-deap"></a>[DEAP](https://github.com/deap/deap)
 
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: academic/awesome-datascience, josephmisiti/awesome-machine-learning
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
 
-**Summary:** Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling you to test your data and models from research to production thoroughly.
+**Summary:** A novel evolutionary computation framework for rapid prototyping and testing of ideas. It seeks to make algorithms explicit and data structures transparent. It works in perfect harmony with parallelisation mechanisms...
 
-**Why it is here:** Cobertura integral: data checks, model validation, drift detection en un solo lugar
+**Why it is here:** A novel evolutionary computation framework for rapid prototyping and testing of ideas. It seeks to make algorithms explicit and data structures...
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="deepdetect-jolibrain-deepdetect"></a>[DeepDetect](https://github.com/jolibrain/deepdetect)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Machine Learning production server for TensorFlow, XGBoost and Cafe models written in C++ and maintained by Jolibrain.
+
+**Why it is here:** Multi-framework support (TF, XGBoost, Caffe)
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="detectron2-facebookresearch-detectron2"></a>[Detectron2](https://github.com/facebookresearch/detectron2)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Detectron2 is Facebook AI Research's next generation library that provides state-of-the-art detection and segmentation algorithms.
+
+**Why it is here:** SOTA accuracy en coco/benchmarks
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="determined-determined-ai-determined"></a>[Determined](https://github.com/determined-ai/determined)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Deep learning training platform with integrated support for distributed training, hyperparameter tuning, and model management (supports Tensorflow and Pytorch).
+
+**Why it is here:** Model registry y experiment tracking built-in
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -246,25 +527,76 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
 
 ---
 
-### <a id="feature-engine-feature-engine-feature-engine"></a>[Feature Engine](https://github.com/feature-engine/feature_engine)
+### <a id="dspy-stanfordnlp-dspy"></a>[dspy](https://github.com/stanfordnlp/dspy)
 
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
 
-**Summary:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+**Summary:** A framework for programming with foundation models.
 
-**Why it is here:** Feature-engine is a Python library that contains several transformers to engineer features for use in machine learning models.
+**Why it is here:** A framework for programming with foundation models.
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="evidently-evidentlyai-evidently"></a>[Evidently](https://github.com/evidentlyai/evidently)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Evidently is an open-source framework to evaluate, test and monitor ML and LLM-powered systems.
+
+**Why it is here:** Reportes interactivos muy claros sobre data drift
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="faiss-facebookresearch-faiss"></a>[Faiss](https://github.com/facebookresearch/faiss)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, fffaraz/awesome-cpp
+
+**Summary:** Faiss is a library for efficient similarity search and clustering of dense vectors.
+
+**Why it is here:** Faiss is a library for efficient similarity search and clustering of dense vectors.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+
+---
+
+### <a id="flashlight-flashlight-flashlight"></a>[Flashlight](https://github.com/flashlight/flashlight)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, fffaraz/awesome-cpp
+
+**Summary:** A fast, flexible machine learning library written entirely in C++ from the Facebook AI Research and the creators of Torch, TensorFlow, Eigen and Deep Speech.
+
+**Why it is here:** Performance nativa C++, sin overhead Python
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
 
 ---
 
@@ -280,8 +612,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
@@ -297,42 +629,59 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
-### <a id="gorse-zhenghaoz-gorse"></a>[gorse](https://github.com/gorse-io/gorse)
+### <a id="gymnasium-farama-foundation-gymnasium"></a>[Gymnasium](https://github.com/farama-foundation/gymnasium)
 
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: avelino/awesome-go, josephmisiti/awesome-machine-learning
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
 
-**Summary:** An offline recommender system backend based on collaborative filtering written in Go.
+**Summary:** Gymnasium is an open source Python library for developing and comparing reinforcement learning algorithms by providing a standard API to communicate between learning algorithms and environments, as well as a standard...
 
-**Why it is here:** Pure Go, sin Python overhead
+**Why it is here:** API estable y bien documentada, compatibilidad con 1000+ ambientes
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
-### <a id="h2o-3-h2oai-h2o-3"></a>[H2O-3](https://github.com/h2oai/h2o-3)
+### <a id="haystack-deepset-ai-haystack"></a>[Haystack](https://github.com/deepset-ai/haystack)
 
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
 
-**Summary:** Fast scalable Machine Learning platform for smarter applications: Deep Learning, Gradient Boosting & XGBoost, Random Forest, Generalized Linear Modeling (Logistic Regression, Elastic Net), K-Means, PCA, Stacked...
+**Summary:** Haystack is an open source NLP framework to interact with your data using Transformer models and LLMs (GPT-3 and alike). Haystack offers production-ready tools to quickly build ChatGPT-like question answering,...
 
-**Why it is here:** AutoML robusto que compite con modelos manuales
+**Why it is here:** Abstracciones maduras para RAG (retriever-reader)
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="hopsworks-logicalclocks-hopsworks"></a>[Hopsworks](https://github.com/logicalclocks/hopsworks)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** A data-intensive platform for AI with the industry's first open-source feature store. The Hopsworks Feature Store provides both a feature warehouse for training and batch based on Apache Hive and a feature serving...
+
+**Why it is here:** Feature store dual (batch + online) en un solo producto
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -348,8 +697,42 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="interpretml-interpretml-interpret"></a>[InterpretML](https://github.com/interpretml/interpret)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** InterpretML implements the Explainable Boosting Machine (EBM), a modern, fully interpretable machine learning model based on Generalized Additive Models (GAMs). This open-source package also provides visualization...
+
+**Why it is here:** Modelos interpretables por defecto, no post-hoc
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="jax-jax-ml-jax"></a>[Jax](https://github.com/jax-ml/jax)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more.
+
+**Why it is here:** Transformaciones composables superiores a PyTorch
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -365,8 +748,59 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-14
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · ROSTER · quality 97 · observed 2026-12-14
+- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-21
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · BENCH · quality 93 · observed 2026-12-21
+
+---
+
+### <a id="keras-tuner-keras-team-keras-tuner"></a>[keras-tuner](https://github.com/keras-team/keras-tuner)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Keras Tuner is an easy-to-use, distributable hyperparameter optimisation framework that solves the pain points of performing a hyperparameter search. Keras Tuner makes it easy to define a search space and leverage...
+
+**Why it is here:** API minimalista, aprende en 10 minutos
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="langchain-langchain-ai-langchain"></a>[LangChain](https://github.com/langchain-ai/langchain)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** LangChain assists in building applications with LLMs through composability.
+
+**Why it is here:** Ecosistema gigante de integraciones (OpenAI, Anthropic, Hugging Face)
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="lightlytrain-lightly-ai-lightly-train"></a>[LightlyTrain](https://github.com/lightly-ai/lightly-train)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Pretrain computer vision models on unlabeled data for industrial applications.
+
+**Why it is here:** Pretrain computer vision models on unlabeled data for industrial applications.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -382,8 +816,25 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="localai-mudler-localai"></a>[LocalAI](https://github.com/mudler/localai)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, avelino/awesome-go
+
+**Summary:** LocalAI is a drop-in replacement REST API that's compatible with OpenAI API specifications for local inferencing.
+
+**Why it is here:** Support GPU y CPU, bajo overhead
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
@@ -399,8 +850,42 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · ROSTER · quality 97 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · BENCH · quality 93 · observed 2026-12-21
+
+---
+
+### <a id="milvus-milvus-io-milvus"></a>[Milvus](https://github.com/milvus-io/milvus)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, avelino/awesome-go
+
+**Summary:** Milvus is a cloud-native, open-source vector database built to manage embedding vectors generated by machine learning models and neural networks.
+
+**Why it is here:** Self-hosted option viable vs Pinecone SaaS
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
+
+---
+
+### <a id="mljar-supervised-mljar-mljar-supervised"></a>[mljar-supervised](https://github.com/mljar/mljar-supervised)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** A Python package for AutoML on tabular data with feature engineering, hyper-parameters tuning, explanations and automatic documentation.
+
+**Why it is here:** Automatiza feature engineering ahorrando semanas
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -416,8 +901,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -433,8 +918,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-14
-- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-14
+- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-21
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
@@ -450,8 +935,42 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="opik-comet-ml-opik"></a>[Opik](https://github.com/comet-ml/opik)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Opik is an open-source platform for evaluating, testing and monitoring LLM applications.
+
+**Why it is here:** Opik is an open-source platform for evaluating, testing and monitoring LLM applications.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="optuna-optuna-optuna"></a>[Optuna](https://github.com/optuna/optuna)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Optuna is an automatic hyperparameter optimisation software framework, particularly designed for machine learning.
+
+**Why it is here:** Algoritmos avanzados incorporados (TPE, CMA-ES), better than grid search
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -467,8 +986,76 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="pyod-yzhao062-pyod"></a>[PyOD](https://github.com/yzhao062/pyod)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Python Outlier Detection, comprehensive and scalable Python toolkit for detecting outlying objects in multivariate data. Featured for Advanced models, including Neural Networks/Deep Learning and Outlier Ensembles.
+
+**Why it is here:** 50+ algoritmos, desde Isolation Forest a autoencoders
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="pysyft-openmined-pysyft"></a>[PySyft](https://github.com/openmined/pysyft)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** A Python library for secure, private Deep Learning. PySyft decouples private data from model training, using Multi-Party (MPC) within PyTorch.
+
+**Why it is here:** A Python library for secure, private Deep Learning. PySyft decouples private data from model training, using Multi-Party (MPC) within PyTorch.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="pytorch-lightning-lightning-ai-pytorch-lightning"></a>[PyTorch Lightning](https://github.com/lightning-ai/pytorch-lightning)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** PyTorch Lightning pretrains, finetunes and deploys AI models on multiple GPUs, TPUs with zero code changes.
+
+**Why it is here:** PyTorch Lightning pretrains, finetunes and deploys AI models on multiple GPUs, TPUs with zero code changes.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="qdrant-qdrant-qdrant"></a>[Qdrant](https://github.com/qdrant/qdrant)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, rust-unofficial/awesome-rust
+
+**Summary:** An open source vector similarity search engine with extended filtering support
+
+**Why it is here:** Filtering avanzado (mejor que Pinecone v1)
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
 
 ---
 
@@ -484,8 +1071,25 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="sacred-idsia-sacred"></a>[Sacred](https://github.com/idsia/sacred)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Python tool to help you configure, organize, log and reproduce experiments. Like a notebook lab in the context of Chemistry/Biology. The community has built multiple add-ons leveraging the proposed standard.
+
+**Why it is here:** Ecosystem de add-ons maduro
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -501,8 +1105,42 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="sglang-sgl-project-sglang"></a>[SGLang](https://github.com/sgl-project/sglang)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** SGLang is a fast serving framework for large language models and vision language models.
+
+**Why it is here:** Throughput 3-10x mejor que vLLM en casos multi-GPU
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="shapash-maif-shapash"></a>[SHAPash](https://github.com/maif/shapash)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Shapash is a Python library that provides several types of visualization that display explicit labels that everyone can understand.
+
+**Why it is here:** Visualizaciones muy legibles para ejecutivos y reguladores
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -518,25 +1156,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-
----
-
-### <a id="spacy-explosion-spacy"></a>[SpaCy](https://github.com/explosion/spacy)
-
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
-
-**Summary:** spaCy is a library for advanced Natural Language Processing in Python and Cython.
-
-**Why it is here:** Modelos pre-entrenados optimizados y muy documentados
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -552,25 +1173,25 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
-### <a id="stable-baselines-dlr-rm-stable-baselines3"></a>[Stable Baselines](https://github.com/dlr-rm/stable-baselines3)
+### <a id="tabgan-diyago-tabular-data-generation"></a>[TabGAN](https://github.com/diyago/tabular-data-generation)
 
-**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
 
-**Summary:** A fork of OpenAI Baselines, implementations of reinforcement learning algorithms.
+**Summary:** Synthetic tabular data generation using GANs (CTGAN), Diffusion Models, and LLMs with adversarial filtering, privacy metrics, and sklearn integration.
 
-**Why it is here:** APIs consistentes y bien testeadas
+**Why it is here:** Synthetic tabular data generation using GANs (CTGAN), Diffusion Models, and LLMs with adversarial filtering, privacy metrics, and sklearn integration.
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -586,8 +1207,59 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="tf-agents-tensorflow-agents"></a>[TF-Agents](https://github.com/tensorflow/agents)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience
+
+**Summary:** A reliable, scalable and easy to use TensorFlow library for contextual bandits and reinforcement learning.
+
+**Why it is here:** Algoritmos RL comprobados (DQN, PPO, DDPG)
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="tpot-epistasislab-tpot"></a>[TPOT](https://github.com/epistasislab/tpot)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Tool that automatically creates and optimizes machine learning pipelines using genetic programming. Consider it your personal data science assistant, automating a tedious part of machine learning.
+
+**Why it is here:** Tool that automatically creates and optimizes machine learning pipelines using genetic programming. Consider it your personal data science...
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="unsloth-unslothai-unsloth"></a>[unsloth](https://github.com/unslothai/unsloth)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Fine-tuning & Reinforcement Learning for LLMs. Train OpenAI gpt-oss, DeepSeek-R1, Qwen3, Gemma 3, TTS 2x faster with 70% less VRAM.
+
+**Why it is here:** Activamente mantenido, comunidad creciente en Hugging Face
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -603,8 +1275,42 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+
+---
+
+### <a id="vllm-vllm-project-vllm"></a>[vLLM](https://github.com/vllm-project/vllm)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** vLLM is a high-throughput and memory-efficient inference and serving engine for LLMs.
+
+**Why it is here:** vLLM is a high-throughput and memory-efficient inference and serving engine for LLMs.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="vowpal-wabbit-vowpalwabbit-vowpal-wabbit"></a>[Vowpal Wabbit](https://github.com/vowpalwabbit/vowpal_wabbit)
+
+**Label:** AI Candidate · **Domain:** AI & ML · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Vowpal Wabbit is a machine learning system which pushes the frontier of machine learning with techniques such as online, hashing, allreduce, reductions, learning2search, active, and interactive learning.
+
+**Why it is here:** Performance extremo en datasets masivos y streaming
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -620,8 +1326,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-14
-- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-14
+- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-21
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
@@ -637,8 +1343,8 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -654,7 +1360,7 @@ Generated: 2026-12-20 · Tool entries: 38
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---

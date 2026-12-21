@@ -2,7 +2,43 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-20 · Tool entries: 21
+Generated: 2026-12-21 · Tool entries: 32
+
+### <a id="gradio-gradio-app-gradio"></a>[gradio](https://github.com/gradio-app/gradio)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Summary:** Quickly create and share demos of models by only writing Python. Debug models interactively in your browser, get feedback from collaborators, and generate public links without deploying anything.
+
+**Why it is here:** Simplicidad extrema para demos (write-once approach)
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="streamlit-streamlit-streamlit"></a>[Streamlit](https://github.com/streamlit/streamlit)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python
+
+**Summary:** Streamlit lets you create apps for your machine learning projects with deceptively simple Python scripts. It supports hot-reloading, so your app updates live as you edit and save your file.
+
+**Why it is here:** Deployable en minutos, zero JavaScript requerido
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
 
 ### <a id="ajitpratap0-gosqlx-ajitpratap0-gosqlx"></a>[ajitpratap0/GoSQLX](https://github.com/ajitpratap0/gosqlx)
 
@@ -16,8 +52,59 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · ROSTER · quality 97 · observed 2026-12-14
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · BENCH · quality 93 · observed 2026-12-21
+
+---
+
+### <a id="apache-airflow-apache-airflow"></a>[Apache Airflow](https://github.com/apache/airflow)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Data Pipeline framework built in Python, including scheduler, DAG definition and a UI for visualisation.
+
+**Why it is here:** Data Pipeline framework built in Python, including scheduler, DAG definition and a UI for visualisation.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="apache-echarts-apache-echarts"></a>[Apache ECharts](https://github.com/apache/echarts)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, sorrycc/awesome-javascript
+
+**Summary:** Apache ECharts is a powerful, interactive charting and data visualization library for browser.
+
+**Why it is here:** Rendering performante incluso con datasets grandes
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 92 · observed 2026-12-21
+
+---
+
+### <a id="bread-dataset-viewer-bread-technologies-mle-vscode-extension"></a>[Bread Dataset Viewer](https://github.com/bread-technologies/mle_vscode_extension)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** A VS Code extension for viewing and exploring large machine learning datasets (CSV, JSON, Parquet, etc.) directly within the editor without VS Code crashing in a clean UI.
+
+**Why it is here:** A VS Code extension for viewing and exploring large machine learning datasets (CSV, JSON, Parquet, etc.) directly within the editor without VS...
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -33,8 +120,25 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="cleanlab-cleanlab-cleanlab"></a>[cleanlab](https://github.com/cleanlab/cleanlab)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
+
+**Summary:** Python library for data-centric AI. Can automatically: find mislabeled data, detect outliers, estimate consensus + annotator-quality for multi-annotator datasets, suggest which data is best to (re)label next.
+
+**Why it is here:** Python library for data-centric AI. Can automatically: find mislabeled data, detect outliers, estimate consensus + annotator-quality for...
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -50,8 +154,59 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="cuml-rapidsai-cuml"></a>[CuML](https://github.com/rapidsai/cuml)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience
+
+**Summary:** cuML is a suite of libraries that implement machine learning algorithms and mathematical primitives functions that share compatible APIs with other RAPIDS projects.
+
+**Why it is here:** APIs familiares tipo scikit-learn
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="dagster-dagster-io-dagster"></a>[Dagster](https://github.com/dagster-io/dagster)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** A data orchestrator for machine learning, analytics, and ETL.
+
+**Why it is here:** Dagit UI moderna y debugging con linaje claro
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="dask-dask-dask"></a>[Dask](https://github.com/dask/dask)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Distributed parallel processing framework for Pandas and NumPy computations.
+
+**Why it is here:** Distributed parallel processing framework for Pandas and NumPy computations.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -67,42 +222,42 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
-### <a id="dataframes-juliadata-dataframes-jl"></a>[DataFrames](https://github.com/juliadata/dataframes.jl)
+### <a id="deepnote-deepnote-deepnote"></a>[Deepnote](https://github.com/deepnote/deepnote)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
 
-**Summary:** library for working with tabular data in Julia.
+**Summary:** Deepnote is a drop-in replacement for Jupyter with an AI-first design, sleek UI, new blocks, and native data integrations. Use Python, R, and SQL locally in your favorite IDE, then scale to Deepnote cloud for...
 
-**Why it is here:** Performance cercana a C para operaciones matriciales
+**Why it is here:** Deepnote is a drop-in replacement for Jupyter with an AI-first design, sleek UI, new blocks, and native data integrations. Use Python, R, and SQL...
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
-### <a id="edgartools-dgunning-edgartools"></a>[edgartools](https://github.com/dgunning/edgartools)
+### <a id="dolt-dolthub-dolt"></a>[Dolt](https://github.com/dolthub/dolt)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, vinta/awesome-python
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, avelino/awesome-go
 
-**Summary:** Python AI-native SEC EDGAR library with XBRL financials, clean text extraction, 17+ typed forms, and pandas DataFrames.
+**Summary:** Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository.
 
-**Why it is here:** Python AI-native SEC EDGAR library with XBRL financials, clean text extraction, 17+ typed forms, and pandas DataFrames.
+**Why it is here:** Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository.
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
@@ -118,8 +273,8 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-12-14
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
+- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-12-21
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -135,59 +290,42 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
-### <a id="gradio-gradio-app-gradio"></a>[gradio](https://github.com/gradio-app/gradio)
+### <a id="hamilton-dagworks-inc-hamilton"></a>[Hamilton](https://github.com/dagworks-inc/hamilton)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
 
-**Summary:** Quickly create and share demos of models by only writing Python. Debug models interactively in your browser, get feedback from collaborators, and generate public links without deploying anything.
+**Summary:** Hamilton is a micro-orchestration framework for defining dataflows. Runs anywhere python runs (e.g. jupyter, fastAPI, spark, ray, dask). Brings software engineering best practices without you knowing it. Use it to...
 
-**Why it is here:** Simplicidad extrema para demos (write-once approach)
+**Why it is here:** Micro-orquestador para dataflows (feature eng, pipelines, LLM workflows). Python-first, corre en Jupyter/FastAPI/Spark/Ray. Resuelve problema:...
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
-### <a id="numpy-numpy"></a>[numpy](https://numpy.org)
+### <a id="matplotlib-matplotlib-matplotlib"></a>[matplotlib](https://github.com/matplotlib/matplotlib)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
 
-**Summary:** Python NumPy is the fundamental package for scientific computing with Python. GitHub
+**Summary:** A Python 2D plotting library which produces publication-quality figures in a variety of hardcopy formats and interactive environments across platforms.
 
-**Why it is here:** Python NumPy is the fundamental package for scientific computing with Python. GitHub
+**Why it is here:** APIs consistentes, composable transformers
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-
----
-
-### <a id="pandas-pandas"></a>[pandas](https://pandas.pydata.org)
-
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
-
-**Summary:** Python pandas is an open source, BSD-licensed library providing high-performance, easy-to-use data structures and data analysis tools for the Python programming language. GitHub
-
-**Why it is here:** API intuitiva, comunidad gigante
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -203,8 +341,42 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="perspective-finos-perspective"></a>[Perspective](https://github.com/finos/perspective)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, jivoi/awesome-osint
+
+**Summary:** Streaming pivot visualization via WebAssembly.
+
+**Why it is here:** Performance WebAssembly para datasets masivos
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="plotly-plotly-plotly-py"></a>[Plotly](https://github.com/plotly/plotly.py)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** An interactive, open source, and browser-based graphing library for Python.
+
+**Why it is here:** An interactive, open source, and browser-based graphing library for Python.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -220,25 +392,8 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
-
----
-
-### <a id="pybroker-edtechre-pybroker"></a>[PyBroker](https://github.com/edtechre/pybroker)
-
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
-
-**Summary:** Python Algorithmic Trading with Machine Learning.
-
-**Why it is here:** ML pipeline integrado para features
-
-**Caveat:** Candidate still needs human review before endorsement.
-
-**Source traces:**
-
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -254,42 +409,59 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
-### <a id="scipy-scipy"></a>[scipy](https://scipy.org)
+### <a id="rerun-rerun-io-rerun"></a>[Rerun](https://github.com/rerun-io/rerun)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, josephmisiti/awesome-machine-learning
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, rust-unofficial/awesome-rust
 
-**Summary:** Python SciPy (pronounced “Sigh Pie”) is a Python-based ecosystem of for mathematics, science, and engineering. GitHub
+**Summary:** Rerun is an open-source SDK for logging, storing, querying, and visualizing multimodal data, designed for robotics, computer vision, and spatial AI.
 
-**Why it is here:** API estable, documentation exhaustiva, comunidad gigante
+**Why it is here:** Rerun is an open-source SDK for logging, storing, querying, and visualizing multimodal data, designed for robotics, computer vision, and spatial AI.
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
 
 ---
 
-### <a id="seaborn-seaborn"></a>[Seaborn](https://seaborn.pydata.org)
+### <a id="risingwave-risingwavelabs-risingwave"></a>[RisingWave](https://github.com/risingwavelabs/risingwave)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: academic/awesome-datascience, josephmisiti/awesome-machine-learning
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, rust-unofficial/awesome-rust
 
-**Summary:** A python visualization library based on matplotlib.
+**Summary:** A distributed SQL streaming database that unifies stream processing and low-latency serving, ideal for building and serving features for online machine learning.
 
-**Why it is here:** A python visualization library based on matplotlib.
+**Why it is here:** PostgreSQL wire protocol, tooling existing
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust) · ROSTER · quality 99 · observed 2026-12-21
+
+---
+
+### <a id="seaborn-mwaskom-seaborn"></a>[seaborn](https://github.com/mwaskom/seaborn)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Seaborn is a Python visualization library based on matplotlib. It provides a high-level interface for drawing attractive statistical graphics.
+
+**Why it is here:** API declarativa + matplotlib power debajo
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -305,25 +477,42 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
-### <a id="streamlit-streamlit-streamlit"></a>[Streamlit](https://github.com/streamlit/streamlit)
+### <a id="vaex-vaexio-vaex"></a>[Vaex](https://github.com/vaexio/vaex)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: josephmisiti/awesome-machine-learning, vinta/awesome-python
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning
 
-**Summary:** Streamlit lets you create apps for your machine learning projects with deceptively simple Python scripts. It supports hot-reloading, so your app updates live as you edit and save your file.
+**Summary:** Vaex is a high performance Python library for lazy Out-of-Core DataFrames (similar to Pandas), to visualize and explore big tabular datasets. Vaex uses memory mapping, zero memory copy policy and lazy computations...
 
-**Why it is here:** Deployable en minutos, zero JavaScript requerido
+**Why it is here:** API similar a Pandas, curva de aprendizaje chica
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+
+---
+
+### <a id="vega-altair-vega-altair"></a>[Vega-Altair](https://github.com/vega/altair)
+
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** Vega-Altair is a declarative statistical visualization library for Python.
+
+**Why it is here:** Sintaxis limpia y composable
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
@@ -339,24 +528,24 @@ Generated: 2026-12-20 · Tool entries: 21
 
 **Source traces:**
 
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---
 
-### <a id="yfinance-ranaroussi-yfinance"></a>[yfinance](https://github.com/ranaroussi/yfinance)
+### <a id="vizzu-vizzuhq-vizzu-lib"></a>[vizzu](https://github.com/vizzuhq/vizzu-lib)
 
-**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: wilsonfreitas/awesome-quant, vinta/awesome-python
+**Label:** AI Candidate · **Domain:** Data & Databases · **Signal:** Found in 2 active sources: academic/awesome-datascience, sorrycc/awesome-javascript
 
-**Summary:** Python Yahoo! Finance market data downloader (+faster Pandas Datareader).
+**Summary:** Library for animated data visualizations and data stories.
 
-**Why it is here:** Sintaxis simple, comunidad grande
+**Why it is here:** API pensada para narrativa (data stories)
 
 **Caveat:** Candidate still needs human review before endorsement.
 
 **Source traces:**
 
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · ROSTER · quality 100 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [academic/awesome-datascience](https://github.com/academic/awesome-datascience) · ROSTER · quality 97 · observed 2026-12-21
+- [sorrycc/awesome-javascript](https://github.com/sorrycc/awesome-javascript) · BENCH · quality 92 · observed 2026-12-21
 
 ---

@@ -2,18 +2,18 @@
 
 ## Latest Sync
 
-- Date: 2026-12-20
-- Previous public commit: bdbdbb5ce11f
+- Date: 2026-12-21
+- Previous public commit: 8488e389b5f8
 - Evidence: [data/latest.json](data/latest.json)
 
 ## Current Snapshot
 
 - Human Picks: 5
-- AI Candidates: 110
+- AI Candidates: 168
 - Popular Standards: 1
 - Needs Review: 0
 - Active Sources: 20
-- Public Recommendations: 126
+- Public Recommendations: 189
 - Graveyard tools: 4
 - Open issues: 4
 
@@ -21,34 +21,31 @@
 
 ### Newly Reviewed
 
-- [intelli-shell](https://github.com/lasantosr/intelli-shell) (Worth Trying) — Worth trying: focused command bookmark/search workflow for terminal-heavy developers; useful without pretending to be a broad platform. (2026-12-14)
-- [CodeFlash.AI](https://codeflash.ai) (AI Candidate) — CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time. (2026-12-14)
-- [Cursor](https://cursor.com) (AI Candidate) — An IDE with chat, edit, generate and debug features. Forked from VSCodium, so the interface is similar to VS Code. Uses OpenAI. (2026-12-14)
-- [GitButler](https://gitbutler.com) (AI Candidate) — Agent integrations reducen manual rebasing (2026-12-14)
-- [kagan-sh/kagan](https://github.com/kagan-sh/kagan) (AI Candidate) — 🐍 🏠 🍎 🪟 🐧 AI-powered Kanban TUI and MCP server for autonomous development workflows. Orchestrates 14 coding agents across task tracking,... (2026-12-14)
-- [Nimbalyst](https://nimbalyst.com) (AI Candidate) — Sesiones paralelas para multi-agent workflows (2026-12-14)
-- [Seaborn](https://seaborn.pydata.org) (AI Candidate) — A python visualization library based on matplotlib. (2026-12-14)
-- [Warp](https://warp.dev) (AI Candidate) — UX pensada como app moderna, no como emulador retro (2026-12-14)
-- [Windsurf](https://windsurf.com) (AI Candidate) — AI chat decente para sugerencias inline (2026-12-14)
-- [Zed](https://zed.dev) (AI Candidate) — Performance genuinamente superior a VS Code en archivos enormes (2026-12-14)
-- [scikit-learn](https://scikit-learn.org) (Context Resource) — A Python module for machine learning built on top of SciPy. (2026-12-14)
-
-### Removed
-
-- Aim (Worth Trying) — No longer present in the current public recommendation set. (2026-12-14)
-- Chroma (Worth Trying) — No longer present in the current public recommendation set. (2026-12-14)
-- Mem0 (Worth Trying) — No longer present in the current public recommendation set. (2026-12-14)
-- Apache Airflow (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- Apache ECharts (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- Apache Spark (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- Bread Dataset Viewer (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- Bread WandB Viewer (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- cleanlab (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- ClearML (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- CML (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- Colossal-AI (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- CuML (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
-- Dagster (AI Candidate) — No longer present in the current public recommendation set. (2026-12-14)
+- [Aim](https://github.com/aimhubio/aim) (Worth Trying) — Worth trying: open-source experiment tracking for AI work, especially if a team wants a lighter alternative to hosted-first tools. (2026-12-21)
+- [Chroma](https://github.com/chroma-core/chroma) (Worth Trying) — Worth trying: approachable open-source embedding database for prototyping retrieval and agent memory workflows. (2026-12-21)
+- [Mem0](https://github.com/mem0ai/mem0) (Worth Trying) — Worth trying: practical memory layer for AI assistants and agents, with enough cross-source signal to review beyond hype. (2026-12-21)
+- [Apache Airflow](https://github.com/apache/airflow) (AI Candidate) — Data Pipeline framework built in Python, including scheduler, DAG definition and a UI for visualisation. (2026-12-21)
+- [Apache ECharts](https://github.com/apache/echarts) (AI Candidate) — Rendering performante incluso con datasets grandes (2026-12-21)
+- [Apache Spark](https://github.com/apache/spark) (AI Candidate) — Micro-batch processing for streams using the apache spark framework as a backend supporting stateful exactly-once semantics. (2026-12-21)
+- [Bread Dataset Viewer](https://github.com/bread-technologies/mle_vscode_extension) (AI Candidate) — A VS Code extension for viewing and exploring large machine learning datasets (CSV, JSON, Parquet, etc.) directly within the editor without VS... (2026-12-21)
+- [Bread WandB Viewer](https://github.com/bread-technologies/bread_wandb_viewer_extension) (AI Candidate) — A VS Code extension to view Weights & Biases experiments, logs, and artifacts within the IDE, eliminating the need to switch to the web UI &... (2026-12-21)
+- [cleanlab](https://github.com/cleanlab/cleanlab) (AI Candidate) — Python library for data-centric AI. Can automatically: find mislabeled data, detect outliers, estimate consensus + annotator-quality for... (2026-12-21)
+- [ClearML](https://github.com/clearml/clearml) (AI Candidate) — Cobertura end-to-end impresionante (raro en una tool) (2026-12-21)
+- [CML](https://github.com/iterative/cml) (AI Candidate) — A library for doing continuous integration with ML projects. Use GitHub Actions & GitLab CI to train and evaluate models in production like... (2026-12-21)
+- [Colossal-AI](https://github.com/hpcaitech/colossalai) (AI Candidate) — Optimizaciones specific para big models (tensor/pipeline parallelism) (2026-12-21)
+- [CuML](https://github.com/rapidsai/cuml) (AI Candidate) — APIs familiares tipo scikit-learn (2026-12-21)
+- [Dagster](https://github.com/dagster-io/dagster) (AI Candidate) — Dagit UI moderna y debugging con linaje claro (2026-12-21)
+- [Dask](https://github.com/dask/dask) (AI Candidate) — Distributed parallel processing framework for Pandas and NumPy computations. (2026-12-21)
+- [DEAP](https://github.com/deap/deap) (AI Candidate) — A novel evolutionary computation framework for rapid prototyping and testing of ideas. It seeks to make algorithms explicit and data structures... (2026-12-21)
+- [DeepDetect](https://github.com/jolibrain/deepdetect) (AI Candidate) — Multi-framework support (TF, XGBoost, Caffe) (2026-12-21)
+- [Deepnote](https://github.com/deepnote/deepnote) (AI Candidate) — Deepnote is a drop-in replacement for Jupyter with an AI-first design, sleek UI, new blocks, and native data integrations. Use Python, R, and SQL... (2026-12-21)
+- [Detectron2](https://github.com/facebookresearch/detectron2) (AI Candidate) — SOTA accuracy en coco/benchmarks (2026-12-21)
+- [Determined](https://github.com/determined-ai/determined) (AI Candidate) — Model registry y experiment tracking built-in (2026-12-21)
+- [Dolt](https://github.com/dolthub/dolt) (AI Candidate) — Dolt is a SQL database that you can fork, clone, branch, merge, push and pull just like a git repository. (2026-12-21)
+- [dspy](https://github.com/stanfordnlp/dspy) (AI Candidate) — A framework for programming with foundation models. (2026-12-21)
+- [DVC](https://github.com/iterative/dvc) (AI Candidate) — Pipelines reproducibles con dag tracking (2026-12-21)
+- [einops](https://github.com/arogozhnikov/einops) (AI Candidate) — Public recommendation metadata changed in the latest generated snapshot. (2026-12-21)
+- [Evidently](https://github.com/evidentlyai/evidently) (AI Candidate) — Reportes interactivos muy claros sobre data drift (2026-12-21)
 
 ## Guides and examples
 

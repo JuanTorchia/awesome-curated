@@ -2,7 +2,7 @@
 
 <p><sub>← [メインに戻る](../README.ja.md)</sub></p>
 
-**0 人間レビュー済み · 0 広く使われる標準ツール · 4 AI 候補 · 0 Needs Review 状態**
+**0 人間レビュー済み · 0 広く使われる標準ツール · 3 AI 候補 · 0 Needs Review 状態**
 
 確認できるカタログ: [TOOLS.md](../TOOLS.md) · 根拠のスナップショット: [data/latest.json](../data/latest.json)
 
@@ -15,31 +15,17 @@
 
 複数ソースの条件を満たす自動候補です。人間による推薦ではありません。
 
-### [nautilustrader](https://github.com/nautechsystems/nautilus_trader)
+### [OpenLayers3](https://openlayers.org)
 
-![](https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust
-
-**レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
-
-Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**掲載理由:** Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**根拠の記録:** [根拠の詳細](../catalog/other.md#nautilustrader-nautechsystems-nautilus-trader) · [data/latest.json](../data/latest.json)
-
----
-
-### [QuantLib](https://github.com/lballabio/quantlib)
-
-![](https://img.shields.io/github/stars/lballabio/quantlib?style=flat-square&label=⭐) · 掲載元 2 件のアクティブなソース: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp
+掲載元 2 件のアクティブなソース: jivoi/awesome-osint, sorrycc/awesome-javascript
 
 **レビュー:** AI Candidate · **注記 / レビュー:** 推薦には、候補に対する人間のレビューが必要です。
 
-The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance.
+A high-performance, feature-packed library for all your mapping needs.
 
-**掲載理由:** Comunidad activa en finanzas cuantitativa
+**掲載理由:** Performance en datasets geoespaciales grandes
 
-**根拠の記録:** [根拠の詳細](../catalog/other.md#quantlib-lballabio-quantlib) · [data/latest.json](../data/latest.json)
+**根拠の記録:** [根拠の詳細](../catalog/other.md#openlayers3-openlayers) · [data/latest.json](../data/latest.json)
 
 ---
 

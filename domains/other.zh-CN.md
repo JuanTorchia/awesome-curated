@@ -2,7 +2,7 @@
 
 <p><sub>← [返回主页](../README.zh-CN.md)</sub></p>
 
-**0 人工审核 · 0 常用标准工具 · 4 AI 候选工具 · 0 Needs Review 状态**
+**0 人工审核 · 0 常用标准工具 · 3 AI 候选工具 · 0 Needs Review 状态**
 
 可查阅目录: [TOOLS.md](../TOOLS.md) · 证据快照: [data/latest.json](../data/latest.json)
 
@@ -15,31 +15,17 @@
 
 来源覆盖足够的自动候选工具，尚未获得人工认可。
 
-### [nautilustrader](https://github.com/nautechsystems/nautilus_trader)
+### [OpenLayers3](https://openlayers.org)
 
-![](https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=⭐) · 收录于 2 个活跃来源: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust
-
-**审核:** AI Candidate · **说明 / 审核:** 候选工具仍需人工审核后才能获得认可。
-
-Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**收录原因:** Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**证据记录:** [完整证据](../catalog/other.md#nautilustrader-nautechsystems-nautilus-trader) · [data/latest.json](../data/latest.json)
-
----
-
-### [QuantLib](https://github.com/lballabio/quantlib)
-
-![](https://img.shields.io/github/stars/lballabio/quantlib?style=flat-square&label=⭐) · 收录于 2 个活跃来源: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp
+收录于 2 个活跃来源: jivoi/awesome-osint, sorrycc/awesome-javascript
 
 **审核:** AI Candidate · **说明 / 审核:** 候选工具仍需人工审核后才能获得认可。
 
-The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance.
+A high-performance, feature-packed library for all your mapping needs.
 
-**收录原因:** Comunidad activa en finanzas cuantitativa
+**收录原因:** Performance en datasets geoespaciales grandes
 
-**证据记录:** [完整证据](../catalog/other.md#quantlib-lballabio-quantlib) · [data/latest.json](../data/latest.json)
+**证据记录:** [完整证据](../catalog/other.md#openlayers3-openlayers) · [data/latest.json](../data/latest.json)
 
 ---
 

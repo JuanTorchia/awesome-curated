@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-20 · Tool entries: 3
+Generated: 2026-12-21 · Tool entries: 4
 
 ### <a id="bencher-bencher"></a>[Bencher](https://bencher.dev)
 
@@ -16,8 +16,8 @@ Generated: 2026-12-20 · Tool entries: 3
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-14
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) · ROSTER · quality 100 · observed 2026-12-21
 
 ---
 
@@ -33,8 +33,8 @@ Generated: 2026-12-20 · Tool entries: 3
 
 **Source traces:**
 
-- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-14
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-14
+- [jamesmurdza/awesome-ai-devtools](https://github.com/jamesmurdza/awesome-ai-devtools) · ROSTER · quality 94 · observed 2026-12-21
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) · ROSTER · quality 97 · observed 2026-12-21
 
 ---
 
@@ -50,7 +50,24 @@ Generated: 2026-12-20 · Tool entries: 3
 
 **Source traces:**
 
-- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 100 · observed 2026-12-14
-- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 87 · observed 2026-12-14
+- [fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp) · ROSTER · quality 95 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
+
+---
+
+### <a id="numba-numba-numba"></a>[Numba](https://github.com/numba/numba)
+
+**Label:** AI Candidate · **Domain:** Performance · **Signal:** Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Summary:** A compiler for Python array and numerical functions.
+
+**Why it is here:** A compiler for Python array and numerical functions.
+
+**Caveat:** Candidate still needs human review before endorsement.
+
+**Source traces:**
+
+- [EthicalML/awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) · ROSTER · quality 99 · observed 2026-12-21
+- [vinta/awesome-python](https://github.com/vinta/awesome-python) · BENCH · quality 90 · observed 2026-12-21
 
 ---

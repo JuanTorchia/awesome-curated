@@ -2,7 +2,7 @@
 
 <p><sub>← [Volver al main](../README.es.md)</sub></p>
 
-**0 Revisado por humano · 0 Estándares populares · 4 Candidatos de IA · 0 Estado Needs Review**
+**0 Revisado por humano · 0 Estándares populares · 3 Candidatos de IA · 0 Estado Needs Review**
 
 Catálogo consultable: [TOOLS.md](../TOOLS.md) · Snapshot de evidencia: [data/latest.json](../data/latest.json)
 
@@ -15,31 +15,17 @@ Catálogo consultable: [TOOLS.md](../TOOLS.md) · Snapshot de evidencia: [data/l
 
 Candidatos automatizados con cobertura suficiente entre fuentes; todavía no tienen aval humano.
 
-### [nautilustrader](https://github.com/nautechsystems/nautilus_trader)
+### [OpenLayers3](https://openlayers.org)
 
-![](https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=⭐) · Encontrada en 2 fuentes activas: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust
-
-**Revisión:** AI Candidate · **Nota / revisión:** El candidato todavía necesita revisión humana antes de recibir aval.
-
-Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**Por qué está incluida:** Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**Registro de evidencia:** [Evidencia completa](../catalog/other.md#nautilustrader-nautechsystems-nautilus-trader) · [data/latest.json](../data/latest.json)
-
----
-
-### [QuantLib](https://github.com/lballabio/quantlib)
-
-![](https://img.shields.io/github/stars/lballabio/quantlib?style=flat-square&label=⭐) · Encontrada en 2 fuentes activas: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp
+Encontrada en 2 fuentes activas: jivoi/awesome-osint, sorrycc/awesome-javascript
 
 **Revisión:** AI Candidate · **Nota / revisión:** El candidato todavía necesita revisión humana antes de recibir aval.
 
-The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance.
+A high-performance, feature-packed library for all your mapping needs.
 
-**Por qué está incluida:** Comunidad activa en finanzas cuantitativa
+**Por qué está incluida:** Performance en datasets geoespaciales grandes
 
-**Registro de evidencia:** [Evidencia completa](../catalog/other.md#quantlib-lballabio-quantlib) · [data/latest.json](../data/latest.json)
+**Registro de evidencia:** [Evidencia completa](../catalog/other.md#openlayers3-openlayers) · [data/latest.json](../data/latest.json)
 
 ---
 

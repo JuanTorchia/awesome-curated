@@ -2,7 +2,7 @@
 
 <p><sub>← [Back to main](../README.md)</sub></p>
 
-**0 Human reviewed · 0 Popular standards · 4 AI candidates · 0 Needs Review**
+**0 Human reviewed · 0 Popular standards · 3 AI candidates · 0 Needs Review**
 
 Inspectable catalog: [TOOLS.md](../TOOLS.md) · Evidence snapshot: [data/latest.json](../data/latest.json)
 
@@ -15,31 +15,17 @@ Inspectable catalog: [TOOLS.md](../TOOLS.md) · Evidence snapshot: [data/latest.
 
 Automated candidates with enough source signal; these are not human endorsements yet.
 
-### [nautilustrader](https://github.com/nautechsystems/nautilus_trader)
+### [OpenLayers3](https://openlayers.org)
 
-![](https://img.shields.io/github/stars/nautechsystems/nautilus_trader?style=flat-square&label=⭐) · Found in 2 active sources: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust
-
-**Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
-
-Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**Why it is here:** Python Rust A high-performance algorithmic trading platform and event-driven backtester.
-
-**Evidence record:** [Full evidence](../catalog/other.md#nautilustrader-nautechsystems-nautilus-trader) · [data/latest.json](../data/latest.json)
-
----
-
-### [QuantLib](https://github.com/lballabio/quantlib)
-
-![](https://img.shields.io/github/stars/lballabio/quantlib?style=flat-square&label=⭐) · Found in 2 active sources: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp
+Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript
 
 **Review:** AI Candidate · **Caveat / review:** Candidate still needs human review before endorsement.
 
-The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance.
+A high-performance, feature-packed library for all your mapping needs.
 
-**Why it is here:** Comunidad activa en finanzas cuantitativa
+**Why it is here:** Performance en datasets geoespaciales grandes
 
-**Evidence record:** [Full evidence](../catalog/other.md#quantlib-lballabio-quantlib) · [data/latest.json](../data/latest.json)
+**Evidence record:** [Full evidence](../catalog/other.md#openlayers3-openlayers) · [data/latest.json](../data/latest.json)
 
 ---
 

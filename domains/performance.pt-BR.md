@@ -2,7 +2,7 @@
 
 <p><sub>← [Voltar ao main](../README.pt-BR.md)</sub></p>
 
-**1 Revisado por humano · 0 Padrões populares · 2 Candidatos de IA · 0 Estado Needs Review**
+**1 Revisado por humano · 0 Padrões populares · 3 Candidatos de IA · 0 Estado Needs Review**
 
 Catálogo consultável: [TOOLS.md](../TOOLS.md) · Snapshot de evidências: [data/latest.json](../data/latest.json)
 
@@ -58,6 +58,20 @@ Cython is an optimising static compiler for both the Python programming language
 **Por que foi incluída:** Cython is an optimising static compiler for both the Python programming language and the extended Cython programming language (based on Pyrex). It...
 
 **Registro de evidências:** [Evidência completa](../catalog/performance.md#cython-cython-cython) · [data/latest.json](../data/latest.json)
+
+---
+
+### [Numba](https://github.com/numba/numba)
+
+![](https://img.shields.io/github/stars/numba/numba?style=flat-square&label=⭐) · Encontrada em 2 fontes ativas: EthicalML/awesome-production-machine-learning, vinta/awesome-python
+
+**Revisão:** AI Candidate · **Nota / revisão:** O candidato ainda precisa de revisão humana antes de ser recomendado.
+
+A compiler for Python array and numerical functions.
+
+**Por que foi incluída:** A compiler for Python array and numerical functions.
+
+**Registro de evidências:** [Evidência completa](../catalog/performance.md#numba-numba-numba) · [data/latest.json](../data/latest.json)
 
 ---
 

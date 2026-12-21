@@ -8,7 +8,7 @@ Leer en otros idiomas: [🇬🇧 English](README.md) · **🇪🇸 Español** ·
 
 [![Human Picks](https://img.shields.io/badge/Human_Picks-5-gold?style=for-the-badge)](#human-reviewed-picks)
 [![Sources](https://img.shields.io/badge/Sources-20-purple?style=for-the-badge)](SOURCES.md)
-[![Updated](https://img.shields.io/badge/Updated-2026-12-20-green?style=for-the-badge)](UPDATE-SUMMARY.md)
+[![Updated](https://img.shields.io/badge/Updated-2026-12-21-green?style=for-the-badge)](UPDATE-SUMMARY.md)
 [![Evidence](https://img.shields.io/badge/Evidence-public_snapshot-blue?style=for-the-badge)](data/latest.json)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 
@@ -32,7 +32,7 @@ Leer en otros idiomas: [🇬🇧 English](README.md) · **🇪🇸 Español** ·
 
 ### Snapshot de confianza
 
-- **Última actualización generada**: 2026-12-20
+- **Última actualización generada**: 2026-12-21
 - **fuentes activas**: 20
 - **Human Picks**: 5
 - **Metodología**: [METHODOLOGY.md](METHODOLOGY.md)
@@ -42,14 +42,14 @@ Leer en otros idiomas: [🇬🇧 English](README.md) · **🇪🇸 Español** ·
 - **Catálogo consultable**: [TOOLS.md](TOOLS.md)
 - **Estándares populares**: 1
 - **Estado Needs Review (revisar trazas)**: 0
-- **AI Candidates pendientes de aval humano**: 110
+- **AI Candidates pendientes de aval humano**: 168
 - Los candidatos no tienen el aval de Juan. Consultá el catálogo y las páginas por dominio.
 
 ---
 
 ## 🗺️ Encontrá tu stack
 
-[🌐 **Web** · 7](domains/web.es.md) · [🤖 **IA y ML** · 38](domains/ai-ml.es.md) · [🛠️ **DevOps** · 1](domains/devops.es.md) · [💾 **Datos y Bases** · 21](domains/data.es.md) · [🔐 **Seguridad y Cripto** · 8](domains/security.es.md) · [⚡ **Performance** · 3](domains/performance.es.md) · [🧰 **Herramientas Dev** · 36](domains/tooling.es.md) · [🎨 **Otros** · 4](domains/other.es.md)
+[🌐 **Web** · 7](domains/web.es.md) · [🤖 **IA y ML** · 79](domains/ai-ml.es.md) · [🛠️ **DevOps** · 3](domains/devops.es.md) · [📱 **Mobile** · 1](domains/mobile.es.md) · [💾 **Datos y Bases** · 32](domains/data.es.md) · [🔐 **Seguridad y Cripto** · 9](domains/security.es.md) · [⚡ **Performance** · 4](domains/performance.es.md) · [🧰 **Herramientas Dev** · 41](domains/tooling.es.md) · [🎨 **Otros** · 3](domains/other.es.md)
 
 ---
 
@@ -68,7 +68,25 @@ Herramientas revisadas por humano y las tareas que ayudan a resolver.
 
 <!-- pick:evidence -->
 
-**Evidencia:** Encontrada en 4 fuentes activas: rust-unofficial/awesome-rust, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more · [trazas](data/latest.json)
+**Evidencia:** Encontrada en 5 fuentes activas: sorrycc/awesome-javascript, rust-unofficial/awesome-rust, fffaraz/awesome-cpp +2 more · [trazas](data/latest.json)
+
+<!-- pick:review -->
+
+**Revisión:** Human Pick
+
+<!-- pick:caveat -->
+
+**Nota / revisión:** Más adecuada para equipos con un flujo de ML o datos compatible.
+
+### 👤 [Netron](https://github.com/lutzroeder/netron)
+
+<!-- pick:rationale -->
+
+**Por qué importa:** Visualizador práctico de modelos ML con soporte amplio para formatos como ONNX, TensorFlow y PyTorch.
+
+<!-- pick:evidence -->
+
+**Evidencia:** Encontrada en 3 fuentes activas: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · [trazas](data/latest.json)
 
 <!-- pick:review -->
 
@@ -114,24 +132,6 @@ Herramientas revisadas por humano y las tareas que ayudan a resolver.
 
 **Nota / revisión:** La cobertura entre fuentes es limitada.
 
-### 👤 [Netron](https://github.com/lutzroeder/netron)
-
-<!-- pick:rationale -->
-
-**Por qué importa:** Visualizador práctico de modelos ML con soporte amplio para formatos como ONNX, TensorFlow y PyTorch.
-
-<!-- pick:evidence -->
-
-**Evidencia:** Encontrada en 2 fuentes activas: academic/awesome-datascience, josephmisiti/awesome-machine-learning · [trazas](data/latest.json)
-
-<!-- pick:review -->
-
-**Revisión:** Human Pick
-
-<!-- pick:caveat -->
-
-**Nota / revisión:** Más adecuada para equipos con un flujo de ML o datos compatible.
-
 ### 👤 [Sniffnet](https://github.com/gyulyvgc/sniffnet)
 
 <!-- pick:rationale -->
@@ -155,11 +155,11 @@ Herramientas revisadas por humano y las tareas que ayudan a resolver.
 
 ## Cambios del catálogo
 
-- [intelli-shell](https://github.com/lasantosr/intelli-shell) — newly reviewed · Worth Trying: Worth trying: focused command bookmark/search workflow for terminal-heavy developers; useful without pretending to be a broad platform.
-- [CodeFlash.AI](https://codeflash.ai) — newly reviewed · AI Candidate: CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time.
-- [Cursor](https://cursor.com) — newly reviewed · AI Candidate: An IDE with chat, edit, generate and debug features. Forked from VSCodium, so the interface is similar to VS Code. Uses OpenAI.
-- [GitButler](https://gitbutler.com) — newly reviewed · AI Candidate: Agent integrations reducen manual rebasing
-- [kagan-sh/kagan](https://github.com/kagan-sh/kagan) — newly reviewed · AI Candidate: 🐍 🏠 🍎 🪟 🐧 AI-powered Kanban TUI and MCP server for autonomous development workflows. Orchestrates 14 coding agents across task tracking,...
+- [Aim](https://github.com/aimhubio/aim) — newly reviewed · Worth Trying: Worth trying: open-source experiment tracking for AI work, especially if a team wants a lighter alternative to hosted-first tools.
+- [Chroma](https://github.com/chroma-core/chroma) — newly reviewed · Worth Trying: Worth trying: approachable open-source embedding database for prototyping retrieval and agent memory workflows.
+- [Mem0](https://github.com/mem0ai/mem0) — newly reviewed · Worth Trying: Worth trying: practical memory layer for AI assistants and agents, with enough cross-source signal to review beyond hype.
+- [Apache Airflow](https://github.com/apache/airflow) — newly reviewed · AI Candidate: Data Pipeline framework built in Python, including scheduler, DAG definition and a UI for visualisation.
+- [Apache ECharts](https://github.com/apache/echarts) — newly reviewed · AI Candidate: Rendering performante incluso con datasets grandes
 
 See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
@@ -181,29 +181,39 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 
 | Tool | Qué hace | Señal |
 |---|---|---|
-| 👤 [**BayesWitnesses/m2cgen**](https://github.com/bayeswitnesses/m2cgen) | A CLI tool to transpile trained classic machine learning models into a native Rust code with zero dependencies. | Found in 4 active sources: rust-unofficial/awesome-rust, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more · Human Pick |
-| 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 2 active sources: academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
-| 👤 [**candle**](https://github.com/huggingface/candle) | Candle is a minimalist ML framework for Rust with a focus on performance (including GPU support) and ease of use. | Found in 2 active sources: rust-unofficial/awesome-rust, josephmisiti/awesome-machine-learning · Worth Trying |
+| 👤 [**BayesWitnesses/m2cgen**](https://github.com/bayeswitnesses/m2cgen) | A CLI tool to transpile trained classic machine learning models into a native Rust code with zero dependencies. | Found in 5 active sources: sorrycc/awesome-javascript, rust-unofficial/awesome-rust, fffaraz/awesome-cpp +2 more · Human Pick |
+| 👤 [**Netron**](https://github.com/lutzroeder/netron) | Netron is a viewer for neural network, deep learning and machine learning models. | Found in 3 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, josephmisiti/awesome-machine-learning · Human Pick |
+| 👤 [**Aim**](https://github.com/aimhubio/aim) | A super-easy way to record, search and compare AI experiments. | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · Worth Trying |
 
-📖 35 más en la [página detallada →](domains/ai-ml.es.md)
+📖 76 más en la [página detallada →](domains/ai-ml.es.md)
 
 ### 🛠️ DevOps
 
 | Tool | Qué hace | Señal |
 |---|---|---|
+| [**Luigi**](https://github.com/spotify/luigi) | Luigi is a Python module that helps you build complex pipelines of batch jobs, handling dependency resolution,... | Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python · AI Candidate |
 | [**nwiizo/tfmcp**](https://github.com/nwiizo/tfmcp) | 🦀 🏠 A Terraform MCP server allowing AI assistants to manage and operate Terraform environments, enabling reading... | Found in 2 active sources: rust-unofficial/awesome-rust, punkpeye/awesome-mcp-servers · AI Candidate |
+| [**Prefect Core**](https://github.com/prefecthq/prefect) | Workflow management system that makes it easy to take your data pipelines and add semantics like retries, logging,... | Found in 2 active sources: EthicalML/awesome-production-machine-learning, vinta/awesome-python · AI Candidate |
 
 📖 [Página completa del dominio →](domains/devops.es.md)
+
+### 📱 Mobile
+
+| Tool | Qué hace | Señal |
+|---|---|---|
+| [**RunAnywhere**](https://github.com/runanywhereai/runanywhere-sdks) | RunAnywhere is a production-ready SDK for running AI models (LLMs, speech-to-text, text-to-speech) on-device for... | Found in 2 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning · AI Candidate |
+
+📖 [Página completa del dominio →](domains/mobile.es.md)
 
 ### 💾 Datos y Bases
 
 | Tool | Qué hace | Señal |
 |---|---|---|
+| [**gradio**](https://github.com/gradio-app/gradio) | Quickly create and share demos of models by only writing Python. Debug models interactively in your browser, get... | Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python · AI Candidate |
+| [**Streamlit**](https://github.com/streamlit/streamlit) | Streamlit lets you create apps for your machine learning projects with deceptively simple Python scripts. It... | Found in 3 active sources: EthicalML/awesome-production-machine-learning, josephmisiti/awesome-machine-learning, vinta/awesome-python · AI Candidate |
 | [**ajitpratap0/GoSQLX**](https://github.com/ajitpratap0/gosqlx) | 🏎️ ☁️ 🏠 7 SQL tools (validate, format, parse, lint, security scan, metadata extraction, full analysis) over... | Found in 2 active sources: avelino/awesome-go, punkpeye/awesome-mcp-servers · AI Candidate |
-| [**C3.js**](https://c3js.org) | customizable library based on D3.js for easy chart drawing. | Found in 2 active sources: academic/awesome-datascience, josephmisiti/awesome-machine-learning · AI Candidate |
-| [**csvkit**](https://github.com/wireservice/csvkit) | Utilities for converting to and working with CSV. | Found in 2 active sources: jivoi/awesome-osint, vinta/awesome-python · AI Candidate |
 
-📖 18 más en la [página detallada →](domains/data.es.md)
+📖 29 más en la [página detallada →](domains/data.es.md)
 
 ### 🔐 Seguridad y Cripto
 
@@ -213,7 +223,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | [**Brave**](https://brave.com) | Web browser with an emphasis on privacy and speed. (https://github.com/brave/brave-browser/) | Found in 2 active sources: jivoi/awesome-osint, jaywcjlove/awesome-mac · AI Candidate |
 | [**LibreWolf**](https://librewolf.net) | A fork of Firefox, focused on privacy, security and freedom. (https://gitlab.com/librewolf-community) | Found in 2 active sources: jivoi/awesome-osint, jaywcjlove/awesome-mac · AI Candidate |
 
-📖 5 más en la [página detallada →](domains/security.es.md)
+📖 6 más en la [página detallada →](domains/security.es.md)
 
 ### ⚡ Performance
 
@@ -223,7 +233,7 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 | [**CodeFlash.AI**](https://codeflash.ai) | CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time. | Found in 2 active sources: jamesmurdza/awesome-ai-devtools, josephmisiti/awesome-machine-learning · AI Candidate |
 | [**Cython**](https://github.com/cython/cython) | Cython is an optimising static compiler for both the Python programming language and the extended Cython programming... | Found in 2 active sources: fffaraz/awesome-cpp, vinta/awesome-python · AI Candidate |
 
-📖 [Página completa del dominio →](domains/performance.es.md)
+📖 1 más en la [página detallada →](domains/performance.es.md)
 
 ### 🧰 Herramientas Dev
 
@@ -231,19 +241,19 @@ See the full update in [UPDATE-SUMMARY.md](UPDATE-SUMMARY.md).
 |---|---|---|
 | 👤 [**Sniffnet**](https://github.com/gyulyvgc/sniffnet) | Cross-platform application to monitor your network traffic with ease | Found in 2 active sources: rust-unofficial/awesome-rust, jaywcjlove/awesome-mac · Human Pick |
 | 👤 [**intelli-shell**](https://github.com/lasantosr/intelli-shell) | Bookmark commands with placeholders and search or autocomplete at any time | Found in 2 active sources: jamesmurdza/awesome-ai-devtools, rust-unofficial/awesome-rust · Worth Trying |
-| [**Pytorch**](https://github.com/pytorch/pytorch) | PyTorch is an open source machine learning library based on the Torch library, used for applications such as... | Found in 4 active sources: academic/awesome-datascience, fffaraz/awesome-cpp, josephmisiti/awesome-machine-learning +1 more · Popular Standard |
+| [**Pytorch**](https://github.com/pytorch/pytorch) | PyTorch is an open source machine learning library based on the Torch library, used for applications such as... | Found in 5 active sources: EthicalML/awesome-production-machine-learning, academic/awesome-datascience, fffaraz/awesome-cpp +2 more · Popular Standard |
 
-📖 33 más en la [página detallada →](domains/tooling.es.md)
+📖 38 más en la [página detallada →](domains/tooling.es.md)
 
 ### 🎨 Otros
 
 | Tool | Qué hace | Señal |
 |---|---|---|
-| [**nautilustrader**](https://github.com/nautechsystems/nautilus_trader) | Python Rust A high-performance algorithmic trading platform and event-driven backtester. | Found in 2 active sources: wilsonfreitas/awesome-quant, rust-unofficial/awesome-rust · AI Candidate |
-| [**QuantLib**](https://github.com/lballabio/quantlib) | The QuantLib project is aimed at providing a comprehensive software framework for quantitative finance. | Found in 2 active sources: wilsonfreitas/awesome-quant, fffaraz/awesome-cpp · AI Candidate |
+| [**OpenLayers3**](https://openlayers.org) | A high-performance, feature-packed library for all your mapping needs. | Found in 2 active sources: jivoi/awesome-osint, sorrycc/awesome-javascript · AI Candidate |
 | [**Reeder 5**](https://reederapp.com) | News reader for Feedbin, Feedly, Feed Wrangler and so on. (https://apps.apple.com/pl/app/reeder-5/id1529448980?platfo... | Found in 2 active sources: jivoi/awesome-osint, jaywcjlove/awesome-mac · AI Candidate |
+| [**SVGo**](https://github.com/ajstarks/svgo) | The Go Language library for SVG generation. | Found in 2 active sources: josephmisiti/awesome-machine-learning, avelino/awesome-go · AI Candidate |
 
-📖 1 más en la [página detallada →](domains/other.es.md)
+📖 [Página completa del dominio →](domains/other.es.md)
 
 ---
 
