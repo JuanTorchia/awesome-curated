@@ -2,8 +2,8 @@
 
 ## Latest Sync
 
-- Date: 2026-12-21
-- Previous public commit: 8488e389b5f8
+- Date: 2026-12-26
+- Previous public commit: 424c976cc2b9
 - Evidence: [data/latest.json](data/latest.json)
 
 ## Current Snapshot
@@ -15,7 +15,7 @@
 - Active Sources: 20
 - Public Recommendations: 189
 - Graveyard tools: 4
-- Open issues: 4
+- Open issues: 5
 
 ## Catalog changes
 

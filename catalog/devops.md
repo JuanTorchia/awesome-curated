@@ -2,7 +2,7 @@
 
 [All domains](../TOOLS.md) · [README](../README.md) · [Machine-readable evidence](../data/latest.json)
 
-Generated: 2026-12-21 · Tool entries: 3
+Generated: 2026-12-26 · Tool entries: 3
 
 ### <a id="luigi-spotify-luigi"></a>[Luigi](https://github.com/spotify/luigi)
 
